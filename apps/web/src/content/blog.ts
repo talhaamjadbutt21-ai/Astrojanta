@@ -1401,7 +1401,7 @@ const varnaKootaMeaning: Post = {
     },
     {
       type: "p",
-      text: "Traditionally, 18 out of 36 is the minimum generally accepted for marriage, 18 to 24 is average, 25 to 32 is very good and above 32 is excellent. For a full walkthrough of every koota, Nadi and Bhakoot dosha and how families read the score, see our [kundli milan online free](/blog/kundli-milan-online-free) guide.",
+      text: "Traditionally, 18 out of 36 is the minimum generally accepted for marriage, 18 to 24 is average, 25 to 32 is very good and above 32 is excellent. Vashya, the 2-gun koota immediately after Varna, is explained in [Vashya koota](/blog/vashya-koota). For a full walkthrough of every koota, Nadi and Bhakoot dosha and how families read the score, see our [kundli milan online free](/blog/kundli-milan-online-free) guide.",
     },
 
     { type: "h2", text: "Lagna kundli milan vs Moon-based gun milan" },
@@ -6317,7 +6317,7 @@ const yoniKoota: Post = {
     { type: "h2", text: "Yoni koota kya hota hai?" },
     {
       type: "p",
-      text: "Ashtakoota Guna Milan — North aur Central India mein shaadi ke liye use hone wali 36-gun paddhati — mein aath kootas compare kiye jaate hain, aur har ek sirf dono ki Chandra rashi aur janm nakshatra se nikalta hai. Yoni chautha koot hai aur 4 gun ka hai. Yeh Varna (1), Vashya (2) aur Tara (3) ke baad aata hai, aur [Gana](/blog/gana-dosha) (6), [Bhakoot](/blog/bhakoot-dosha) (7) aur [Nadi](/blog/nadi-dosha) (8) se halka hai.",
+      text: "Ashtakoota Guna Milan — North aur Central India mein shaadi ke liye use hone wali 36-gun paddhati — mein aath kootas compare kiye jaate hain, aur har ek sirf dono ki Chandra rashi aur janm nakshatra se nikalta hai. Yoni chautha koot hai aur 4 gun ka hai. Yeh [Varna](/blog/varna-koota-meaning) (1), [Vashya](/blog/vashya-koota) (2) aur [Tara](/blog/tara-koota) (3) ke baad aata hai, aur [Gana](/blog/gana-dosha) (6), [Bhakoot](/blog/bhakoot-dosha) (7) aur [Nadi](/blog/nadi-dosha) (8) se halka hai.",
     },
     {
       type: "p",
@@ -6520,7 +6520,7 @@ const taraKoota: Post = {
     { type: "h2", text: "Tara koota kya hota hai?" },
     {
       type: "p",
-      text: "Ashtakoota Guna Milan — North aur Central India mein shaadi ke liye use hone wali 36-gun paddhati — mein aath kootas compare kiye jaate hain, aur har ek sirf dono ki Chandra rashi aur janm nakshatra se nikalta hai. Poora process [kundli milan online free](/blog/kundli-milan-online-free) guide mein hai. Tara teesra koot hai aur 3 gun ka hai. Yeh Varna (1) aur Vashya (2) ke baad aata hai, aur [Yoni](/blog/yoni-koota) (4), [Graha Maitri](/blog/graha-maitri) (5), [Gana](/blog/gana-dosha) (6), [Bhakoot](/blog/bhakoot-dosha) (7) aur [Nadi](/blog/nadi-dosha) (8) se halka hai.",
+      text: "Ashtakoota Guna Milan — North aur Central India mein shaadi ke liye use hone wali 36-gun paddhati — mein aath kootas compare kiye jaate hain, aur har ek sirf dono ki Chandra rashi aur janm nakshatra se nikalta hai. Poora process [kundli milan online free](/blog/kundli-milan-online-free) guide mein hai. Tara teesra koot hai aur 3 gun ka hai. Yeh [Varna](/blog/varna-koota-meaning) (1) aur [Vashya](/blog/vashya-koota) (2) ke baad aata hai, aur [Yoni](/blog/yoni-koota) (4), [Graha Maitri](/blog/graha-maitri) (5), [Gana](/blog/gana-dosha) (6), [Bhakoot](/blog/bhakoot-dosha) (7) aur [Nadi](/blog/nadi-dosha) (8) se halka hai.",
     },
     {
       type: "p",
@@ -6849,7 +6849,7 @@ const grahaMaitri: Post = {
     { type: "h2", text: "Score kam aaye to kya? Kitna matter karta hai?" },
     {
       type: "p",
-      text: "Graha Maitri beech ke kootas mein se ek hai. Poore 5 gun chhutne par total 5 girta hai — [Yoni](/blog/yoni-koota) se ek gun zyaada, lekin [Nadi dosha](/blog/nadi-dosha) (8) aur [Bhakoot dosha](/blog/bhakoot-dosha) (7) se kaafi kam. Dono bhaari koot milkar 15 gun lete hain, jo Varna, Vashya, Tara, Yoni aur Graha Maitri ke kul barabar hain. Isliye Graha Maitri 1, lekin saaf Nadi, Bhakoot aur accha [Gana](/blog/gana-dosha), aksar us match se behtar padhta hai jisme Graha Maitri 5 ho aur Nadi 0.",
+      text: "Graha Maitri beech ke kootas mein se ek hai. Poore 5 gun chhutne par total 5 girta hai — [Yoni](/blog/yoni-koota) se ek gun zyaada, lekin [Nadi dosha](/blog/nadi-dosha) (8) aur [Bhakoot dosha](/blog/bhakoot-dosha) (7) se kaafi kam. Dono bhaari koot milkar 15 gun lete hain, jo Varna, [Vashya](/blog/vashya-koota), Tara, Yoni aur Graha Maitri ke kul barabar hain. Isliye Graha Maitri 1, lekin saaf Nadi, Bhakoot aur accha [Gana](/blog/gana-dosha), aksar us match se behtar padhta hai jisme Graha Maitri 5 ho aur Nadi 0.",
     },
     {
       type: "p",
@@ -7165,7 +7165,239 @@ const kundliSeShaadiKiUmar: Post = {
   ],
 };
 
+const vashyaKoota: Post = {
+  slug: "vashya-koota",
+  title: "Vashya Koota: 5 Type Table aur 2 Gun Score",
+  h1: "Vashya Koota – 5 Rashi Types, 0 Se 2 Gun Kaise Milte Hain, aur Score Kam Aaye To Kya",
+  description:
+    "Vashya koota kya hai? 5 rashi types ki table, 2 gun kaise milte hain, 0 aaye to shaadi ke liye matlab, aur free kundli milan tool.",
+  keyword: "vashya koota",
+  author: "founder",
+  published: "2026-11-29",
+  updated: "2026-11-29",
+  intro:
+    "Report mein Vashya 0/2 ya 1 gun dikhe to ghar mein aksar yahi sawaal uthta hai — kya ek doosre par asar nahi padega, ya attraction kam hai? Vashya Ashtakoot gun milan ka doosra koot hai, 36 mein se sirf 2 gun ka, aur yeh dono ki Chandra rashi ke type se nikalta hai: Chatushpad, Manav, Jalchar, Vanchar ya Keet. Yeh kisi ke character ka grade nahi hai, aur yahan vashya ka matlab domination nahi, mutual attraction aur naturally kaun kitna adjust karta hai. Is guide mein 12 rashi ki type table, 0 se 2 gun kaise bante hain, examples, kam score ka matlab, aur jo baatein parampara mein batayi jaati hain — seedhe shabdon mein. Apna score dekhne ke liye dono ki details free [kundli matching](/matching) tool mein daal dein.",
+  body: [
+    { type: "h2", text: "Short answer: Vashya koota kya hai?" },
+    {
+      type: "ul",
+      items: [
+        "Vashya Ashtakoot milan ka doosra koot hai, maximum 2 gun. Yeh dono ki Chandra rashi ke Vashya type ko compare karta hai — nakshatra is koot mein use nahi hoti.",
+        "Barah rashi paanch types mein baanti jaati hain: Chatushpad (four-legged), Manav (human), Jalchar (water), Vanchar (wild, sirf Simha) aur Keet (insect, sirf Vrishchik).",
+        "Same type = 2 gun. Kuch alag-type jodiyaan 1 deti hain, baaki 0. Astrojanta ka [kundli matching](/matching) tool isi table ko use karta hai; rules neeche hain.",
+        "Classical texts Dhanu aur Makar ko aadhi-aadhi rashi mein baantte hain. Tool inhe poori rashi maanta hai, isliye kuch jodiyaan doosri sites par 1 gun alag ho sakti hain — farq imaandaari se likha hai.",
+        "Vashya 0 akela rishta todne ka kaaran nahi hai. Yeh sirf 2 gun ka koot hai. Pehle total, [Nadi](/blog/nadi-dosha) aur [Bhakoot](/blog/bhakoot-dosha) dekhein — woh akele 15 gun lete hain.",
+        "Apna score turant [kundli matching](/matching) par dekh sakte hain. Rashi na pata ho to pehle [Moon sign calculator](/moon-sign) use karein.",
+      ],
+    },
+
+    { type: "h2", text: "Vashya koota kya hota hai?" },
+    {
+      type: "p",
+      text: "Ashtakoota Guna Milan — North aur Central India mein shaadi ke liye use hone wali 36-gun paddhati — mein aath kootas compare kiye jaate hain, aur har ek sirf dono ki Chandra rashi aur janm nakshatra se nikalta hai. Poora process [kundli milan online free](/blog/kundli-milan-online-free) guide mein hai. Vashya doosra koot hai aur 2 gun ka hai. Yeh [Varna](/blog/varna-koota-meaning) (1) ke baad aata hai, aur [Tara](/blog/tara-koota) (3), [Yoni](/blog/yoni-koota) (4), [Graha Maitri](/blog/graha-maitri) (5), [Gana](/blog/gana-dosha) (6), [Bhakoot](/blog/bhakoot-dosha) (7) aur [Nadi](/blog/nadi-dosha) (8) se halka hai.",
+    },
+    {
+      type: "p",
+      text: "Sanskrit mein vashya ka ek matlab hai amenable ya influence ke daayre mein. Classical reading isse mutual attraction aur yeh andaza lagati hai ki rishta mein naturally kaun zyada adjust karta hai, kaun lead karta hai. Yeh kisi partner ko control karne ka licence nahi hai, aur na hi character certificate. Do logon ki Chandra rashi ke types milte hain, isliye same insaan alag partner ke saath 2 bhi le sakta hai aur 0 bhi.",
+    },
+    {
+      type: "p",
+      text: "Vashya poori Chandra rashi par lagti hai, nakshatra par nahi. Birth time ki chhoti si galti tabhi score badlegi jab Chandrama kisi doosri rashi mein chala jaaye — yeh rashi sandhi ke aas-paas hota hai, kyunki Chandrama lagbhag dhai din mein rashi badalta hai. Apni rashi [Moon sign and Nakshatra finder](/moon-sign) ya free [Janam Kundli](/kundli) se confirm kar lein.",
+    },
+
+    { type: "h2", text: "12 rashi ke 5 Vashya types" },
+    {
+      type: "p",
+      text: "Yeh wahi whole-sign grouping hai jo Astrojanta ka matching tool use karta hai. Type Moon sign se nikalta hai, Lagna ya Surya rashi se nahi.",
+    },
+    {
+      type: "table",
+      head: ["Vashya type", "Rashis (Moon signs)", "Traditional nature"],
+      rows: [
+        [
+          "Chatushpad (quadruped)",
+          "Mesh (Aries), Vrishabh (Taurus), Makar (Capricorn)",
+          "Four-legged; grounded, action-oriented",
+        ],
+        [
+          "Manav (human)",
+          "Mithun (Gemini), Kanya (Virgo), Tula (Libra), Dhanu (Sagittarius), Kumbh (Aquarius)",
+          "Human; communication, ideas, social adjustment",
+        ],
+        ["Jalchar (water / aquatic)", "Kark (Cancer), Meen (Pisces)", "Watery; emotional, adaptable"],
+        ["Vanchar (wild / forest)", "Simha (Leo) only", "Wild; independent, self-directed"],
+        ["Keet (insect)", "Vrishchik (Scorpio) only", "Keeta; intense, private, self-contained"],
+      ],
+    },
+    {
+      type: "p",
+      text: "Yaad rahe, yahan Vedic (sidereal, Lahiri) Moon sign chahiye, Western sun sign nahi. Confirm karne ke liye [Moon sign calculator](/moon-sign) ya [Janam Kundli](/kundli) kaafi hai.",
+    },
+
+    { type: "h2", text: "Classical texts Dhanu aur Makar ko kyun baantte hain?" },
+    {
+      type: "p",
+      text: "Kai panchang aur older Ashtakoot tables Dhanu aur Makar ko aadhi rashi (15°) par alag type dete hain, kyunki in rashiyon ke pehle aur doosre half alag symbols se jude maane jaate hain:",
+    },
+    {
+      type: "ul",
+      items: [
+        "Dhanu 0°–15° (pehla half): Manav; 15°–30° (doosra half): Chatushpad.",
+        "Makar 0°–15°: Chatushpad; 15°–30°: Jalchar.",
+        "Kuch schools Kumbh ke doosre half ko bhi Jalchar padhte hain; yeh kam common hai.",
+      ],
+    },
+    {
+      type: "p",
+      text: "Astrojanta inhe poori rashi maanta hai: poora Dhanu Manav, poora Makar Chatushpad, poora Kumbh Manav. Isliye agar Moon Dhanu ke doosre half ya Makar ke doosre half mein ho, to kisi doosre calculator ka Vashya type — aur kabhi-kabhi 1 ya 2 gun — alag ho sakta hai. Yeh bug nahi, classification ka farq hai. Families ko isi liye raw score ke saath type bhi dekhna chahiye, sirf do websites ka number nahi.",
+    },
+
+    { type: "h2", text: "0 se 2 gun kaise milte hain" },
+    {
+      type: "p",
+      text: "Ashtakoota mein Vashya maximum 2 gun ki hai. Astrojanta ka tool yeh simple rules use karta hai (groom ki type pehle, bride ki baad mein):",
+    },
+    {
+      type: "ul",
+      items: [
+        "2 gun: dono ka Vashya type same ho — jaise dono Manav, dono Chatushpad, dono Jalchar, dono Simha (Vanchar) ya dono Vrishchik (Keet).",
+        "1 gun: Manav aur Chatushpad ki jodi, kisi bhi direction mein.",
+        "1 gun: Vanchar (Simha) groom aur Chatushpad bride.",
+        "1 gun: Jalchar groom aur Manav bride, ya Jalchar groom aur Keet (Vrishchik) bride.",
+        "0 gun: baaki saari alag-type jodiyaan.",
+      ],
+    },
+    {
+      type: "p",
+      text: "Neeche wahi table hai jo tool score nikalne ke liye use karta hai. Row groom (ladke) ki type hai, column bride (ladki) ki:",
+    },
+    {
+      type: "table",
+      head: ["Groom type \\ Bride type", "Chatushpad", "Manav", "Jalchar", "Vanchar", "Keet"],
+      rows: [
+        ["Chatushpad", "2", "1", "0", "0", "0"],
+        ["Manav", "1", "2", "0", "0", "0"],
+        ["Jalchar", "0", "1", "2", "0", "1"],
+        ["Vanchar", "1", "0", "0", "2", "0"],
+        ["Keet", "0", "0", "0", "0", "2"],
+      ],
+    },
+    {
+      type: "p",
+      text: "Do asymmetries dhyan se dekhein. Simha groom aur Mesh/Vrishabh/Makar bride par 1 milta hai, lekin ulta — Chatushpad groom aur Simha bride — 0 hai. Waise hi, Kark ya Meen groom ke saath Manav ya Vrishchik bride par 1 milta hai, lekin ulti direction 0 deti hai. Yeh is table ka likha hua rule hai, kisi ke value ka judgement nahi. Same-type cases hamesha 2 hi rehte hain, direction se farq nahi padta.",
+    },
+    {
+      type: "table",
+      head: ["Groom's Moon sign (type)", "Bride's Moon sign (type)", "Vashya score"],
+      rows: [
+        ["Mesh (Chatushpad)", "Vrishabh (Chatushpad)", "2 – same type"],
+        ["Mithun (Manav)", "Dhanu (Manav)", "2 – same type"],
+        ["Kanya (Manav)", "Vrishabh (Chatushpad)", "1 – Manav–Chatushpad"],
+        ["Mesh (Chatushpad)", "Tula (Manav)", "1 – Chatushpad–Manav"],
+        ["Simha (Vanchar)", "Makar (Chatushpad)", "1 – Vanchar groom, Chatushpad bride"],
+        ["Makar (Chatushpad)", "Simha (Vanchar)", "0 – reverse of the row above"],
+        ["Kark (Jalchar)", "Tula (Manav)", "1 – Jalchar groom, Manav bride"],
+        ["Tula (Manav)", "Kark (Jalchar)", "0 – reverse of the row above"],
+        ["Meen (Jalchar)", "Vrishchik (Keet)", "1 – Jalchar groom, Keet bride"],
+        ["Simha (Vanchar)", "Kanya (Manav)", "0 – different types, no exception"],
+        ["Vrishchik (Keet)", "Vrishchik (Keet)", "2 – same type"],
+      ],
+    },
+
+    { type: "h2", text: "Doosri sites ka score kab alag ho sakta hai" },
+    {
+      type: "p",
+      text: "Families in numbers par faisla karti hain, isliye seedha bataate hain. Vashya sirf 2 gun ka koot hai, phir bhi do calculators kabhi 0, 1 ya 2 mein disagree kar sakte hain. Aam kaaran yeh hain:",
+    },
+    {
+      type: "ul",
+      items: [
+        "Half-sign split: Dhanu ke doosre half ya Makar ke doosre half par classical type alag ho sakta hai, jaise upar likha hai.",
+        "Poori matrix: kuch panchang Manav–Jalchar, Chatushpad–Jalchar ya Keet ki kuch jodiyon ko 1 ya half-gun dete hain. Astrojanta integers use karta hai (0, 1 ya 2) aur sirf un exceptions ko 1 deta hai jo upar wali table mein hain.",
+        'Kuch paddhatiyan type-vs-type ki jagah har rashi ki alag "vashya rashi" list use karti hain (kaun si rashi kis par natural influence rakhti hai). Woh list is article ki table se overlap karti hai, lekin har jodi par identical nahi hoti.',
+      ],
+    },
+    {
+      type: "p",
+      text: "Isliye 1 gun ka farq dekh kar ghabraane ki zaroorat nahi, khaskar jab Moon Dhanu ya Makar ke beech mein ho. Pehle dono ki rashi confirm karein, phir is page ki table se tool ka score mila lein. Poore 36 gun aur bhaari koot phir bhi zyada matter karte hain.",
+    },
+
+    { type: "h2", text: "Vashya 0 aaye to kya? Kitna matter karta hai?" },
+    {
+      type: "p",
+      text: "Vashya Ashtakoot ke halkay kootas mein se hai. 0 aane par total sirf 2 gun girta hai. [Nadi dosha](/blog/nadi-dosha) 8 gun kha jaata hai aur [Bhakoot dosha](/blog/bhakoot-dosha) 7 — dono milkar 15 gun, jo [Varna](/blog/varna-koota-meaning), Vashya, [Tara](/blog/tara-koota), [Yoni](/blog/yoni-koota) aur [Graha Maitri](/blog/graha-maitri) ke kul barabar hain. Isliye Vashya 0, lekin saaf Nadi, Bhakoot aur accha [Gana](/blog/gana-dosha), aksar us match se behtar padhta hai jisme Vashya 2 ho aur Nadi 0.",
+    },
+    {
+      type: "p",
+      text: 'Is koot ka koi widely used named "Vashya dosha" nahi hai jaise Nadi ya Bhakoot ka hota hai, aur na hi koi standard rule 0 ko cancel karke 2 bana deta hai. Report mein 0/2 dikhe to is ek row ki wajah se rishta mat tod dein. Pehle [kitne gun milne chahiye](/blog/kitne-gun-milne-chahiye) ke hisaab se total aur bhaari koot dekhein — paramparik roop se 18 mein se 36 minimum maana jaata hai, lekin rows ka shape total se zyaada zaroori hai. [Manglik dosha](/blog/manglik-dosha-meaning) 36 gun ke bahar hai; usay alag se [Manglik tool](/manglik) par check karein.',
+    },
+    {
+      type: "p",
+      text: "Koi mehnga puja, ratna ya paid ritual is 2-gun row ko cancel nahi karta. Agar parivaar kuch karna chahe to apne family priest ki simple shanti, ya dil se kiya daan hi traditional options hain. Jo koi kam Vashya dikha kar mehnga upay bechne lage, usse door rahein aur poora chart padhein. Timing alag sawaal hai — 7th house, dasha aur Navamsa [kundli se shaadi ki umar](/blog/kundli-se-shaadi-ki-umar) mein hain.",
+    },
+
+    { type: "h2", text: "South Indian Vasya porutham alag hai kya?" },
+    {
+      type: "p",
+      text: "Tamil Nadu, Kerala, Karnataka aur Andhra Pradesh mein horoscope matching aksar Dasha Porutham se hoti hai — das milaan, jinmein Vasya (ya Vashya) ek porutham hai. Idea milta-julta hai: mutual amenability. Lekin rules Ashtakoot Vashya se identical nahi hote; porutham aksar nakshatra ya rashi-adhipati ke saath alag list use karta hai, aur wahan Rajju jaise checks ko khas weight milta hai. Ashtakoot ka 2-gun Vashya score South Indian report ka Vasya tick nahi hai. Dono systems ko ek doosre ke number se na milaayein; apne parivaar ki paddhati ke hisaab se padhein.",
+    },
+
+    { type: "h2", text: "Vashya koota online kaise check karein (free)" },
+    {
+      type: "ul",
+      items: [
+        "Dono ki janam tarikh, samay aur jagah collect karein. India mein birth certificate ka IST time use karein, khaskar agar Chandrama rashi ke ant ya shuruat ke kareeb ho.",
+        "Free [kundli matching](/matching) tool mein details daalein. Report mein Vashya ka score 2 mein se dikhega, saath mein baaki saat koot aur 36 ka total.",
+        "Rashi confirm karne ke liye [Moon sign calculator](/moon-sign) ya [Janam Kundli](/kundli) kholen, phir upar wali type table se jodi mila lein.",
+        "Total ka matlab [kitne gun milne chahiye](/blog/kitne-gun-milne-chahiye) mein hai; Varna, Tara, Yoni, Graha Maitri, Nadi aur Bhakoot ke rules unki alag guides mein hain. Poora gun milan [kundli milan online free](/blog/kundli-milan-online-free) se shuru karein.",
+        'Koi row samajh na aaye to [AI astrologer](/ai-astrologer) se Hindi, Hinglish ya English mein poochhein, jaise: "Hamara Vashya 0/2 hai, kya isse dikkat hogi?" Ise explanation samjhein, faisla nahi.',
+      ],
+    },
+
+    { type: "h2", text: "Disclaimer" },
+    {
+      type: "p",
+      text: "Vashya ek paramparik Ashtakoot check hai; 2 gun ka score sirf dono ki Chandra rashi ke types par aadharit hai aur kisi rishte ka akela faisla nahi hona chahiye. Alag panchang half-sign splits ya thodi alag matrix ki wajah se is koot par 1–2 gun ka farq de sakte hain. Hum koi pooja, ratna ya upay nahi bechte — faisla dono parivaar milkar, poora chart dekhkar karein. Calculation ka tareeka hamari [methodology page](/about-methodology) par hai.",
+    },
+  ],
+  faqs: [
+    {
+      q: "Vashya koota kya hai kundli milan mein?",
+      a: "Vashya koota Ashtakoot gun milan ka doosra koot hai. Yeh ladke aur ladki ki Chandra rashi ke Vashya type (Chatushpad, Manav, Jalchar, Vanchar ya Keet) ko compare karta hai aur maximum 2 gun deta hai. Ise mutual attraction aur natural influence ka andaza maana jaata hai.",
+    },
+    {
+      q: "Vashya koota kitne gun ki hoti hai?",
+      a: "Vashya koota 2 gun ki hai, 36 ke total mein. Yeh Varna (1) se ek gun bhaari hai, lekin Tara (3), Yoni (4), Graha Maitri (5), Gana (6), Bhakoot (7) aur Nadi (8) se halki hai.",
+    },
+    {
+      q: "Kaun si rashi kaun se Vashya type ki hai?",
+      a: "Chatushpad: Mesh, Vrishabh, Makar. Manav: Mithun, Kanya, Tula, Dhanu, Kumbh. Jalchar: Kark aur Meen. Vanchar: sirf Simha. Keet: sirf Vrishchik. Astrojanta poori rashi ka type leta hai; kuch classical tables Dhanu aur Makar ko aadhe degree par baantti hain.",
+    },
+    {
+      q: "Vashya 0 aaye to kya rishta nahi banana chahiye?",
+      a: "Nahi, akela Vashya 0 rishta todne ka kaaran nahi hai. Isse total zyaada se zyaada 2 gun girta hai, aur iska koi serious named dosha nahi maana jaata. Pehle Nadi, Bhakoot, Gana, poora 36-gun score, Manglik status aur dono ki alag kundli dekhein.",
+    },
+    {
+      q: "Same Vashya type best hai kya?",
+      a: "Is koot mein same type poore 2 gun deta hai, jo sabse accha Vashya score hai. Phir bhi shaadi ka faisla is ek row par nahi hona chahiye. 1 gun bhi is halkay koot mein acceptable padhta hai jab bhaari koot saaf hon.",
+    },
+    {
+      q: "Dhanu ya Makar par do sites ka Vashya score kyun alag hota hai?",
+      a: "Kai classical tables Dhanu ke pehle half ko Manav aur doosre ko Chatushpad maanti hain, aur Makar ke pehle half ko Chatushpad aur doosre ko Jalchar. Astrojanta poora Dhanu Manav aur poora Makar Chatushpad rakhta hai. Isliye un halves par type — aur kabhi score — 1 gun tak alag ho sakta hai.",
+    },
+    {
+      q: "Vashya rashi se nikalta hai ya nakshatra se?",
+      a: "Vashya Chandra rashi (Moon sign) se nikalta hai, janm nakshatra se nahi. Varna, Graha Maitri aur Bhakoot bhi rashi se chalte hain. Tara, Yoni, Gana aur Nadi nakshatra se nikalte hain.",
+    },
+    {
+      q: "South Indian Vasya porutham aur Ashtakoot Vashya same hain kya?",
+      a: "Nahi, bilkul same nahi. Dasha Porutham mein Vasya ek alag check hai, often nakshatra-based rules ke saath. Ashtakoot ka 2-gun Vashya score us tick ka direct translation nahi hai. Apne parivaar ki paddhati ke hisaab se padhein.",
+    },
+  ],
+};
+
 export const POSTS: Post[] = [
+  vashyaKoota,
   kundliSeShaadiKiUmar,
   taraKoota,
   grahaMaitri,

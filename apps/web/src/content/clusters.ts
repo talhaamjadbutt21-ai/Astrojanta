@@ -24,6 +24,7 @@ export const CLUSTERS: Cluster[] = [
       "yoni-koota",
       "tara-koota",
       "varna-koota-meaning",
+      "vashya-koota",
       "manglik-dosha-meaning",
       "naam-se-gun-milan",
       "janmakshar-matching",
