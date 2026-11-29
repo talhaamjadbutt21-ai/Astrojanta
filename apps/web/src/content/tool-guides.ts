@@ -170,6 +170,11 @@ export const matchingGuide: ToolGuide = {
       label: "Varna Koota Meaning",
       text: "the rashi-wise varna chart and how its 1 gun is scored.",
     },
+    {
+      href: "/blog/vashya-koota",
+      label: "Vashya Koota",
+      text: "the 5 rashi types and how the 2-gun Vashya score is calculated.",
+    },
   ],
   guides: {
     heading: "Gun milan ke har koot ki detailed guide",
@@ -183,6 +188,7 @@ export const matchingGuide: ToolGuide = {
       "graha-maitri",
       "yoni-koota",
       "varna-koota-meaning",
+      "vashya-koota",
       "manglik-dosha-meaning",
       "naam-se-gun-milan",
       "janmakshar-matching",
