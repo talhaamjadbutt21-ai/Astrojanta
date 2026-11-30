@@ -4645,16 +4645,16 @@ const vivahMuhurat2027: Post = {
 
 const saal2027KaisaRahega: Post = {
   slug: "saal-2027-kaisa-rahega",
-  title: "Saal 2027 Kaisa Rahega? 12 Rashi Ka Bhavishya",
+  title: "Saal 2027 Kaisa Rahega? Career, Paisa, Shaadi",
   h1: "Saal 2027 Kaisa Rahega? Sabhi 12 Rashiyon Ke Liye Career, Paisa, Rishte, Sehat aur Saral Upay",
   description:
-    "Saal 2027 kaisa rahega? Shani 3 June ko Mesh mein, Guru Jan–June Kark mein uchch. Apni rashi ka career, paisa, shaadi, sehat aur saral upay yahan jaanein.",
+    "Saal 2027 kaisa rahega aapki rashi par? Do daur: Jan–June Guru uchch, 3 June se Shani Mesh. Career, paisa, shaadi, sehat aur saral upay — 12 rashi.",
   keyword: "saal 2027 kaisa rahega",
   author: "founder",
   published: "2026-11-17",
   updated: "2026-11-17",
   intro:
-    "Naya saal aane se pehle sabke mann mein ek hi sawaal hota hai: saal 2027 kaisa rahega — naukri lagegi ya nahi, paisa rukega ya badhega, shaadi ki baat aage badhegi ya nahi? Is guide mein hum seedhe, shaant tareeke se batate hain ki 2027 ke bade grah gochar kya hain, aur har rashi (Mesh se Meen tak) ke liye career, paisa, rishte, sehat aur ek-do saral upay. Sab kuch Vedic (sidereal, Lahiri) system mein aur aapki Chandra rashi (Moon sign) se padha gaya hai. Yeh general guidance hai, koi fixed bhavishya nahi — aapka personal saal aapki apni kundli aur dasha se tay hota hai.",
+    "Saal 2027 kaisa rahega — naukri, paisa, shaadi, sehat — yeh aapki Chandra rashi (Moon sign) par depend karta hai, aur saal do saaf dauron mein banta hai. Is 2027 rashifal guide mein pehle bade grah gochar seedhe IST dates ke saath hain, phir har rashi (Mesh se Meen tak) ke liye career, paisa, rishte, sehat aur ek-do saral upay. Sab kuch Vedic (sidereal, Lahiri) system mein padha gaya hai. Yeh general guidance hai, koi fixed bhavishya nahi — aapka personal saal aapki apni kundli aur dasha se tay hota hai.",
   body: [
     { type: "h2", text: "Seedha jawab: saal 2027 kaisa rahega?" },
     {
