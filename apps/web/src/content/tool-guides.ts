@@ -181,6 +181,7 @@ export const matchingGuide: ToolGuide = {
     intro: "Score dekh liya? Har koot ka matlab, dosha aur parihar yahan padhein:",
     slugs: [
       "kundli-milan-online-free",
+      "gun-milan-by-date-of-birth",
       "kitne-gun-milne-chahiye",
       "nadi-dosha",
       "bhakoot-dosha",

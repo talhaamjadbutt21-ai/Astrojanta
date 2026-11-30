@@ -837,6 +837,10 @@ const kundliMilanOnlineFree: Post = {
     },
     {
       type: "p",
+      text: "Date, time and place — why they matter for the Moon nakshatra, and what to do when birth time is unknown — are walked through step by step in [gun milan by date of birth](/blog/gun-milan-by-date-of-birth).",
+    },
+    {
+      type: "p",
       text: "If you want to understand each person's chart on its own (the 7th house, Venus, Navamsa and the current dasha), read our guide on [using an AI kundli reader](/blog/ai-kundli-reader). A strong individual chart can support an average match, and a weak 7th house can strain even a high score.",
     },
 
@@ -869,7 +873,7 @@ const kundliMilanOnlineFree: Post = {
     },
     {
       q: "Can I do kundli milan online free by date of birth?",
-      a: "Yes. Enter the date, time and place of birth for both partners in AstroJanta's free kundli matching tool to get the 36 guna score, each koota and any doshas instantly.",
+      a: "Yes. Enter the date, time and place of birth for both partners in Astrojanta's free [kundli matching](/matching) tool to get the 36 guna score, each koota and any doshas instantly. The step-by-step walkthrough is in [gun milan by date of birth](/blog/gun-milan-by-date-of-birth).",
     },
     {
       q: "Can kundli matching be done by name only?",
@@ -5250,7 +5254,7 @@ const naamSeGunMilan: Post = {
         "Naam se milan mein har vyakti ke naam ke pehle akshar (syllable) se uska nakshatra aur rashi maan liya jaata hai, phir wahi 36 gun wala Ashtakoot milan kiya jaata hai.",
         "Yeh tabhi sahi hai jab dono ke naam janam nakshatra ke akshar se rakhe gaye hon (namkaran ki parampara se). Aaj zyaadatar naam pasand se rakhe jaate hain, isliye result aksar galat rashi par chal jaata hai.",
         "Naam se Manglik dosha, Lagna, 7th bhaav, Navamsa aur dasha bilkul nahi dekhe ja sakte.",
-        "Agar dono ki janam tarikh aur jagah pata hai — samay na bhi pata ho — to woh milan naam se kahin zyaada bharosemand hai. Astrojanta ka [free kundli milan](/matching) isi tarah kaam karta hai.",
+        "Agar dono ki janam tarikh aur jagah pata hai — samay na bhi pata ho — to woh milan naam se kahin zyaada bharosemand hai. Astrojanta ka [free kundli milan](/matching) isi tarah kaam karta hai. Step-by-step [gun milan by date of birth](/blog/gun-milan-by-date-of-birth) guide mein hai.",
       ],
     },
 
@@ -5355,7 +5359,7 @@ const naamSeGunMilan: Post = {
     },
     {
       type: "p",
-      text: "Sirf apni asli Chandra rashi aur nakshatra dekhna ho to [Moon sign calculator](/moon-sign) use karein — isse aap jaan sakte hain ki aapki naam rashi aur janma rashi same hai ya nahi. Poori kundli, Lagna, Manglik aur dasha ke liye [free kundli](/kundli) banayein. Milan ka poora step-by-step tareeka hamari [kundli milan guide](/blog/kundli-milan-online-free) mein hai.",
+      text: "Sirf apni asli Chandra rashi aur nakshatra dekhna ho to [Moon sign calculator](/moon-sign) use karein — isse aap jaan sakte hain ki aapki naam rashi aur janma rashi same hai ya nahi. Poori kundli, Lagna, Manglik aur dasha ke liye [free kundli](/kundli) banayein. Date, time aur place se milan kaise karein, [gun milan by date of birth](/blog/gun-milan-by-date-of-birth) mein hai; 8 koot aur dosha ka overview [kundli milan guide](/blog/kundli-milan-online-free) mein hai.",
     },
   ],
   faqs: [
@@ -6089,7 +6093,7 @@ const rashiKaisePataKare: Post = {
       items: [
         "Saal kaisa rahega: [Rashifal 2027](/blog/rashifal-2027) aur [saal 2027 overview](/blog/saal-2027-kaisa-rahega).",
         "Shani ka asar: [Sade Sati 2027](/blog/sade-sati-2027) mein dekhein aapki rashi par Sade Sati hai ya nahi.",
-        "Shaadi ke liye: gun milan mein Bhakoot aur Nadi rashi-nakshatra se hi bante hain — [kundli milan free](/matching) karein, aur [kitne gun milne chahiye](/blog/kitne-gun-milne-chahiye) padhein.",
+        "Shaadi ke liye: gun milan mein Bhakoot aur Nadi rashi-nakshatra se hi bante hain — [kundli milan free](/matching) karein, [gun milan by date of birth](/blog/gun-milan-by-date-of-birth) se process dekhein, aur [kitne gun milne chahiye](/blog/kitne-gun-milne-chahiye) padhein.",
         "Apni rashi ya kundli ke baare mein koi bhi sawal Hindi/Hinglish mein hamare [AI astrologer](/ai-astrologer) se free poochein.",
       ],
     },
@@ -7396,7 +7400,239 @@ const vashyaKoota: Post = {
   ],
 };
 
+const gunMilanByDateOfBirth: Post = {
+  slug: "gun-milan-by-date-of-birth",
+  title: "Gun Milan by Date of Birth: Time aur Place",
+  h1: "Gun Milan by Date of Birth – Janam Tithi, Time aur Place Se 36 Gun Milan Kaise Karein, aur Samay Na Pata Ho To Kya",
+  description:
+    "Gun milan by date of birth kaise karein? Time aur place kyun zaroori, samay na pata ho to kya, 8 koot/36 gun, score ka matlab, Nadi-Bhakoot. Free tool.",
+  keyword: "gun milan by date of birth",
+  author: "founder",
+  published: "2026-11-30",
+  updated: "2026-11-30",
+  intro:
+    "Rishta aaya hai, dono ki janam tarikh haath mein hai, aur ghar ka pehla sawaal aksar yahi hota hai: date of birth se gun milan kaise karein? Seedha jawab — dono ki janam tithi, janam sthan, aur jitna ho sake janam samay se Chandra rashi aur nakshatra nikalte hain, phir unhi se 8 koot ke 36 gun ka Ashtakoot milan hota hai. Yeh [naam se gun milan](/blog/naam-se-gun-milan) se isliye alag hai kyunki yahan rashi-nakshatra naam ke akshar se andaze nahi kiye jaate, janam ke pal ki Chandrama ki sthiti se calculate hote hain. Is guide mein step-by-step hai ki time aur place kyun maayne rakhte hain, samay na pata ho to kya karein, 36 gun kaise bante hain, score ka matlab kya hai, aur Nadi ya Bhakoot dosha dikhe to kya dekhna chahiye. Jab details taiyar hon, [free kundli matching](/matching) tool mein dono ke janam vivaran daal dein.",
+  body: [
+    { type: "h2", text: "Short answer: date of birth se gun milan kaise hota hai?" },
+    {
+      type: "ul",
+      items: [
+        "Ashtakoot gun milan dono ki Chandra rashi (Moon sign) aur janm nakshatra se nikalta hai. Date of birth woh din fix karti hai; time us din Chandrama ki exact position refine karta hai; place se sahi time zone milti hai.",
+        "Zyaadatar dinon mein sirf tarikh aur jagah se rashi-nakshatra pakke nikal aate hain, kyunki Chandrama ek nakshatra mein lagbhag ek din aur ek rashi mein lagbhag dhai din rehta hai. Jis din Chandrama rashi ya nakshatra badle, us din time zaroori ho jaata hai.",
+        "Samay na pata ho to time guess karke 12:00 mat likhein. Astrojanta ke [kundli matching](/matching) tool mein 'time unknown' tick karein — tool us din dopahar 12 baje se Chandrama leta hai, aur Lagna skip karta hai.",
+        "36 gun 8 koot se bante hain. Total ke saath Nadi (8) aur Bhakoot (7) alag se padhein — yeh dono milkar 15 gun lete hain. Manglik 36 gun ka hissa nahi hai, aur uske liye janam samay chahiye.",
+        "Search mein 'janam tithi se gun milan' aksar calendar date ke liye hi use hota hai. Panchang wali tithi (pratipada, dwitiya) alag cheez hai — gun milan tithi se nahi, Chandrama ki rashi-nakshatra se hota hai.",
+      ],
+    },
+
+    { type: "h2", text: "Date of birth se gun milan aur naam se milan mein farak" },
+    {
+      type: "p",
+      text: "North aur Central India mein shaadi se pehle jo 36-gun milan hota hai, uska aadhar Chandrama hai — dimaag, swabhaav aur ghar ke mood ka karaka. Isliye sahi sawaal yeh nahi ki 'tarikh lucky hai ya nahi', balki yeh ki us pal Chandrama kaun si rashi aur kaun se nakshatra mein tha. Poori paddhati — 8 koot, dosha aur score bands — [kundli milan online free](/blog/kundli-milan-online-free) guide mein hai. Yeh article us process ke inputs par hai: date, time aur place kaise use karein.",
+    },
+    {
+      type: "p",
+      text: "[Naam se gun milan](/blog/naam-se-gun-milan) naam ke pehle akshar se nakshatra maan leta hai. Woh tabhi theek baithta hai jab naam janm nakshatra ke akshar se rakha gaya ho; aaj kal zyaadatar naam pasand se rakhe jaate hain, isliye naam rashi aur janma rashi alag ho sakti hai. [Janmakshar matching](/blog/janmakshar-matching) bhi asal mein yahi kundli milan hai — Gujarati mein janmakshar janm patri ko kehte hain; wahan bhi sabse sahi raasta janam tarikh, samay aur sthaan hi hai. Jab dono ki date of birth pata ho, naam wale andaze ki zaroorat nahi padti.",
+    },
+
+    { type: "h2", text: "Kaun si teen details chahiye, aur har ek ka kya kaam hai" },
+    {
+      type: "p",
+      text: "Gun milan ke liye dono logon ki yeh teen baatein collect karein. Hospital record ya birth certificate sabse bharosemand hote hain; yaad se andaza lagana last option hai.",
+    },
+    {
+      type: "table",
+      head: ["Detail", "Gun milan mein kya karta hai", "Galat hone par kya bigad sakta hai"],
+      rows: [
+        [
+          "Date of birth",
+          "Us din aasman mein Chandrama kahan tha, yeh set karti hai",
+          "Galat din se rashi ya nakshatra poori tarah badal sakti hai, aur 36 gun ka score be-matlab ho jaata hai",
+        ],
+        [
+          "Time of birth",
+          "Us din Chandrama ki exact degree refine karta hai, khaas kar jab rashi ya nakshatra badalne wala ho",
+          "Boundary ke kareeb kuch ghanton ka farak Tara, Yoni, Gana, Nadi, ya kabhi rashi wale koot badal sakta hai",
+        ],
+        [
+          "Place of birth",
+          "Local time ko sahi time zone mein badalta hai (Bharat mein IST). Lagna aur Manglik ke liye latitude-longitude bhi chahiye",
+          "Galat shehar ya IST mein convert karke daala hua videshi time Moon ko kuch degree sarka sakta hai",
+        ],
+      ],
+    },
+    {
+      type: "p",
+      text: "Ek saaf baat: 36 gun khud Lagna par nahi chalte. Varna, Vashya, Graha Maitri aur Bhakoot Chandra rashi se nikalte hain; Tara, Yoni, Gana aur Nadi nakshatra se. Isliye matching ke liye Moon ki position sabse important hai. Place ka sabse bada kaam yeh hai ki janam ka local time sahi UTC mein convert ho — coordinates Lagna ke liye zyaada maayne rakhte hain, jo [Manglik check](/manglik) aur poori [kundli](/kundli) mein aate hain, 36-gun total mein nahi.",
+    },
+    {
+      type: "p",
+      text: "Bharat mein janam samay IST (UTC+5:30) mein likha jaata hai, aur Indian shehar ke saath Astrojanta use IST maanta hai. NRI ya videsh mein hue janm ke liye wahi local time aur wahi shehar daalein, IST mein convert karke nahi. 1940s aur 1960s ke kuch janm par Bharat mein war-time clock adjustments bhi rahe hain — tool historical time zone use karta hai; methodology [kundli kaise banti hai](/about-methodology) page par hai. Aadhi raat ke aaspaas ke janm mein date dhyan se check karein: 12:30 AM calendar ki agli tarikh hoti hai.",
+    },
+
+    { type: "h2", text: "Time aur place Moon nakshatra ke liye kyun zaroori hain" },
+    {
+      type: "p",
+      text: "Chandrama tez chalta hai — sidereal gati se lagbhag 13 degree pratidin. Ek nakshatra 13°20′ ka hota hai, isliye Chandrama ek nakshatra mein lagbhag ek din rehta hai. Ek rashi 30° ki hai, isliye ek rashi mein lagbhag dhai din. Har nakshatra ke chaar pada (charan) hote hain, 3°20′ ke, aur ek pada cross hone mein lagbhag chhe ghante lagte hain.",
+    },
+    {
+      type: "ul",
+      items: [
+        "Tarikh sahi ho aur us din Chandrama ne rashi ya nakshatra na badli ho, to time ke bina bhi 36 gun aksar stable rehte hain.",
+        "Jis din Chandrama nakshatra badle, us din galat samay se Nadi, Gana, Yoni ya Tara badal sakte hain — Nadi akela 8 gun ka koot hai.",
+        "Jis din rashi badle, Varna, Vashya, Graha Maitri aur Bhakoot bhi badal sakte hain. Bhakoot 7 gun ka hai.",
+        "Pada (charan) kuch parihar rules mein kaam aata hai, jaise same nakshatra lekin alag pada. Woh lagbhag 6 ghante mein badal sakta hai.",
+      ],
+    },
+    {
+      type: "p",
+      text: "Ek simple example: maan lijiye janm ke din Chandrama dopahar 4 baje nakshatra badalta hai. Agar asal janm 5 baje ka hai, lekin aapne 'time unknown' ya andaza 12 baje ka use kiya, to report pichle nakshatra par chal sakti hai. Us ek farak se Nadi same ya alag ho sakti hai, aur poora mood of the report badal jaata hai. Isliye time 'optional' tab hai jab aap jaante hon ki us din boundary nahi kati; andhere mein optional nahi.",
+    },
+    {
+      type: "p",
+      text: "Apni Chandra rashi aur nakshatra pehle alag se check karna ho to [Moon sign calculator](/moon-sign) use karein. Date of birth se rashi kab pakki nikalti hai, yeh [rashi kaise pata kare](/blog/rashi-kaise-pata-kare) mein hai. Astrojanta Vedic (sidereal) zodiac aur Lahiri (Chitrapaksha) ayanamsa use karta hai — yahi Bharatiya panchang ka common standard hai.",
+    },
+
+    { type: "h2", text: "Janam samay nahi pata to kya karein" },
+    {
+      type: "p",
+      text: "Yeh sabse common atkaav hai, aur yahan imaandaari zaroori hai. Gun milan Moon par based hai, isliye time na hone ka matlab yeh nahi ki milan ho hi nahi sakta. Matlab yeh hai ki aapko pata hona chahiye ki result kab pakka hai aur kab provisional.",
+    },
+    {
+      type: "ul",
+      items: [
+        "Pehle documents dhoondhein: birth certificate, hospital discharge, vaccination card, purani janam patri, ya school file. Family se poochein ki subah thi, dopahar ya raat — kabhi ek window hi kaafi ho jaati hai.",
+        "Sahi time na mile to tool mein 'time unknown' tick karein. Astrojanta us din dopahar 12:00 se planet positions leta hai aur Lagna ya houses nahi dikhata. 12:00 ko 'known time' likhna galat hai, kyunki phir report Lagna-based cheezein bhi pakki dikha sakti hai.",
+        "Boundary check karein: usi date aur jagah par [Moon sign calculator](/moon-sign) mein 12:01 AM aur 11:59 PM dono try karein. Rashi aur nakshatra dono sire par same hon, to us din ke 36 gun generally stable maane ja sakte hain.",
+        "Agar rashi ya nakshatra din ke do sire par alag aaye, to result confirm nahi. Family yaadon se time ka range narrow karein, phir us range ke dono sire par milan compare karein. Difference Nadi ya Bhakoot mein ho to faisla time milne tak rokna better hai.",
+        "Sirf naam wala milan tab aakhri vikalp hai jab janam tarikh hi na ho. Tarikh pata ho to [naam se gun milan](/blog/naam-se-gun-milan) ki zaroorat nahi.",
+      ],
+    },
+    {
+      type: "p",
+      text: "Ek aur seema yaad rakhein: Manglik dosha Lagna (aur kai paddhati mein Chandra Lagna) se Mangal ke bhaav par dekha jaata hai. Time unknown ho to Lagna-based Manglik confirm nahi hota. 36 gun dekh lena alag baat hai, Manglik clear kar dena alag — dono ko ek na samjhein. Jaankari [Manglik dosha guide](/blog/manglik-dosha-meaning) mein hai.",
+    },
+
+    { type: "h2", text: "8 koot aur 36 gun kaise score hote hain" },
+    {
+      type: "p",
+      text: "Ashtakoot matlab aath pehlu. Har koot ki ek fixed maximum value hai, aur aathon milkar 36 bante hain. Har koot sirf dono ki Chandra rashi ya janm nakshatra se nikalta hai — Surya, Lagna ya Mangal is total mein nahi aate.",
+    },
+    {
+      type: "table",
+      head: ["Koot", "Max gun", "Kis par based", "Kya dekhta hai"],
+      rows: [
+        ["Varna", "1", "Rashi", "Spiritual / ego temperament"],
+        ["Vashya", "2", "Rashi", "Mutual attraction aur naturally kaun adjust karta hai"],
+        ["Tara", "3", "Nakshatra", "Wellbeing, ek nakshatra se doosre tak counting"],
+        ["Yoni", "4", "Nakshatra", "Physical aur intimate compatibility"],
+        ["Graha Maitri", "5", "Rashi ke swami", "Mental wavelength, rashi-lord ki dosti"],
+        ["Gana", "6", "Nakshatra", "Swabhaav: Dev, Manushya ya Rakshasa"],
+        ["Bhakoot", "7", "Rashi", "Family welfare aur finances, do Moon signs ki doori"],
+        ["Nadi", "8", "Nakshatra", "Constitution aur progeny, Adi / Madhya / Antya"],
+        ["Total", "36", "—", "Ashtakoot gun milan score"],
+      ],
+    },
+    {
+      type: "p",
+      text: "Nadi aur Bhakoot milkar 15 gun hain — baaki paanch chhote koot (Varna, [Vashya](/blog/vashya-koota), [Tara](/blog/tara-koota), [Yoni](/blog/yoni-koota), [Graha Maitri](/blog/graha-maitri)) ke kul barabar. Isliye sirf total dekhna kaafi nahi. Har koot ki tables aur scoring [Varna](/blog/varna-koota-meaning), [Gana](/blog/gana-dosha), [Bhakoot](/blog/bhakoot-dosha) aur [Nadi](/blog/nadi-dosha) guides mein hai; poora overview [kundli milan guide](/blog/kundli-milan-online-free) mein hai.",
+    },
+
+    { type: "h2", text: "Score ka matlab: 18, 25, aur rows jo total chhupa dete hain" },
+    {
+      type: "p",
+      text: "North India ki sabse common convention yeh hai:",
+    },
+    {
+      type: "ul",
+      items: [
+        "18 se kam: paramparik roop se recommended nahi. Zyaadatar parivaar parihar dhoondhte hain ya doosra rishta dekhte hain.",
+        "18 se 24: average ya acceptable. Nadi aur Bhakoot saaf hon aur dono ki alag kundli theek hon to aksar workable maana jaata hai.",
+        "25 se 32: very good — is range par zyaadatar parivaar comfortable hote hain.",
+        "33 se 36: paper par excellent, aur rare. Phir bhi 7th house, Navamsa aur Manglik alag se dekhe jaate hain.",
+      ],
+    },
+    {
+      type: "p",
+      text: "Yeh bands ek widely shared convention hain, koi ek shlok jo exact cut-off likh de aisa nahi. 28 gun par Nadi 0 kabhi us 20-gun match se zyada chinta khadi kar deta hai jisme Nadi aur Bhakoot poore hon. Score bands, kam gun par kya karein, aur total akela kyun kaafi nahi — yeh sab [kitne gun milne chahiye](/blog/kitne-gun-milne-chahiye) mein detail mein hai. Score ek guide hai, guarantee nahi.",
+    },
+
+    { type: "h2", text: "Nadi aur Bhakoot dosha: short, clear note" },
+    {
+      type: "p",
+      text: "Nadi dosha tab banta hai jab dono ki nadi same ho — Adi, Madhya ya Antya — aur Nadi koota 0/8 de. Parampara ise sehat aur santaan se jodti hai, isliye ghar mein iski charcha tez hoti hai. Bhakoot dosha tab banta hai jab dono ki Chandra rashi ek doosre se 2/12, 5/9 ya 6/8 par hon, aur Bhakoot 0/7 de. Ise aksar ghar, doori ya financial strain se joda jaata hai.",
+    },
+    {
+      type: "p",
+      text: "Dono cases mein classical texts parihar (exceptions) dete hain — jaise Nadi mein same rashi lekin alag nakshatra, ya same nakshatra lekin alag rashi/pada; Bhakoot mein same rashi-lord ya mitra graha. Online 0 dekhkar rishta turant todna zaroori nahi. Pehle table, phir parihar, phir dono ki poori kundli. Poori nakshatra table aur cancellation [Nadi dosha guide](/blog/nadi-dosha) mein hai, rashi-pair table [Bhakoot dosha guide](/blog/bhakoot-dosha) mein. Yeh notes traditional readings hain, kisi ke future ki guarantee nahi.",
+    },
+
+    { type: "h2", text: "Astrojanta par date of birth se gun milan kaise karein" },
+    {
+      type: "ul",
+      items: [
+        "Dono ki date of birth, janam sthan (shehar, state/country) aur, agar pata ho, janam samay collect karein. Naam sirf pehchaan ke liye hai — score naam se nahi nikalta.",
+        "[Kundli matching](/matching) tool kholen. Ladka aur ladki dono ki details daalein. Samay na ho to 'time unknown' tick karein.",
+        "Result mein dono ki Chandra rashi aur nakshatra, 8 koot ke ank, 36 mein se total, aur Nadi ya Bhakoot dosha flags dikhte hain.",
+        "Alag se dono ka [Manglik check](/manglik) karein. Time unknown ho to is check ko provisional samjhein, kyunki Lagna pakka nahi hota.",
+        "Har vyakti ki 7th house, Shukra aur dasha dekhni ho to [free kundli](/kundli) banayein. Sawal Hindi, Hinglish ya English mein [AI astrologer](/ai-astrologer) se poochhe ja sakte hain — jaise Nadi parihar apply ho raha hai ya nahi. Jawab chart par based hota hai, guaranteed prediction nahi.",
+      ],
+    },
+
+    { type: "h2", text: "Aam galtiyan jo score bigaad deti hain" },
+    {
+      type: "ul",
+      items: [
+        "Date pata hone par bhi naam se milan kar lena. Naam rashi galat ho to Nadi aur Bhakoot dono andaze par tik jaate hain.",
+        "Unknown time ko 12:00 likh dena, jaise woh hospital ka time ho. 'Time unknown' use karein.",
+        "AM/PM ya aadhi raat ki date ulta daal dena.",
+        "Videsh ke janm ko IST mein convert karke Indian city ke saath daal dena. Local time aur actual birth city daalein.",
+        "Sirf total dekhkar faisla kar lena, aur Nadi, Bhakoot, Manglik ya dono ki alag kundli skip kar dena.",
+      ],
+    },
+    {
+      type: "p",
+      text: "Gun milan ek paramparik filter hai, do logon ke character, baat-cheet ya values ka certificate nahi. Kai khush gharane average score ke saath bante hain, aur high score harmony ki guarantee nahi deta. Result ko ek input ki tarah padhein, aakhri faisle ki tarah nahi. Jab aap taiyar hon, dono ki date, jagah aur jitna time pata ho, [free kundli matching](/matching) par daal dein.",
+    },
+  ],
+  faqs: [
+    {
+      q: "Kya sirf date of birth se gun milan ho sakta hai?",
+      a: "Haan, zyaadatar dinon mein sirf date aur place se Chandra rashi aur nakshatra sahi nikal aate hain, aur unhi se 36 gun bante hain. Jis din Chandrama rashi ya nakshatra badle, us din time ke bina result provisional rehta hai.",
+    },
+    {
+      q: "Gun milan by date of birth ke liye janam samay zaroori hai kya?",
+      a: "Hamesha nahi. Time tab zaroori ho jaata hai jab janm ke din Chandrama rashi, nakshatra ya pada ke border par ho. Lagna, houses aur Lagna-based Manglik ke liye time hamesha chahiye, 36 gun ke liye har din nahi.",
+    },
+    {
+      q: "Janam tithi se gun milan aur date of birth se kundli milan same hain kya?",
+      a: "Search mein log dono phrases calendar date ke liye use karte hain, aur process same hai: date, place aur possible ho to time se Moon nikalna, phir Ashtakoot 36 gun. Panchang wali janma tithi (lunar day) is calculation ka input nahi hai.",
+    },
+    {
+      q: "Birth time nahi pata to kya karein?",
+      a: "Pehle record dhoondhein. Na mile to matching tool mein 'time unknown' tick karein — Astrojanta dopahar 12 baje se Moon leta hai. Us din 12:01 AM aur 11:59 PM par rashi-nakshatra same hon to 36 gun generally reliable hain; alag hon to time narrow karein. 12:00 ko known time mat likhein.",
+    },
+    {
+      q: "Date of birth se milan aur naam se milan mein kya farak hai?",
+      a: "Date, time aur place se Chandrama ki asli sthiti calculate hoti hai. Naam se milan pehle akshar se nakshatra maan leta hai, jo tabhi sahi hai jab naam janm akshar se rakha ho. Tarikh pata ho to date wala milan hi karein.",
+    },
+    {
+      q: "Date of birth se gun milan mein kitne gun milne chahiye?",
+      a: "Paramparik convention ke mutabik kam se kam 18/36, 18–24 average, 25–32 very good, 33–36 excellent. Sirf total nahi, Nadi, Bhakoot aur Manglik bhi dekhein. Score ek guide hai, shaadi ki guarantee nahi.",
+    },
+    {
+      q: "Place of birth kyun maayne rakhta hai?",
+      a: "Moon ke liye sabse zaroori baat time zone ki hai — galat zone se local time galat UTC mein jaata hai aur degree sarak sakti hai. Latitude-longitude Lagna aur Manglik ke liye zyaada matter karte hain. Videsh ke janm par wahi shehar aur local time daalein.",
+    },
+    {
+      q: "Time unknown ho to kya Manglik bhi sahi aayega?",
+      a: "Lagna-based Manglik confirm nahi hota, kyunki Lagna har do ghante lagbhag badalta hai. Time unknown par 36-gun Moon matching alag hai, Manglik alag — dono ko ek packet mat samjhein.",
+    },
+  ],
+};
+
 export const POSTS: Post[] = [
+  gunMilanByDateOfBirth,
   vashyaKoota,
   kundliSeShaadiKiUmar,
   taraKoota,

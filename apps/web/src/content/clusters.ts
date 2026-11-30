@@ -16,6 +16,7 @@ export const CLUSTERS: Cluster[] = [
     label: "Kundli milan aur gun milan guides",
     slugs: [
       "kundli-milan-online-free",
+      "gun-milan-by-date-of-birth",
       "kitne-gun-milne-chahiye",
       "nadi-dosha",
       "bhakoot-dosha",
