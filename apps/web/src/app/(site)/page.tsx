@@ -106,7 +106,7 @@ const jsonLd = {
       name: "Astrojanta",
       alternateName: "Astrology for Everyone",
       applicationCategory: "LifestyleApplication",
-      operatingSystem: "Web, iOS, Android",
+      operatingSystem: "Web",
       offers: { "@type": "Offer", price: "0", priceCurrency: "USD" },
       description: "Free Vedic Kundli generator with an AI astrologer that explains your chart in Hindi and English.",
     },
@@ -131,7 +131,8 @@ export default function HomePage() {
       />
 
       <section className="relative mx-auto grid max-w-6xl items-center gap-12 px-4 pb-20 pt-10 sm:px-6 md:pt-16 lg:grid-cols-[1.1fr_1fr] lg:pb-28">
-        <Reveal className="relative z-10 text-center lg:text-left">
+        {/* Not wrapped in <Reveal>: its opacity-0 start hid the H1 (the LCP element) until JS hydrated. */}
+        <div className="relative z-10 text-center lg:text-left">
           <span className="glass inline-flex items-center gap-2 rounded-full px-4 py-1.5 text-xs text-gold-200">
             <Sparkles className="size-3.5" /> Vedic astrology, explained by AI
           </span>
@@ -155,7 +156,7 @@ export default function HomePage() {
           </div>
           <p className="mt-5 text-xs text-muted">No sign-up needed for your Kundli · Free account for AI chat</p>
           <ProductHuntBadge className="mt-5 inline-block opacity-90 transition-opacity hover:opacity-100" />
-        </Reveal>
+        </div>
         <Reveal delay={0.15} className="relative mx-auto w-full max-w-[460px]">
           <ZodiacWheel />
           <Card className="absolute -bottom-4 left-0 w-56 p-4 sm:-left-6">

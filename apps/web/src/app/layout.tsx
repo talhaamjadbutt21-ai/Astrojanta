@@ -16,7 +16,15 @@ import {
 import "./globals.css";
 
 const geist = Geist({ variable: "--font-geist-sans", subsets: ["latin"], display: "swap" });
-const fraunces = Fraunces({ variable: "--font-fraunces", subsets: ["latin"], display: "swap", axes: ["SOFT", "opsz"] });
+// Display font for every H1 (the LCP element). `opsz` is kept for the optical-size look; the unused `SOFT`
+// axis was dropped because it only made the preloaded latin file bigger. `swap` + preload keep text visible.
+const fraunces = Fraunces({
+  variable: "--font-fraunces",
+  subsets: ["latin"],
+  display: "swap",
+  preload: true,
+  axes: ["opsz"],
+});
 // Self-hosted (Noto Sans Devanagari, SIL OFL; devanagari subset, variable 400-600). Loading it via
 // next/font/google intermittently broke Vercel builds ("next/font/google queries have exactly one
 // entry" while fetching from fonts.gstatic.com), so the build no longer needs a network fetch for it.
