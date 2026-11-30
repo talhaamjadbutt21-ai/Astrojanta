@@ -1,7 +1,6 @@
 import type { Metadata, Viewport } from "next";
 import { Fraunces, Geist } from "next/font/google";
 import localFont from "next/font/local";
-import { AdSenseScript } from "@/components/adsense-script";
 import { CosmicBackground } from "@/components/cosmic-background";
 import { JsonLd } from "@/components/json-ld";
 import { Providers } from "@/components/providers";
@@ -121,14 +120,18 @@ export const viewport: Viewport = {
 export default function RootLayout({ children }: LayoutProps<"/">) {
   return (
     <html lang="en-IN" className={`${geist.variable} ${fraunces.variable} ${devanagari.variable} antialiased`}>
+      <head>
+        {/* async: AdSense never blocks parsing or the LCP paint. Keep it in <head> for site verification. */}
+        <script
+          async
+          src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-5762804424232905"
+          crossOrigin="anonymous"
+        />
+      </head>
       <body className="min-h-dvh overflow-x-clip font-sans">
         <JsonLd data={siteJsonLd} />
         <CosmicBackground />
         <Providers>{children}</Providers>
-        {/* AdSense loads on every page, but only after the page has loaded and gone idle, so its ~250 KiB and
-            main-thread work stay off the critical path. Site verification also uses the google-adsense-account
-            meta tag above and /ads.txt. */}
-        <AdSenseScript />
       </body>
     </html>
   );
