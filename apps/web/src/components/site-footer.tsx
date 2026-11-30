@@ -108,15 +108,15 @@ export function SiteFooter() {
         <p className="mx-auto max-w-6xl px-4 py-6 text-xs leading-relaxed text-muted/80 sm:px-6">
           Astrology offers guidance and reflection, not certainty. Astrojanta is not a substitute for medical, legal,
           financial or psychological advice. In distress? Call Tele-MANAS 14416 (India, 24×7, free).{" "}
-          <Link className="text-gold-300/90 hover:text-gold-200" href="/privacy">
+          <Link className="text-gold-300/90 underline underline-offset-2 hover:text-gold-200" href="/privacy">
             Privacy
           </Link>
           {" · "}
-          <Link className="text-gold-300/90 hover:text-gold-200" href="/terms">
+          <Link className="text-gold-300/90 underline underline-offset-2 hover:text-gold-200" href="/terms">
             Terms
           </Link>
           {" · "}
-          <Link className="text-gold-300/90 hover:text-gold-200" href="/disclaimer">
+          <Link className="text-gold-300/90 underline underline-offset-2 hover:text-gold-200" href="/disclaimer">
             Disclaimer
           </Link>
           . © {new Date().getFullYear()} Astrojanta.

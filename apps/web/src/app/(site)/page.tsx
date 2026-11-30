@@ -245,8 +245,8 @@ export default function HomePage() {
         </Reveal>
         <ol className="relative mt-12 grid gap-6 md:grid-cols-3">
           {STEPS.map((s, i) => (
-            <Reveal key={s.title} delay={i * 0.1}>
-              <li className="relative h-full">
+            <li key={s.title} className="relative h-full">
+              <Reveal delay={i * 0.1} className="h-full">
                 <Card className="h-full">
                   <div className="flex items-center gap-3">
                     <span className="font-display text-4xl text-gradient-gold">{i + 1}</span>
@@ -255,8 +255,8 @@ export default function HomePage() {
                   <h3 className="mt-4 font-display text-xl">{s.title}</h3>
                   <p className="mt-2 text-sm leading-relaxed text-muted">{s.body}</p>
                 </Card>
-              </li>
-            </Reveal>
+              </Reveal>
+            </li>
           ))}
         </ol>
       </section>

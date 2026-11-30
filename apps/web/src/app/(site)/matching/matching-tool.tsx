@@ -6,10 +6,11 @@ import { ArrowLeft } from "lucide-react";
 import { AnimatePresence, motion } from "motion/react";
 import { useState } from "react";
 import { BirthForm } from "@/components/birth-form";
+import { QuotaHint } from "@/components/quota-hint";
+import { ReducedMotion } from "@/components/reduced-motion";
 import { Button, ButtonLink } from "@/components/ui/button";
 import { Badge, Card } from "@/components/ui/card";
 import { FormError } from "@/components/ui/field";
-import { QuotaHint } from "@/components/quota-hint";
 import { api } from "@/lib/api";
 import { cn } from "@/lib/cn";
 
@@ -31,56 +32,60 @@ export function MatchingTool() {
   const err = match.error instanceof ApiError ? match.error : null;
 
   return (
-    <AnimatePresence mode="wait" initial={false}>
-      {match.data ? (
-        <motion.section key="result" initial={{ opacity: 0, y: 16 }} animate={{ opacity: 1, y: 0 }} className="mt-10">
-          <button
-            type="button"
-            onClick={() => match.reset()}
-            className="mb-4 inline-flex items-center gap-1.5 text-sm text-muted hover:text-ink"
-          >
-            <ArrowLeft className="size-4" /> New match
-          </button>
-          <MatchResult matching={match.data.matching} />
-        </motion.section>
-      ) : (
-        <motion.div
-          key="form"
-          initial={{ opacity: 0 }}
-          animate={{ opacity: 1 }}
-          className="mt-10 grid gap-6 lg:grid-cols-2"
-        >
-          <Card className="p-6 sm:p-8">
-            {boy ? (
-              <SavedPerson label="Boy / Groom" birth={boy} onChange={() => setBoy(null)} />
-            ) : (
-              <BirthForm title="Boy / Groom" submitLabel="Save details" onSubmit={setBoy} />
-            )}
-          </Card>
-          <Card className="p-6 sm:p-8">
-            {girl ? (
-              <SavedPerson label="Girl / Bride" birth={girl} onChange={() => setGirl(null)} />
-            ) : (
-              <BirthForm title="Girl / Bride" submitLabel="Save details" onSubmit={setGirl} />
-            )}
-          </Card>
-          <div className="lg:col-span-2">
-            <FormError message={err && err.code !== "VALIDATION" && err.code !== "QUOTA_EXCEEDED" ? err.message : null} />
-            <QuotaHint feature="matching" error={err?.code === "QUOTA_EXCEEDED" ? err.message : null} />
-            <Button
+    <ReducedMotion>
+      <AnimatePresence mode="wait" initial={false}>
+        {match.data ? (
+          <motion.section key="result" initial={{ opacity: 0, y: 16 }} animate={{ opacity: 1, y: 0 }} className="mt-10">
+            <button
               type="button"
-              size="lg"
-              className="mt-4 w-full"
-              disabled={!boy || !girl}
-              loading={match.isPending}
-              onClick={() => match.mutate()}
+              onClick={() => match.reset()}
+              className="mb-4 inline-flex items-center gap-1.5 text-sm text-muted hover:text-ink"
             >
-              Check compatibility
-            </Button>
-          </div>
-        </motion.div>
-      )}
-    </AnimatePresence>
+              <ArrowLeft className="size-4" /> New match
+            </button>
+            <MatchResult matching={match.data.matching} />
+          </motion.section>
+        ) : (
+          <motion.div
+            key="form"
+            initial={{ opacity: 0 }}
+            animate={{ opacity: 1 }}
+            className="mt-10 grid gap-6 lg:grid-cols-2"
+          >
+            <Card className="p-6 sm:p-8">
+              {boy ? (
+                <SavedPerson label="Boy / Groom" birth={boy} onChange={() => setBoy(null)} />
+              ) : (
+                <BirthForm title="Boy / Groom" submitLabel="Save details" onSubmit={setBoy} />
+              )}
+            </Card>
+            <Card className="p-6 sm:p-8">
+              {girl ? (
+                <SavedPerson label="Girl / Bride" birth={girl} onChange={() => setGirl(null)} />
+              ) : (
+                <BirthForm title="Girl / Bride" submitLabel="Save details" onSubmit={setGirl} />
+              )}
+            </Card>
+            <div className="lg:col-span-2">
+              <FormError
+                message={err && err.code !== "VALIDATION" && err.code !== "QUOTA_EXCEEDED" ? err.message : null}
+              />
+              <QuotaHint feature="matching" error={err?.code === "QUOTA_EXCEEDED" ? err.message : null} />
+              <Button
+                type="button"
+                size="lg"
+                className="mt-4 w-full"
+                disabled={!boy || !girl}
+                loading={match.isPending}
+                onClick={() => match.mutate()}
+              >
+                Check compatibility
+              </Button>
+            </div>
+          </motion.div>
+        )}
+      </AnimatePresence>
+    </ReducedMotion>
   );
 }
 

@@ -1,8 +1,8 @@
 "use client";
 
-import { ApiError } from "@astrojanta/shared";
+// Subpath import: the package root re-exports every zod schema, which would put zod in the bundle of every page.
+import { ApiError } from "@astrojanta/shared/client";
 import { QueryClient, QueryClientProvider } from "@tanstack/react-query";
-import { MotionConfig } from "motion/react";
 import { type ReactNode, useState } from "react";
 
 export function Providers({ children }: { children: ReactNode }) {
@@ -18,9 +18,5 @@ export function Providers({ children }: { children: ReactNode }) {
         },
       }),
   );
-  return (
-    <QueryClientProvider client={client}>
-      <MotionConfig reducedMotion="user">{children}</MotionConfig>
-    </QueryClientProvider>
-  );
+  return <QueryClientProvider client={client}>{children}</QueryClientProvider>;
 }
