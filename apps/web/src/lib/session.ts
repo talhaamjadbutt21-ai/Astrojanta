@@ -1,6 +1,8 @@
 "use client";
 
-import { ApiError, type User } from "@astrojanta/shared";
+import type { User } from "@astrojanta/shared";
+// Subpath import keeps zod (pulled in by the package root) out of the site-wide header bundle.
+import { ApiError } from "@astrojanta/shared/client";
 import { useQuery, useQueryClient } from "@tanstack/react-query";
 import { useRouter } from "next/navigation";
 import { useEffect } from "react";

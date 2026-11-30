@@ -26,6 +26,8 @@
   --animate-twinkle: twinkle 7s ease-in-out infinite;
   --animate-float: float 9s ease-in-out infinite;
   --animate-shimmer: shimmer 2.4s linear infinite;
+  --animate-reveal: reveal 0.5s cubic-bezier(0.22, 1, 0.36, 1) both;
+  --animate-menu-in: menu-in 0.2s ease-out both;
 
   @keyframes twinkle {
     0%,
@@ -43,6 +45,26 @@
     }
     50% {
       transform: translateY(-12px);
+    }
+  }
+  @keyframes reveal {
+    from {
+      opacity: 0;
+      transform: translateY(16px);
+    }
+    to {
+      opacity: 1;
+      transform: none;
+    }
+  }
+  @keyframes menu-in {
+    from {
+      opacity: 0;
+      transform: translateY(-6px);
+    }
+    to {
+      opacity: 1;
+      transform: none;
     }
   }
   @keyframes shimmer {
@@ -126,5 +148,9 @@ input[type="time"]::-webkit-calendar-picker-indicator {
     animation-iteration-count: 1 !important;
     transition-duration: 0.001ms !important;
     scroll-behavior: auto !important;
+  }
+  .animate-reveal,
+  .animate-menu-in {
+    animation: none !important;
   }
 }

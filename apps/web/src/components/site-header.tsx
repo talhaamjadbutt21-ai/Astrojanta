@@ -1,7 +1,6 @@
 "use client";
 
 import { Menu, X } from "lucide-react";
-import { AnimatePresence, motion } from "motion/react";
 import Link from "next/link";
 import { usePathname } from "next/navigation";
 import { useEffect, useState } from "react";
@@ -86,25 +85,18 @@ export function SiteHeader() {
         </button>
       </div>
 
-      <AnimatePresence>
-        {open && (
-          <motion.div
-            initial={{ opacity: 0, height: 0 }}
-            animate={{ opacity: 1, height: "auto" }}
-            exit={{ opacity: 0, height: 0 }}
-            className="overflow-hidden border-b border-white/8 bg-night-950/95 backdrop-blur-xl lg:hidden"
-          >
-            <nav className="flex flex-col gap-1 px-4 pb-5 pt-2" aria-label="Mobile">
-              {nav.map((item) => (
-                <Link key={item.href} href={item.href} className="rounded-2xl px-4 py-3 text-ink hover:bg-white/5">
-                  {item.label}
-                </Link>
-              ))}
-              <div className="mt-3 flex gap-2 [&>*]:flex-1">{cta}</div>
-            </nav>
-          </motion.div>
-        )}
-      </AnimatePresence>
+      {open && (
+        <div className="animate-menu-in overflow-hidden border-b border-white/8 bg-night-950/95 backdrop-blur-xl lg:hidden">
+          <nav className="flex flex-col gap-1 px-4 pb-5 pt-2" aria-label="Mobile">
+            {nav.map((item) => (
+              <Link key={item.href} href={item.href} className="rounded-2xl px-4 py-3 text-ink hover:bg-white/5">
+                {item.label}
+              </Link>
+            ))}
+            <div className="mt-3 flex gap-2 [&>*]:flex-1">{cta}</div>
+          </nav>
+        </div>
+      )}
     </header>
   );
 }

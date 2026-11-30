@@ -1,8 +1,10 @@
-"use client";
-
-import { motion, useReducedMotion } from "motion/react";
 import type { ReactNode } from "react";
+import { cn } from "@/lib/cn";
 
+/**
+ * Fade-and-rise entrance done in CSS (see `animate-reveal` in globals.css), so it needs no client JS and
+ * starts on first paint instead of after hydration. Reduced-motion users get no animation.
+ */
 export function Reveal({
   children,
   delay = 0,
@@ -12,17 +14,9 @@ export function Reveal({
   delay?: number;
   className?: string;
 }) {
-  const reduceMotion = useReducedMotion();
-  if (reduceMotion) return <div className={className}>{children}</div>;
-
   return (
-    <motion.div
-      className={className}
-      initial={{ opacity: 0, y: 16 }}
-      animate={{ opacity: 1, y: 0 }}
-      transition={{ duration: 0.5, delay, ease: [0.22, 1, 0.36, 1] }}
-    >
+    <div className={cn("animate-reveal", className)} style={delay ? { animationDelay: `${delay}s` } : undefined}>
       {children}
-    </motion.div>
+    </div>
   );
 }
