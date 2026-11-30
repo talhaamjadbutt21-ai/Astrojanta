@@ -14,7 +14,7 @@ export function SiteFooter() {
           <ProductHuntBadge lazy className="inline-block" />
         </div>
         <div>
-          <h3 className="mb-3 text-sm font-semibold text-ink">Tools</h3>
+          <p className="mb-3 text-sm font-semibold text-ink">Tools</p>
           <ul className="space-y-2 text-sm text-muted">
             <li>
               <Link className="hover:text-ink" href="/kundli">
@@ -44,7 +44,7 @@ export function SiteFooter() {
           </ul>
         </div>
         <div>
-          <h3 className="mb-3 text-sm font-semibold text-ink">Company</h3>
+          <p className="mb-3 text-sm font-semibold text-ink">Company</p>
           <ul className="space-y-2 text-sm text-muted">
             <li>
               <Link className="hover:text-ink" href="/blog">
@@ -74,7 +74,7 @@ export function SiteFooter() {
           </ul>
         </div>
         <div>
-          <h3 className="mb-3 text-sm font-semibold text-ink">Account</h3>
+          <p className="mb-3 text-sm font-semibold text-ink">Account</p>
           <ul className="space-y-2 text-sm text-muted">
             <li>
               <Link className="hover:text-ink" href="/login">

@@ -31,7 +31,7 @@ export function MatchingTool() {
   const err = match.error instanceof ApiError ? match.error : null;
 
   return (
-    <AnimatePresence mode="wait">
+    <AnimatePresence mode="wait" initial={false}>
       {match.data ? (
         <motion.section key="result" initial={{ opacity: 0, y: 16 }} animate={{ opacity: 1, y: 0 }} className="mt-10">
           <button

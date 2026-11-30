@@ -39,7 +39,7 @@ export function KundliTool() {
   const err = compute.error instanceof ApiError ? compute.error : null;
 
   return (
-    <AnimatePresence mode="wait">
+    <AnimatePresence mode="wait" initial={false}>
       {compute.data && birth ? (
         <motion.section
           key="result"
