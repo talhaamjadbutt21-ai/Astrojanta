@@ -209,11 +209,11 @@ const mercuryRetrograde2026: Post = {
 
 const freeAiKundli: Post = {
   slug: "free-ai-kundli-online",
-  title: "Kundli Kaise Banaye Online Free + AI Se Padhein",
-  h1: "Free AI Kundli: How to Make Your Janam Kundli Online and Read It with AI",
+  title: "Kundli Kaise Banaye: Sahi Details aur Steps",
+  h1: "Janam Kundli Kaise Banaye: Sahi Details, Steps aur Galtiyan",
   description:
-    "Apni Janam Kundli online free kaise banaye, step by step. 12 bhav samjhiye aur AI astrologer se Hindi mein padhvaiye. Sirf date, time aur place chahiye.",
-  keyword: "ai kundli free",
+    "Janam kundli kaise banaye? Kaunsi details chahiye, step-by-step tarika, galat kundli ki aam galtiyan, 12 bhav ka matlab, aur AI se chart kaise samjhein.",
+  keyword: "kundli kaise banaye",
   published: "2026-10-29",
   updated: "2026-11-09",
   intro:
@@ -719,10 +719,10 @@ const askAstrologerFree: Post = {
 
 const kundliMilanOnlineFree: Post = {
   slug: "kundli-milan-online-free",
-  title: "Kundli Milan Kaise Karein: 36 Gun Milan Guide",
-  h1: "Kundli Milan Online Free – Complete Gun Milan Guide for Shaadi",
+  title: "Kundli Milan Kaise Karein: 36 Gun Ka Matlab",
+  h1: "Kundli Milan Kaise Karein: 36 Gun, 8 Koot aur Score Ka Matlab",
   description:
-    "Kundli milan by date of birth, step by step: the 8 koot, all 36 gun, Nadi aur Bhakoot dosha, Manglik — aur score ka matlab. Free tool, plain English.",
+    "Kundli milan kaise karein? 8 koot aur 36 gun ka matlab, kitne gun achhe hain, Nadi-Bhakoot dosha, Manglik aur parihar — step by step, saral bhasha mein.",
   keyword: "kundli milan kaise karein",
   published: "2026-11-01",
   updated: "2026-11-01",
@@ -1492,11 +1492,11 @@ const varnaKootaMeaning: Post = {
 
 const aiAstrologerFreeHindi: Post = {
   slug: "ai-astrologer-free-hindi",
-  title: "AI Astrologer Free in Hindi: Kitna Sahi Hai?",
-  h1: "AI Astrologer Free – Chat with an AI Jyotish in Hindi, Hinglish and English (2026 Guide)",
+  title: "AI Astrologer Kitna Sahi Hai? Pandit vs AI",
+  h1: "AI Astrologer Kitna Sahi Hai? Kaise Kaam Karta Hai, Seemayein",
   description:
-    "Kya AI astrologer bharosemand hai? Yeh aapki kundli kaise padhta hai, AI vs pandit, Hindi aur Hinglish examples, accuracy ki seemayein aur privacy.",
-  keyword: "ai astrologer",
+    "AI astrologer kitna sahi hai? Yeh kundli kaise padhta hai, AI vs pandit, Hindi-Hinglish examples, accuracy ki seemayein aur privacy — bina hype ke.",
+  keyword: "ai astrologer kitna sahi hai",
   author: "founder",
   published: "2026-11-04",
   updated: "2026-11-09",
