@@ -219,6 +219,11 @@ const freeAiKundli: Post = {
   intro:
     "A Janam Kundli is the starting point of every Vedic astrology reading, but most people get stuck after the chart appears: twelve boxes, planet abbreviations and numbers. This guide focuses on making an accurate chart: which birth details you need, the steps to follow, the mistakes that produce a wrong kundli, and how to ask an AI astrologer to explain the result in plain English, Hindi or Hinglish. If you already have a chart and want to learn to read it, start with our [AI kundli reader guide](/blog/ai-kundli-reader) instead.",
   body: [
+    { type: "h2", text: "Short answer: free kundli online kaise banayein?" },
+    {
+      type: "p",
+      text: "Free Janam Kundli ke liye teen cheezein chahiye: janam tarikh, sahi janam samay aur janam sthan. [Free AI kundli](/kundli) page par yeh details daalein, sign-up ki zaroorat nahi. Samay galat ho to Lagna aur bhav badal sakte hain. Chart ka matlab AI astrologer se Hindi mein poochhne ke liye free account banana hota hai.",
+    },
     { type: "h2", text: "What is a Janam Kundli?" },
     {
       type: "p",
@@ -724,6 +729,11 @@ const kundliMilanOnlineFree: Post = {
   intro:
     "In most Indian families, the first serious step after a rishta is suggested is not the meeting over chai, it is the kundli milan. Parents in Delhi, Jaipur, Lucknow, Pune, Chennai and Kolkata still send the boy's and girl's birth details to a trusted pandit and wait anxiously for one number: how many gun matched out of 36. Today you can do the same kundli matching online free in a few seconds. This guide explains how gun milan works, what each of the eight kootas means, which score is considered good for shaadi, how Nadi dosha, Bhakoot dosha and Manglik dosha are judged, and how to read the result sensibly. When you are ready, open the [free kundli matching tool](/matching) and enter both birth details.",
   body: [
+    { type: "h2", text: "Short answer: kundli milan kaise hota hai?" },
+    {
+      type: "p",
+      text: "Kundli milan (Ashtakoot gun milan) mein ladke aur ladki ki Chandra rashi aur nakshatra se 8 koot milaaye jaate hain, jinke kul 36 gun hote hain. 18 se kam gun paramparik roop se theek nahi maane jaate, 18–24 average aur 25–32 bahut achha. Score ke saath Nadi, Bhakoot aur Manglik alag se zaroor dekhein.",
+    },
     { type: "h2", text: "What is kundli milan (gun milan)?" },
     {
       type: "p",
@@ -915,6 +925,11 @@ const manglikDoshaMeaning: Post = {
   intro:
     '"Ladki Manglik hai" is probably the most anxious sentence in an Indian rishta conversation. In many families, the moment a pandit says mangal dosh (मंगल दोष), the mood in the room changes and a good match is quietly dropped. Yet Manglik dosha — मांगलिक दोष, Kuja dosha in the South, Bhaum dosha in older books — is one of the most misunderstood ideas in Vedic astrology. Mars falls in one of the so-called Manglik houses in roughly half of all charts, traditions disagree about which houses even count, and the same tradition lists a long set of conditions under which the dosha is considered weak or cancelled. This guide explains what Manglik dosha actually means, how it is calculated from the Lagna, the Moon and Venus, how high Manglik differs from anshik Manglik, which cancellation rules are commonly used, whether the dosha really ends at 28, and which remedies are traditionally followed — in calm language, with no fear and no guarantees. If you only want to know "main Manglik hoon ya nahi", start with the free [Manglik dosha calculator](/manglik).',
   body: [
+    { type: "h2", text: "Short answer: Manglik dosha kya hai?" },
+    {
+      type: "p",
+      text: "Manglik (Mangal) dosha tab maana jaata hai jab Mangal kundli ke 1st, 2nd, 4th, 7th, 8th ya 12th ghar mein ho, jise Lagna, Chandra aur Shukra se dekha jaata hai. Yeh 36 gun ka hissa nahi hai. Kayi parihar (cancellation) rules hain, aur dono partner milti-julti strength ke Manglik hon to dosh aam taur par cancel maana jaata hai.",
+    },
     {
       type: "p",
       text: "Written in plain English, with the Hinglish words families actually use during matching: mangal dosh, manglik, anshik, parihar, nivaran, upay, rishta.",
@@ -1996,6 +2011,11 @@ const rashifal2027: Post = {
   intro:
     "Every November, millions of people in India start searching for their varshik rashifal for the coming year. 2027 is a genuinely eventful year in Vedic astrology: Shani (Saturn) leaves Meena and enters Mesh for the first time in about 30 years, Guru (Jupiter) spends the first half of the year exalted in Kark, and Rahu–Ketu sit on the Makar–Kark axis for the whole year. This rashifal 2027 explains each big gochar (transit) with dates in IST, then gives a practical horoscope 2027 for all 12 rashis — career and naukri, love and shaadi, dhan, health and one simple upay each. Everything is calculated in the sidereal zodiac with the Lahiri ayanamsa, the system used by Indian panchangs, and read from your Moon sign (Chandra rashi).",
   body: [
+    { type: "h2", text: "Short answer: 2027 ka rashifal kaisa hai?" },
+    {
+      type: "p",
+      text: "2027 ke do bade gochar hain: Guru 25 January se 26 June tak Kark mein uchch rehta hai, aur Shani 3 June ko Mesh mein aata hai, phir vakri hokar 20 October ko wapas Meen mein jaata hai. Pehla half nayi shuruaat ke liye behtar maana jaata hai, doosra half mehnat aur kaam poora karne ke liye.",
+    },
     { type: "h2", text: "Rashifal 2027 overview: varshik rashifal at a glance" },
     {
       type: "p",
@@ -2393,6 +2413,11 @@ const kaalSarpDosh: Post = {
   intro:
     '"Pandit ji ne kaha meri kundli mein Kaal Sarp Dosh hai — ab kya hoga?" Few phrases in Indian astrology cause as much worry as this one. Kaal Sarp Dosh (also called Kaal Sarp Yog) is said to form when all seven planets sit on one side of the Rahu–Ketu axis in a birth chart. In this guide we explain, in plain language, what Kaal Sarp Dosh is, why it is said to happen, how to check it in your own kundli, the 12 commonly named types including Takshak, the effects people associate with it, and practical upay and nivaran — including what the well-known pujas at Trimbakeshwar and Ujjain actually involve. We also do something many articles skip: we separate what the classical texts say from later, popular practice, so you can make calm, informed decisions instead of fearful ones.',
   body: [
+    { type: "h2", text: "Short answer: Kaal Sarp Dosh kya hai?" },
+    {
+      type: "p",
+      text: "Kaal Sarp Dosh tab kaha jaata hai jab saaton grah (Surya se Shani tak) Rahu aur Ketu ke beech ek hi taraf hon. Ek bhi grah bahar ho to zyaadatar astrologer poora dosh nahi maante. Yeh naam BPHS jaise classical granthon mein nahi milta. Asar poori kundli par nirbhar hai, aur mehngi puja zaroori nahi hai.",
+    },
     {
       type: "p",
       text: "Written in plain English, with the Hinglish terms you'll hear from a pandit: yog, lakshan, upay, nivaran.",
@@ -2639,6 +2664,11 @@ const nadiDosha: Post = {
   intro:
     '"Gun to 26 mil gaye, par Nadi mein zero hai — ab kya karein?" In shaadi season, this is one of the most common worries in Indian families. Nadi Dosha is the single biggest deduction in kundli milan, and its traditional link with health and children makes it sound frightening. In this guide we explain what Nadi Dosha actually is, the three nadis — Adi, Madhya and Antya — with a complete, checked table of all 27 nakshatras, how to check it in your own kundli matching, the classical exceptions under which it is considered cancelled, and what a sensible family should really look at before deciding. No fear, no upsell — just the rules, and how to read them.',
   body: [
+    { type: "h2", text: "Short answer: Nadi Dosha kya hai?" },
+    {
+      type: "p",
+      text: "Nadi Dosha tab banta hai jab ladke aur ladki ka Chandra nakshatra ek hi nadi (Adi, Madhya ya Antya) mein ho. Same nadi par Nadi koot 8 mein se 0 gun deta hai, alag nadi par poore 8. Same rashi alag nakshatra, ya same nakshatra alag rashi ya pada ho to ise aam taur par cancel maana jaata hai.",
+    },
     {
       type: "p",
       text: "This guide is in simple English, using the Hinglish words families and pandits actually use: gun, nadi, parihar, shaadi.",
@@ -4179,7 +4209,7 @@ const vivahMuhurat2027: Post = {
   published: "2026-11-16",
   updated: "2026-11-16",
   intro:
-    "2027 mein shaadi ki shubh tarikh 15 January se 14 December tak hain, aur un mein se 94 dates aisi hain jin par do alag panchang aapas mein sehmat hain. May (18 dates) aur June (16) sabse khule mahine hain; August, September aur October mein ek bhi date nahi hai. Neeche har mahine ki table hai — tarikh, din, muhurat window New Delhi IST mein, nakshatra aur tithi — plus yeh samjhaya gaya hai ki jo mahine band hain woh kyun band hain. Ek baat shuru mein hi saaf kar dein: yeh panchang shuddhi hai, lagna shuddhi nahi. Date shortlist karne ke liye isko use karein, phir [kundli matching](/matching) se dono charts dekhein aur final tarikh apne purohit se confirm karayein.",
+    "Drik Panchang (New Delhi) 2027 mein shaadi ki 96 shubh tarikh deta hai, 15 January se 14 December tak; is page par woh 94 hain jin par Drik aur GaneshaSpeaks dono sehmat hain. Baaki do, 24 January aur 1 July, sirf Drik par hain, GaneshaSpeaks par nahi, isliye unhein table se bahar rakh kar neeche alag se bataya gaya hai. May (18 dates) aur June (16) sabse khule mahine hain; August, September aur October mein ek bhi date nahi hai. Neeche har mahine ki table hai — tarikh, din, muhurat window New Delhi IST mein, nakshatra aur tithi — plus yeh samjhaya gaya hai ki jo mahine band hain woh kyun band hain. Ek baat shuru mein hi saaf kar dein: yeh panchang shuddhi hai, lagna shuddhi nahi. Date shortlist karne ke liye isko use karein, phir [kundli matching](/matching) se dono charts dekhein aur final tarikh apne purohit se confirm karayein.",
   body: [
     {
       type: "p",
