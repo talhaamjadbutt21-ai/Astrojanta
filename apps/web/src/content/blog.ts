@@ -7673,12 +7673,14 @@ const january2027ShaadiMuhurat: Post = {
   slug: "january-2027-shaadi-muhurat",
   title: "January 2027 Shaadi Muhurat: 8 Shubh Tarikh",
   h1: "January 2027 Shaadi Muhurat – 8 Shubh Tarikh, Time aur Nakshatra",
-  description: "January 2027 mein shaadi ki 8 shubh tarikh (15–31 Jan): har din ka muhurat time, nakshatra, tithi. 1–14 Jan kyun band, 24 Jan ka sach, date kaise chunein.",
+  description:
+    "January 2027 mein shaadi ki 8 shubh tarikh (15–31 Jan): har din ka muhurat time, nakshatra, tithi. 1–14 Jan kyun band, 24 Jan ka sach, date kaise chunein.",
   keyword: "january 2027 shaadi muhurat",
   author: "founder",
   published: "2026-12-01",
   updated: "2026-12-01",
-  intro: "Rishta pakka ho gaya hai aur ghar mein sawaal hai: January 2027 mein shaadi ki shubh tarikh kaunsi hai? Seedha jawab — January mein shaadi ka season 15 tarikh ko khulta hai, aur 15 se 31 January ke beech 8 tarikh aisi hain jin par do alag panchang, Drik Panchang (New Delhi) aur GaneshaSpeaks, dono sehmat hain. Is guide mein har tarikh ka muhurat time, nakshatra aur tithi ek table mein hai, saath mein yeh bhi ki 1 se 14 January band kyun hai, beech ki tarikh kyun chhooti, 24 January sirf ek panchang par kyun hai, aur 8 mein se apne parivaar ke liye sahi date kaise chunein. Poore saal ki list hamare [Vivah Muhurat 2027](/blog/vivah-muhurat-2027) page par hai.",
+  intro:
+    "Rishta pakka ho gaya hai aur ghar mein sawaal hai: January 2027 mein shaadi ki shubh tarikh kaunsi hai? Seedha jawab — January mein shaadi ka season 15 tarikh ko khulta hai, aur 15 se 31 January ke beech 8 tarikh aisi hain jin par do alag panchang, Drik Panchang (New Delhi) aur GaneshaSpeaks, dono sehmat hain. Is guide mein har tarikh ka muhurat time, nakshatra aur tithi ek table mein hai, saath mein yeh bhi ki 1 se 14 January band kyun hai, beech ki tarikh kyun chhooti, 24 January sirf ek panchang par kyun hai, aur 8 mein se apne parivaar ke liye sahi date kaise chunein. Poore saal ki list hamare [Vivah Muhurat 2027](/blog/vivah-muhurat-2027) page par hai.",
   body: [
     {
       type: "h2",
@@ -7698,31 +7700,10 @@ const january2027ShaadiMuhurat: Post = {
     },
     {
       type: "table",
-      head: [
-        "Tarikh",
-        "Din",
-        "Muhurat (Drik, New Delhi)",
-        "Nakshatra",
-        "Tithi",
-        "GaneshaSpeaks time",
-      ],
+      head: ["Tarikh", "Din", "Muhurat (Drik, New Delhi)", "Nakshatra", "Tithi", "GaneshaSpeaks time"],
       rows: [
-        [
-          "15 Jan",
-          "Friday",
-          "07:15 AM to 02:13 PM",
-          "Revati",
-          "Saptami",
-          "07:25 AM to 02:10 PM",
-        ],
-        [
-          "18 Jan",
-          "Monday",
-          "09:05 PM to 09:12 PM",
-          "Rohini, Krittika",
-          "Ekadashi",
-          "09:07 PM to 09:09 PM",
-        ],
+        ["15 Jan", "Friday", "07:15 AM to 02:13 PM", "Revati", "Saptami", "07:25 AM to 02:10 PM"],
+        ["18 Jan", "Monday", "09:05 PM to 09:12 PM", "Rohini, Krittika", "Ekadashi", "09:07 PM to 09:09 PM"],
         [
           "19 Jan",
           "Tuesday",
@@ -7731,14 +7712,7 @@ const january2027ShaadiMuhurat: Post = {
           "Dwadashi, Trayodashi",
           "07:51 AM to 07:20 AM (20 Jan)",
         ],
-        [
-          "20 Jan",
-          "Wednesday",
-          "07:14 AM to 04:17 PM",
-          "Mrigashira",
-          "Trayodashi",
-          "07:25 AM to 04:14 PM",
-        ],
+        ["20 Jan", "Wednesday", "07:14 AM to 04:17 PM", "Mrigashira", "Trayodashi", "07:25 AM to 04:14 PM"],
         [
           "26 Jan",
           "Tuesday",
@@ -7747,30 +7721,9 @@ const january2027ShaadiMuhurat: Post = {
           "Panchami, Shashthi",
           "08:20 PM to 07:18 AM (27 Jan)",
         ],
-        [
-          "27 Jan",
-          "Wednesday",
-          "07:12 AM to 11:56 PM",
-          "Hasta",
-          "Shashthi",
-          "07:23 AM to 11:53 PM",
-        ],
-        [
-          "30 Jan",
-          "Saturday",
-          "03:55 AM to 07:10 AM (31 Jan)",
-          "Anuradha",
-          "Navami",
-          "03:57 AM to 07:17 AM (31 Jan)",
-        ],
-        [
-          "31 Jan",
-          "Sunday",
-          "07:10 AM to 07:34 PM",
-          "Anuradha",
-          "Dashami",
-          "07:22 AM to 07:31 PM",
-        ],
+        ["27 Jan", "Wednesday", "07:12 AM to 11:56 PM", "Hasta", "Shashthi", "07:23 AM to 11:53 PM"],
+        ["30 Jan", "Saturday", "03:55 AM to 07:10 AM (31 Jan)", "Anuradha", "Navami", "03:57 AM to 07:17 AM (31 Jan)"],
+        ["31 Jan", "Sunday", "07:10 AM to 07:34 PM", "Anuradha", "Dashami", "07:22 AM to 07:31 PM"],
       ],
     },
     {
@@ -7828,31 +7781,13 @@ const january2027ShaadiMuhurat: Post = {
     },
     {
       type: "table",
-      head: [
-        "Tarikh",
-        "Drik Panchang ki wajah",
-      ],
+      head: ["Tarikh", "Drik Panchang ki wajah"],
       rows: [
-        [
-          "16, 17 Jan",
-          "Shubh nakshatra uplabdh nahi",
-        ],
-        [
-          "21, 22, 23 Jan",
-          "Shubh nakshatra uplabdh nahi",
-        ],
-        [
-          "25 Jan",
-          "Shubh nakshatra hai, par ashubh yoga use dushit kar raha hai",
-        ],
-        [
-          "28 Jan",
-          "Shubh nakshatra hai, par ashubh yoga use dushit kar raha hai",
-        ],
-        [
-          "29 Jan",
-          "Din ke zyaadatar hisse par ashubh yoga",
-        ],
+        ["16, 17 Jan", "Shubh nakshatra uplabdh nahi"],
+        ["21, 22, 23 Jan", "Shubh nakshatra uplabdh nahi"],
+        ["25 Jan", "Shubh nakshatra hai, par ashubh yoga use dushit kar raha hai"],
+        ["28 Jan", "Shubh nakshatra hai, par ashubh yoga use dushit kar raha hai"],
+        ["29 Jan", "Din ke zyaadatar hisse par ashubh yoga"],
       ],
     },
     {
