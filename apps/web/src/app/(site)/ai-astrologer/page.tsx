@@ -300,6 +300,13 @@ export default function AiAstrologerPage() {
             a free account to open the AI astrologer chat for your saved profile.
           </p>
           <p className={p}>
+            Chart ka matlab samajhna hai? Step by step guide:{" "}
+            <Link href="/blog/ai-kundli-reader" className={a}>
+              kundli kaise padhein
+            </Link>{" "}
+            — Lagna, 12 bhav, grah aur dasha.
+          </p>
+          <p className={p}>
             For a longer walkthrough with Hindi and Hinglish question examples, read our guide{" "}
             <Link href="/blog/ai-astrologer-free-hindi" className={a}>
               AI astrologer free: chat with an AI jyotish in Hindi &amp; English

@@ -4,8 +4,8 @@
  */
 export type Block =
   | { type: "p"; text: string }
-  | { type: "h2"; text: string }
-  | { type: "h3"; text: string }
+  | { type: "h2"; text: string; id?: string }
+  | { type: "h3"; text: string; id?: string }
   | { type: "ul"; items: string[] }
   | { type: "table"; head: string[]; rows: string[][] };
 
@@ -32,14 +32,18 @@ const mercuryRetrograde2026: Post = {
     "Budh vakri 2026: Mercury retrograde dates in IST, rashi-wise effects on career aur paisa, kya karein aur kya na karein, plus simple Budh upay.",
   keyword: "budh vakri 2026",
   published: "2026-10-26",
-  updated: "2026-11-03",
+  updated: "2026-12-02",
   intro:
-    "Mercury — Budh in Vedic astrology — turned retrograde (vakri) on 24 October 2026 and stays retrograde until 13 November 2026. This is the third and final Mercury retrograde of the year. Below you will find the exact dates in Indian time, where Mercury is in the sidereal (Vedic) zodiac, what a retrograde actually means, how it may play out for your Moon sign, and a practical list of what to do and what to avoid.",
+    "Budh vakri 2026 mein teen baar hui: 26 February se 21 March, 29 June se 24 July, aur 24 October se 13 November (IST, New Delhi). Teeno daur ab khatam ho chuke hain. Neeche har daur ki date, rashi-wise asar, kya karein aur kya na karein, aur apni kundli mein Budh vakri ka matlab diya gaya hai.",
   body: [
+    {
+      type: "p",
+      text: "Mercury — Budh in Vedic astrology — turned retrograde (vakri) on 24 October 2026 and stayed retrograde until 13 November 2026. This was the third and final Mercury retrograde of 2026. Below you will find the exact dates in Indian time, where Mercury was in the sidereal (Vedic) zodiac, what a retrograde actually means, how it played out for your Moon sign, and a practical list of what to do and what to avoid during a Mercury retrograde.",
+    },
     { type: "h2", text: "Budh vakri 2026 dates (Mercury retrograde in IST)" },
     {
       type: "p",
-      text: "Mercury has three retrograde periods in 2026. The first ran from 26 February to 21 March (in Kumbha), the second from 29 June to 24 July (Karka back into Mithuna), and the third is the one happening now:",
+      text: "Mercury has three retrograde periods in 2026. The first ran from 26 February to 21 March (in Kumbha), the second from 29 June to 24 July (Karka back into Mithuna), and the third ran from 24 October to 13 November:",
     },
     {
       type: "table",
@@ -52,7 +56,7 @@ const mercuryRetrograde2026: Post = {
     },
     {
       type: "p",
-      text: "Station times are given for New Delhi in IST and can differ by a few minutes between panchangs, because a planet barely moves near its station — what matters is the day, not the minute. Many Western websites say this retrograde happens “in Scorpio”. That is true in the tropical zodiac. In Vedic astrology, which uses the sidereal zodiac with the Lahiri ayanamsa (roughly 24° in 2026), the whole retrograde stays inside Tula (Libra). That is why your Vedic reading of this period can differ from a Western horoscope.",
+      text: "All three 2026 retrograde periods were re-checked against Drik Panchang (New Delhi) on 2 December 2026. Station times are given for New Delhi in IST and can differ by a few minutes between panchangs, because a planet barely moves near its station — what matters is the day, not the minute. Many Western websites said this retrograde happened “in Scorpio”. That is true in the tropical zodiac. In Vedic astrology, which uses the sidereal zodiac with the Lahiri ayanamsa (roughly 24° in 2026), the whole retrograde stayed inside Tula (Libra). That is why your Vedic reading of this period can differ from a Western horoscope.",
     },
     {
       type: "p",
@@ -73,24 +77,24 @@ const mercuryRetrograde2026: Post = {
       text: "Vedic astrology is also less fearful of retrograde planets than popular culture is. Classical texts often treat a retrograde planet as strong (cheshta bala is high when a planet is vakri), and a retrograde Mercury in a birth chart is not a defect. The transit is best read as a change of pace, not a curse.",
     },
 
-    { type: "h2", text: "Why Tula (Libra) matters this time" },
+    { type: "h2", text: "Why Tula (Libra) mattered this time" },
     {
       type: "p",
       text: "Tula is ruled by Venus and is the sign of balance, partnership, agreements and fair exchange. Mercury is friendly with Venus, so Mercury in Tula is comfortable — diplomatic, tactful and focused on negotiation. Retrograde, that energy tends to show up as second thoughts about agreements, old conversations with partners or clients resurfacing, and a need to rebalance give-and-take in relationships and business.",
     },
     {
       type: "p",
-      text: "Venus is also retrograde for much of this period (from early October to mid-November 2026), moving back through Tula into Kanya. When the sign lord and the planet in it are both retrograde, the review theme around relationships, money and agreements is emphasised. If you have been meaning to have an honest conversation about a partnership, this is a natural season for it — just let decisions settle after both planets turn direct.",
+      text: "Venus was also retrograde for much of this period (from early October to mid-November 2026), moving back through Tula into Kanya. When the sign lord and the planet in it are both retrograde, the review theme around relationships, money and agreements is emphasised. If you have been meaning to have an honest conversation about a partnership, this was a natural season for it — and decisions are best let settle after both planets turn direct.",
     },
     {
       type: "p",
-      text: "Mercury moves back over Vishakha and Swati nakshatras. Vishakha is goal-driven and associated with determination; Swati, ruled by Rahu, is associated with independence, trade and movement. Practically, this suggests reviewing goals and business plans rather than launching new ventures.",
+      text: "Mercury moved back over Vishakha and Swati nakshatras. Vishakha is goal-driven and associated with determination; Swati, ruled by Rahu, is associated with independence, trade and movement. Practically, this suggested reviewing goals and business plans rather than launching new ventures.",
     },
 
     { type: "h2", text: "Mercury retrograde effects by Rashi (Moon sign)" },
     {
       type: "p",
-      text: "In Vedic transit reading (gochar), the effect depends on which house from your Moon sign the planet is moving through. Below is the general picture for each Rashi. Treat it as a starting point: your Lagna, your natal Mercury and your current [dasha](/blog/vimshottari-mahadasha) change how strongly you feel any transit. Apni Vedic rashi nahi pata? See [rashi kaise pata kare](/blog/rashi-kaise-pata-kare). For a reading based on your own chart, ask the [AI astrologer](/ai-astrologer).",
+      text: "In Vedic transit reading (gochar), the effect depends on which house from your Moon sign the planet is moving through. Below is the general picture for each Rashi (written for the October–November 2026 retrograde, which has now ended; the same house-by-house logic applies to any Mercury retrograde). Treat it as a starting point: your Lagna, your natal Mercury and your current [dasha](/blog/vimshottari-mahadasha) change how strongly you feel any transit. Apni Vedic rashi nahi pata? See [rashi kaise pata kare](/blog/rashi-kaise-pata-kare). For a reading based on your own chart, ask the [AI astrologer](/ai-astrologer).",
     },
     {
       type: "ul",
@@ -101,7 +105,7 @@ const mercuryRetrograde2026: Post = {
         "Karka (Cancer) — 4th house: home, family and property. Expect repairs, family discussions and possibly delays in property paperwork. Back up home devices and read rental or property documents twice.",
         "Simha (Leo) — 3rd house: communication, siblings, short trips and media. Messages can be misread, so proofread and confirm plans. A good time to rewrite, edit and reconnect with siblings.",
         "Kanya (Virgo) — 2nd house: Mercury is your Rashi lord. Money, savings and speech are highlighted. Review budgets and subscriptions, and think before speaking in family matters.",
-        "Tula (Libra) — 1st house: the retrograde is in your own sign, so personal plans and how you present yourself are under review. You may rethink a personal goal or appearance. Avoid impulsive commitments; reflect first.",
+        "Tula (Libra) — 1st house: the retrograde was in your own sign, so personal plans and how you present yourself came under review. You may rethink a personal goal or appearance. Avoid impulsive commitments; reflect first.",
         "Vrishchika (Scorpio) — 12th house: expenses, foreign links, sleep and solitude. Watch hidden costs and travel bookings. Rest, reflection and finishing pending matters work better than new starts.",
         "Dhanu (Sagittarius) — 11th house: income, networks and long-term goals. Old contacts can bring opportunities back. Re-examine goals and follow up on payments owed to you.",
         "Makara (Capricorn) — 10th house: career and reputation. Projects may need revisions, approvals can be slow, and miscommunication with seniors is possible. Document decisions and confirm instructions in writing.",
@@ -111,13 +115,13 @@ const mercuryRetrograde2026: Post = {
     },
     {
       type: "p",
-      text: "If your natal Mercury, Lagna or Moon is close to the 11°–27° range of Tula, the retrograde passes over that point three times (before, during and after the retrograde), so the themes can feel more personal. Your [free Kundli](/kundli) shows the exact degrees of your planets.",
+      text: "If your natal Mercury, Lagna or Moon is close to the 11°–27° range of Tula, the retrograde passed over that point three times (before, during and after the retrograde), so the themes can feel more personal. Your [free Kundli](/kundli) shows the exact degrees of your planets.",
     },
 
     { type: "h2", text: "What to avoid during Mercury retrograde" },
     {
       type: "p",
-      text: "Nothing on this list is forbidden; it is about lowering the chance of avoidable mistakes during a period traditionally linked with miscommunication and delays.",
+      text: "Nothing on this list is forbidden; it is about lowering the chance of avoidable mistakes during any retrograde period, which is traditionally linked with miscommunication and delays.",
     },
     {
       type: "ul",
@@ -138,7 +142,7 @@ const mercuryRetrograde2026: Post = {
         "Review and revise: edit drafts, update your CV, refine business plans.",
         "Reconnect: reply to old messages, resolve pending misunderstandings, thank people you lost touch with.",
         "Repair and back up: fix devices, update software, back up phones and files.",
-        "Research before deciding: gather information now and act after 13 November, ideally after the shadow period ends.",
+        "Research before deciding: gather information first and act after Mercury turns direct (on 13 November in 2026), ideally after the shadow period ends.",
         "Study and revise for exams — revision suits a retrograde better than starting a new syllabus.",
         "Finish pending paperwork you have been putting off.",
       ],
@@ -170,13 +174,13 @@ const mercuryRetrograde2026: Post = {
     },
     {
       type: "p",
-      text: "Relationship questions during this Venus–Mercury retrograde season are common. If you are evaluating a match, a [Kundli matching](/matching) report and a [Manglik check](/manglik) give you objective chart information to discuss calmly, instead of making a rushed decision.",
+      text: "Relationship questions during a Venus–Mercury retrograde season are common. If you are evaluating a match, a [Kundli matching](/matching) report and a [Manglik check](/manglik) give you objective chart information to discuss calmly, instead of making a rushed decision.",
     },
 
     { type: "h2", text: "Ask the AI astrologer about your own chart" },
     {
       type: "p",
-      text: "Generic Rashi predictions can only go so far. Astrojanta's [Vedic AI astrologer](/ai-astrologer) reads your actual Kundli — Lagna, Moon, houses and current dasha — and can explain how this Mercury retrograde interacts with your chart, in Hindi, Hinglish or English. Start with your free Kundli (no sign-up needed), create a free account to open the AI chat, then ask something specific, like “Which house is Mercury retrograde transiting for me, and what should I review at work?”",
+      text: "Generic Rashi predictions can only go so far. Astrojanta's [Vedic AI astrologer](/ai-astrologer) reads your actual Kundli — Lagna, Moon, houses and current dasha — and can explain how a Mercury retrograde interacts with your chart, in Hindi, Hinglish or English. Start with your free Kundli (no sign-up needed), create a free account to open the AI chat, then ask something specific, like “Which house is Mercury retrograde transiting for me, and what should I review at work?”",
     },
   ],
   faqs: [
@@ -222,7 +226,7 @@ const freeAiKundli: Post = {
     { type: "h2", text: "Short answer: free kundli online kaise banayein?" },
     {
       type: "p",
-      text: "Free Janam Kundli ke liye teen cheezein chahiye: janam tarikh, sahi janam samay aur janam sthan. [Free AI kundli](/kundli) page par yeh details daalein, sign-up ki zaroorat nahi. Samay galat ho to Lagna aur bhav badal sakte hain. Chart ka matlab AI astrologer se Hindi mein poochhne ke liye free account banana hota hai.",
+      text: "Free Janam Kundli ke liye teen cheezein chahiye: janam tarikh, sahi janam samay aur janam sthan. [Janam kundli by date of birth](/kundli) page par yeh details daalein, sign-up ki zaroorat nahi. Samay galat ho to Lagna aur bhav badal sakte hain. Chart ka matlab AI astrologer se Hindi mein poochhne ke liye free account banana hota hai.",
     },
     { type: "h2", text: "What is a Janam Kundli?" },
     {
@@ -403,11 +407,15 @@ const aiKundliReader: Post = {
     "Kundli bani hui hai par samajh nahi aati? Step by step padhna seekhiye: Lagna, 12 bhav, 9 grah aur dasha, plus AI kundli reader se free explanation.",
   keyword: "kundli kaise dekhein",
   published: "2026-10-30",
-  updated: "2026-11-09",
+  updated: "2026-12-02",
   intro:
-    'Searching for a "kundalini reader AI" usually means one thing: you have a kundli (or want one) and you would like someone — or something — to explain it. This guide shows how to read your kundali step by step, what the Lagna, houses and planets actually mean, and how an [AI kundli reader](/kundli) turns a confusing chart into plain answers in English, Hindi or Hinglish. We will also clear up the common mix-up between kundli (a birth chart) and kundalini (a yoga term). Don\'t have a chart yet? Make one first with our [free AI kundli guide](/blog/free-ai-kundli-online), then come back here to read it.',
+    "Kundli kaise padhein: pehle Lagna dekhein, phir 12 bhav ginein, 9 grah unke bhav mein rakhein, apne sawaal wala bhav chunein, aur aakhir mein dasha se timing jodein. Neeche har step simple bhasha mein hai. Kundli nahi bani hai to [free kundli](/kundli) bana lein, ya [AI astrologer](/ai-astrologer) se apni kundli ka matlab poochein.",
   body: [
     { type: "h2", text: "Kundli, kundali, kundalini — which one are you looking for?" },
+    {
+      type: "p",
+      text: 'Searching for a "kundalini reader AI" usually means one thing: you have a kundli (or want one) and you would like someone — or something — to explain it. This guide shows how to read your kundali step by step, what the Lagna, houses and planets actually mean, and how an [AI kundli reader](/kundli) turns a confusing chart into plain answers in English, Hindi or Hinglish. We will also clear up the common mix-up between kundli (a birth chart) and kundalini (a yoga term). Don\'t have a chart yet? Make one first with our [free AI kundli guide](/blog/free-ai-kundli-online), then come back here to read it.',
+    },
     {
       type: "p",
       text: "Kundli and kundali are two spellings of the same word: कुंडली, the Vedic birth chart. It is also called a Janam Kundli, Janam Patri or horoscope. It maps where the Sun, Moon and planets were, and which sign was rising, at the exact time and place you were born.",
@@ -725,7 +733,7 @@ const kundliMilanOnlineFree: Post = {
     "Kundli milan kaise karein? 8 koot aur 36 gun ka matlab, kitne gun achhe hain, Nadi-Bhakoot dosha, Manglik aur parihar — step by step, saral bhasha mein.",
   keyword: "kundli milan kaise karein",
   published: "2026-11-01",
-  updated: "2026-11-01",
+  updated: "2026-12-02",
   intro:
     "In most Indian families, the first serious step after a rishta is suggested is not the meeting over chai, it is the kundli milan. Parents in Delhi, Jaipur, Lucknow, Pune, Chennai and Kolkata still send the boy's and girl's birth details to a trusted pandit and wait anxiously for one number: how many gun matched out of 36. Today you can do the same kundli matching online free in a few seconds. This guide explains how gun milan works, what each of the eight kootas means, which score is considered good for shaadi, how Nadi dosha, Bhakoot dosha and Manglik dosha are judged, and how to read the result sensibly. When you are ready, open the [free kundli matching tool](/matching) and enter both birth details.",
   body: [
@@ -839,9 +847,9 @@ const kundliMilanOnlineFree: Post = {
       type: "ul",
       items: [
         "Collect birth details: Date of birth, time of birth and place of birth (city and state) for both the ladka and the ladki. Birth certificates or hospital records are most reliable.",
-        "Open the matching tool: Go to [kundli matching](/matching) and enter both sets of details.",
+        "Open the matching tool: Go to the [ashtakoot milan](/matching) tool and enter both sets of details.",
         "Read the score: You will see each koota, the total out of 36 and any Nadi or Bhakoot dosha.",
-        "Check Manglik status: Run the [Manglik check](/manglik) for both, since it is not part of the 36 gun.",
+        "Check Manglik status: Run the [Mangal dosha calculator](/manglik) for both, since it is not part of the 36 gun.",
         'Ask follow-up questions: Use the [AI astrologer](/ai-astrologer) to ask in Hindi, Hinglish or English, for example "Kya Nadi dosha cancel ho raha hai?" or "Shaadi ke baad finances kaise rahenge?"',
       ],
     },
@@ -874,6 +882,10 @@ const kundliMilanOnlineFree: Post = {
     {
       type: "p",
       text: "Gun milan is a traditional filter, not a verdict on two people. It does not measure values, communication, education, finances or how families treat each other. Many happy marriages have modest scores, and high scores do not guarantee harmony. Use the result as one input alongside meeting each other, talking openly and, if needed, consulting an experienced astrologer for the full charts.",
+    },
+    {
+      type: "p",
+      text: "Milan theek lage aur shaadi ki tareekh chunni ho, to [vivah muhurat 2027](/blog/vivah-muhurat-2027) mein mahine-wise shubh tarikhein hain, aur [January 2027 shaadi muhurat](/blog/january-2027-shaadi-muhurat) mein January ki 8 tarikhein (jin par Drik Panchang aur GaneshaSpeaks dono sehmat hain) alag se di gayi hain.",
     },
   ],
   faqs: [
@@ -921,7 +933,7 @@ const manglikDoshaMeaning: Post = {
   keyword: "manglik dosha meaning",
   author: "founder",
   published: "2026-11-02",
-  updated: "2026-11-11",
+  updated: "2026-12-02",
   intro:
     '"Ladki Manglik hai" is probably the most anxious sentence in an Indian rishta conversation. In many families, the moment a pandit says mangal dosh (मंगल दोष), the mood in the room changes and a good match is quietly dropped. Yet Manglik dosha — मांगलिक दोष, Kuja dosha in the South, Bhaum dosha in older books — is one of the most misunderstood ideas in Vedic astrology. Mars falls in one of the so-called Manglik houses in roughly half of all charts, traditions disagree about which houses even count, and the same tradition lists a long set of conditions under which the dosha is considered weak or cancelled. This guide explains what Manglik dosha actually means, how it is calculated from the Lagna, the Moon and Venus, how high Manglik differs from anshik Manglik, which cancellation rules are commonly used, whether the dosha really ends at 28, and which remedies are traditionally followed — in calm language, with no fear and no guarantees. If you only want to know "main Manglik hoon ya nahi", start with the free [Manglik dosha calculator](/manglik).',
   body: [
@@ -1254,7 +1266,11 @@ const manglikDoshaMeaning: Post = {
     { type: "h2", text: "Bottom line" },
     {
       type: "p",
-      text: "Manglik dosha means Mars sits in the 1st, 2nd, 4th, 7th, 8th or 12th house, counted from the Lagna and often from the Moon and Venus as well. It describes one chart rather than a pair, it is not part of the 36 gun, and it is common — six of twelve houses qualify. Traditions disagree about the 2nd house and about Venus; the dosha is graded from anshik to high; a long list of traditional cancellations applies, the most common being a Manglik partner; and the age 28 belief is a softening idea, not a rule. None of it is a verdict on a marriage. Find out where Mars actually sits with the free [Manglik check](/manglik), read it together with [kundli matching](/matching) for both charts, and make the decision as a family with the couple's own wishes at the centre.",
+      text: "Manglik dosha means Mars sits in the 1st, 2nd, 4th, 7th, 8th or 12th house, counted from the Lagna and often from the Moon and Venus as well. It describes one chart rather than a pair, it is not part of the 36 gun, and it is common — six of twelve houses qualify. Traditions disagree about the 2nd house and about Venus; the dosha is graded from anshik to high; a long list of traditional cancellations applies, the most common being a Manglik partner; and the age 28 belief is a softening idea, not a rule. None of it is a verdict on a marriage. Find out where Mars actually sits with the free [Mangal dosha calculator](/manglik), read it together with [kundli matching](/matching) for both charts, and make the decision as a family with the couple's own wishes at the centre.",
+    },
+    {
+      type: "p",
+      text: "Manglik check aur milan ke baad shaadi ki [shaadi ki shubh tarikh](/blog/vivah-muhurat-2027) dekhni ho to wahan mahine-wise list hai, aur [January 2027 shaadi muhurat](/blog/january-2027-shaadi-muhurat) mein January ki 8 tarikhein alag se hain.",
     },
   ],
   faqs: [
@@ -1392,7 +1408,7 @@ const varnaKootaMeaning: Post = {
     { type: "h2", text: "Is Varna 0 a problem? How much does it matter?" },
     {
       type: "p",
-      text: 'Varna is the lightest koota in the 36-gun system. Losing it reduces the total by just 1 point, and there is no Varna "dosha" that astrologers treat with the seriousness of Nadi dosha (8 points) or Bhakoot dosha (7 points). A match with Varna 0 but strong Graha Maitri, Gana, Bhakoot and Nadi is generally considered far better than a match with Varna 1 and Nadi dosha.',
+      text: 'Varna is the lightest koota in the 36-gun system. Losing it reduces the total by just 1 point, and there is no Varna "dosha" that astrologers treat with the seriousness of Nadi dosha (8 points) or [Bhakoot dosha](/blog/bhakoot-dosha) (7 points). A match with Varna 0 but strong Graha Maitri, Gana, Bhakoot and Nadi is generally considered far better than a match with Varna 1 and Nadi dosha.',
     },
     {
       type: "p",
@@ -1772,7 +1788,7 @@ const shaniSadeSati2026: Post = {
   keyword: "shani sade sati 2026",
   author: "founder",
   published: "2026-11-04",
-  updated: "2026-11-04",
+  updated: "2026-12-02",
   intro:
     '"Kya meri Sade Sati chal rahi hai?" is one of the most searched astrology questions in India, and in 2026 the answer is simpler than usual. Shani (Saturn) spends the entire year in Meena rashi (Pisces), so no rashi enters or leaves Sade Sati in 2026. Kumbh (Aquarius), Meen (Pisces) and Mesh (Aries) Moon signs are under Shani Sade Sati, while Simha (Leo) and Dhanu (Sagittarius) are under Shani Dhaiya. Below you will find the exact Shani vakri and margi dates in IST, what each phase of Sade Sati means, rashi-wise effects, what really changes during the retrograde, the dates for 2027–2028, and practical, budget-friendly upay — without the fear that usually comes with the word "Shani".',
   body: [
@@ -1792,6 +1808,10 @@ const shaniSadeSati2026: Post = {
         ["Dhanu (Sagittarius)", "Shani Dhaiya – Kantaka Shani", "4th"],
         ["Vrishabh, Mithun, Kark, Kanya, Tula, Vrishchik, Makar", "No Sade Sati or Dhaiya", "3rd, 5th–7th, 9th–11th"],
       ],
+    },
+    {
+      type: "p",
+      text: "2027 ki Sade Sati aur Dhaiya ki list alag hai, kyunki Shani 3 June 2027 ko Meen se Mesh mein aata hai. Poori list ke liye [Sade Sati 2027](/blog/sade-sati-2027) dekhein.",
     },
     {
       type: "p",
@@ -2007,14 +2027,22 @@ const rashifal2027: Post = {
   keyword: "rashifal 2027",
   author: "founder",
   published: "2026-11-05",
-  updated: "2026-11-09",
+  updated: "2026-12-02",
   intro:
-    "Every November, millions of people in India start searching for their varshik rashifal for the coming year. 2027 is a genuinely eventful year in Vedic astrology: Shani (Saturn) leaves Meena and enters Mesh for the first time in about 30 years, Guru (Jupiter) spends the first half of the year exalted in Kark, and Rahu–Ketu sit on the Makar–Kark axis for the whole year. This rashifal 2027 explains each big gochar (transit) with dates in IST, then gives a practical horoscope 2027 for all 12 rashis — career and naukri, love and shaadi, dhan, health and one simple upay each. Everything is calculated in the sidereal zodiac with the Lahiri ayanamsa, the system used by Indian panchangs, and read from your Moon sign (Chandra rashi).",
+    "Varshik rashifal 2027 mein sabse bada farak do gochar se aata hai: Guru 25 January se 26 June tak Kark mein uchch rehta hai, aur Shani 3 June ko Meen se Mesh mein aata hai (20 October ko vakri hokar wapas Meen mein). Apni Chandra rashi chuniye - neeche Mesh se Meen tak har rashi ka career, shaadi, dhan, sehat aur ek saral upay hai. Poore saal ka overview chahiye to [saal 2027 kaisa rahega](/blog/saal-2027-kaisa-rahega) padhein; rashi nahi pata to [Chandra rashi calculator](/moon-sign) se dekhein.",
   body: [
-    { type: "h2", text: "Short answer: 2027 ka rashifal kaisa hai?" },
     {
       type: "p",
-      text: "2027 ke do bade gochar hain: Guru 25 January se 26 June tak Kark mein uchch rehta hai, aur Shani 3 June ko Mesh mein aata hai, phir vakri hokar 20 October ko wapas Meen mein jaata hai. Pehla half nayi shuruaat ke liye behtar maana jaata hai, doosra half mehnat aur kaam poora karne ke liye.",
+      text: "Apni rashi par seedha jaayein: [Mesh](#mesh-rashifal-2027) · [Vrishabh](#vrishabh-rashifal-2027) · [Mithun](#mithun-rashifal-2027) · [Kark](#kark-rashifal-2027) · [Singh](#singh-rashifal-2027) · [Kanya](#kanya-rashifal-2027) · [Tula](#tula-rashifal-2027) · [Vrishchik](#vrishchik-rashifal-2027) · [Dhanu](#dhanu-rashifal-2027) · [Makar](#makar-rashifal-2027) · [Kumbh](#kumbh-rashifal-2027) · [Meen](#meen-rashifal-2027)",
+    },
+    { type: "h2", text: "Horoscope 2027 India (Vedic) quick summary" },
+    {
+      type: "p",
+      text: "In the Vedic (sidereal) zodiac, Jupiter is exalted in Cancer from 25 January to 26 June 2027, and Saturn enters Aries on 3 June before returning to Pisces on 20 October. Find your Vedic moon sign first, then read your sign below.",
+    },
+    {
+      type: "p",
+      text: "Every November, millions of people in India start searching for their varshik rashifal for the coming year. 2027 is a genuinely eventful year in Vedic astrology: Shani (Saturn) leaves Meena and enters Mesh for the first time in about 30 years, Guru (Jupiter) spends the first half of the year exalted in Kark, and Rahu–Ketu sit on the Makar–Kark axis for the whole year. This rashifal 2027 explains each big gochar (transit) with dates in IST, then gives a practical horoscope 2027 for all 12 rashis — career and naukri, love and shaadi, dhan, health and one simple upay each. Everything is calculated in the sidereal zodiac with the Lahiri ayanamsa, the system used by Indian panchangs, and read from your Moon sign (Chandra rashi).",
     },
     { type: "h2", text: "Rashifal 2027 overview: varshik rashifal at a glance" },
     {
@@ -2033,7 +2061,7 @@ const rashifal2027: Post = {
     },
     {
       type: "p",
-      text: "In short, 2027 rewards patience and planning. The first half (Jupiter exalted) is better for starting things — shaadi, admission, a new job — and the second half (Saturn in Mesh, then retrograde) is better for finishing, consolidating and paying off debts. For a Hinglish rashi-by-rashi read with month-wise highlights, see our [saal 2027 ka poora overview](/blog/saal-2027-kaisa-rahega).",
+      text: "In short, 2027 rewards patience and planning. The first half (Jupiter exalted) is better for starting things — shaadi, admission, a new job — and the second half (Saturn in Mesh, then retrograde) is better for finishing, consolidating and paying off debts. For a Hinglish rashi-by-rashi read with month-wise highlights, see our [saal 2027 ka poora overview](/blog/saal-2027-kaisa-rahega). Grahan ke samay aur sutak ke liye [Grahan 2027](/blog/grahan-2027) dekhein, aur shubh kaam ke liye [Mundan Muhurat 2027](/blog/mundan-muhurat-2027) bhi.",
     },
 
     { type: "h2", text: "Gochar 2027 dates in IST (Shani, Guru, Rahu–Ketu, Mangal)" },
@@ -2074,7 +2102,7 @@ const rashifal2027: Post = {
     },
     {
       type: "p",
-      text: "Find your real Moon sign and nakshatra in a few seconds with the free [Moon sign finder](/moon-sign), or make your full [free kundli](/kundli) to also see your Lagna and running dasha. For a personal 2027 reading, ask the [AI astrologer](/ai-astrologer) in Hindi or English — for example “2027 mein meri naukri kab lagegi?” or “Shaadi ka yog kab hai?”. Our guide to the [free AI astrologer in Hindi](/blog/ai-astrologer-free-hindi) explains how to ask good questions.",
+      text: "Find your real Moon sign and nakshatra in a few seconds with the free [Chandra rashi calculator](/moon-sign), or make your full [free kundli](/kundli) to also see your Lagna and running dasha. For a personal 2027 reading, ask the [AI astrologer](/ai-astrologer) in Hindi or English — for example “2027 mein meri naukri kab lagegi?” or “Shaadi ka yog kab hai?”. Our guide to the [free AI astrologer in Hindi](/blog/ai-astrologer-free-hindi) explains how to ask good questions.",
     },
 
     { type: "h2", text: "Rashifal 2027 for all 12 rashis (varshik rashifal)" },
@@ -2083,7 +2111,7 @@ const rashifal2027: Post = {
       text: "Each reading below is based on classical gochar rules from your Moon sign: Saturn and Rahu–Ketu give their best results in the 3rd, 6th and 11th houses, and Jupiter in the 2nd, 5th, 7th, 9th and 11th. Your own dasha and birth chart decide how strongly you feel these trends, so treat this as the weather of the year, not a fixed destiny.",
     },
 
-    { type: "h3", text: "Mesh rashifal 2027 (Aries horoscope 2027)" },
+    { type: "h3", text: "Mesh rashifal 2027 (Aries horoscope 2027)", id: "mesh-rashifal-2027" },
     {
       type: "p",
       text: "Saturn moves from your 12th house onto your Moon sign on 3 June (peak of Sade Sati until 20 October), Jupiter moves between your 5th and 4th houses, and Rahu is in your 10th all year.",
@@ -2099,7 +2127,7 @@ const rashifal2027: Post = {
       ],
     },
 
-    { type: "h3", text: "Vrishabh rashifal 2027 (Taurus horoscope 2027)" },
+    { type: "h3", text: "Vrishabh rashifal 2027 (Taurus horoscope 2027)", id: "vrishabh-rashifal-2027" },
     {
       type: "p",
       text: "Saturn is in your 11th house (very good) until June, then your Sade Sati begins with Saturn in the 12th from 3 June to 20 October. Jupiter is in your 3rd and 4th houses; Rahu is in your 9th.",
@@ -2115,7 +2143,7 @@ const rashifal2027: Post = {
       ],
     },
 
-    { type: "h3", text: "Mithun rashifal 2027 (Gemini horoscope 2027)" },
+    { type: "h3", text: "Mithun rashifal 2027 (Gemini horoscope 2027)", id: "mithun-rashifal-2027" },
     {
       type: "p",
       text: "Saturn is in your 10th house, then 11th from June to October; Jupiter is in your 3rd and, from January to June, your 2nd (good for money). Rahu is in your 8th and Ketu in your 2nd.",
@@ -2131,7 +2159,7 @@ const rashifal2027: Post = {
       ],
     },
 
-    { type: "h3", text: "Kark rashifal 2027 (Cancer horoscope 2027)" },
+    { type: "h3", text: "Kark rashifal 2027 (Cancer horoscope 2027)", id: "kark-rashifal-2027" },
     {
       type: "p",
       text: "Jupiter is exalted over your Moon sign from 25 January to 26 June — the headline of your year — and then in your 2nd. Saturn is in your 9th, then 10th from June to October. Ketu sits on your Moon sign and Rahu in your 7th all year.",
@@ -2147,7 +2175,7 @@ const rashifal2027: Post = {
       ],
     },
 
-    { type: "h3", text: "Singh (Simha) rashifal 2027 (Leo horoscope 2027)" },
+    { type: "h3", text: "Singh (Simha) rashifal 2027 (Leo horoscope 2027)", id: "singh-rashifal-2027" },
     {
       type: "p",
       text: "Saturn is in your 8th (Ashtama Shani dhaiya) except from June to October, when it is in your 9th. Jupiter is in your sign, then in your 12th from January to June, and in your 2nd from 26 November. Rahu is in your 6th (good) and Ketu in your 12th.",
@@ -2163,7 +2191,7 @@ const rashifal2027: Post = {
       ],
     },
 
-    { type: "h3", text: "Kanya rashifal 2027 (Virgo horoscope 2027)" },
+    { type: "h3", text: "Kanya rashifal 2027 (Virgo horoscope 2027)", id: "kanya-rashifal-2027" },
     {
       type: "p",
       text: "Jupiter is in your 11th house (gains) from January to June, then your 12th, and on your Moon sign from 26 November. Saturn is in your 7th, and in your 8th (Ashtama Shani) from June to October. Rahu is in your 5th and Ketu in your 11th.",
@@ -2179,7 +2207,7 @@ const rashifal2027: Post = {
       ],
     },
 
-    { type: "h3", text: "Tula rashifal 2027 (Libra horoscope 2027)" },
+    { type: "h3", text: "Tula rashifal 2027 (Libra horoscope 2027)", id: "tula-rashifal-2027" },
     {
       type: "p",
       text: "Saturn in your 6th house (one of its best positions) for most of the year, Jupiter in your 11th and 10th, Ketu in your 10th and Rahu in your 4th. Tula is one of the stronger rashis of 2027.",
@@ -2195,7 +2223,7 @@ const rashifal2027: Post = {
       ],
     },
 
-    { type: "h3", text: "Vrishchik rashifal 2027 (Scorpio horoscope 2027)" },
+    { type: "h3", text: "Vrishchik rashifal 2027 (Scorpio horoscope 2027)", id: "vrishchik-rashifal-2027" },
     {
       type: "p",
       text: "Jupiter in your 10th, then your 9th (exalted, luck) from January to June, and your 11th from 26 November. Saturn is in your 5th, and in your 6th (good) from June to October. Rahu is in your 3rd (good) all year.",
@@ -2211,7 +2239,7 @@ const rashifal2027: Post = {
       ],
     },
 
-    { type: "h3", text: "Dhanu rashifal 2027 (Sagittarius horoscope 2027)" },
+    { type: "h3", text: "Dhanu rashifal 2027 (Sagittarius horoscope 2027)", id: "dhanu-rashifal-2027" },
     {
       type: "p",
       text: "Saturn is in your 4th (Kantaka Shani dhaiya) except June–October, when it is in your 5th. Jupiter, your rashi lord, is in your 9th, then your 8th from January to June, and your 10th from 26 November. Rahu is in your 2nd and Ketu in your 8th.",
@@ -2227,7 +2255,7 @@ const rashifal2027: Post = {
       ],
     },
 
-    { type: "h3", text: "Makar rashifal 2027 (Capricorn horoscope 2027)" },
+    { type: "h3", text: "Makar rashifal 2027 (Capricorn horoscope 2027)", id: "makar-rashifal-2027" },
     {
       type: "p",
       text: "Saturn, your rashi lord, is in your 3rd house (excellent) for most of the year and in your 4th (Kantaka dhaiya) from June to October. Jupiter is in your 7th from January to June and your 9th from November. Rahu is on your Moon sign and Ketu in your 7th.",
@@ -2243,7 +2271,7 @@ const rashifal2027: Post = {
       ],
     },
 
-    { type: "h3", text: "Kumbh rashifal 2027 (Aquarius horoscope 2027)" },
+    { type: "h3", text: "Kumbh rashifal 2027 (Aquarius horoscope 2027)", id: "kumbh-rashifal-2027" },
     {
       type: "p",
       text: "Your Sade Sati is in its last phase (Saturn in the 2nd), with a welcome break from 3 June to 20 October when Saturn is in your 3rd. Jupiter is in your 7th, then your 6th from January to June. Rahu is in your 12th and Ketu in your 6th.",
@@ -2259,7 +2287,7 @@ const rashifal2027: Post = {
       ],
     },
 
-    { type: "h3", text: "Meen rashifal 2027 (Pisces horoscope 2027)" },
+    { type: "h3", text: "Meen rashifal 2027 (Pisces horoscope 2027)", id: "meen-rashifal-2027" },
     {
       type: "p",
       text: "Saturn is on your Moon sign (peak of Sade Sati) except June–October, when it is in your 2nd. Jupiter, your rashi lord, is in your 6th, then exalted in your 5th from January to June, and in your 7th from 26 November. Rahu is in your 11th (gains) all year.",
@@ -2857,11 +2885,11 @@ const nadiDosha: Post = {
     },
     {
       type: "p",
-      text: "Interestingly, the koots are linked: many astrologers say a strong Nadi score can ease a Bhakoot problem, and a same-rashi pairing (which affects Bhakoot) is also one of the main Nadi exceptions. This is another reason not to read any single koota in isolation.",
+      text: "Interestingly, the koots are linked: many astrologers say a strong Nadi score can ease a Bhakoot problem (see [bhakut in kundli](/blog/bhakoot-dosha)), and a same-rashi pairing (which affects Bhakoot) is also one of the main Nadi exceptions. This is another reason not to read any single koota in isolation.",
     },
     {
       type: "p",
-      text: "Manglik Dosha is separate. It is not one of the eight Ashtakoota kootas; it comes from Mars's placement in each person's own chart. A match can have no Nadi Dosha and still need a Manglik check, or vice versa. You can check it with our free [Manglik tool](/manglik), and read the calm explanation in [Manglik Dosha meaning](/blog/manglik-dosha-meaning).",
+      text: "Manglik Dosha is separate. It is not one of the eight Ashtakoota kootas; it comes from Mars's placement in each person's own chart. A match can have no Nadi Dosha and still need a Manglik check, or vice versa. You can check it with our free [Mangal dosha calculator](/manglik), and read the calm explanation in [Manglik Dosha meaning](/blog/manglik-dosha-meaning).",
     },
     {
       type: "h2",
@@ -2946,10 +2974,14 @@ const vimshottariMahadasha: Post = {
   keyword: "mahadasha",
   author: "founder",
   published: "2026-11-08",
-  updated: "2026-11-09",
+  updated: "2026-12-02",
   intro:
-    '"Meri Shani ki mahadasha chal rahi hai — kya sab kharab hoga?" "Rahu ki dasha kab khatam hogi?" Questions like these come up in almost every Indian family that looks at a kundli. Mahadasha is one of the most used — and most misunderstood — ideas in Vedic astrology. In this guide we explain, in plain language, what mahadasha, antardasha and pratyantardasha mean, how the 120-year Vimshottari system works, the standard order and length of each planet\'s period, how to find your own current dasha from your Moon nakshatra, and how to think calmly about the periods people worry about most: Shani, Rahu, Guru and Shukra. No fear, no gemstone upsell — just how the system works and how to read it sensibly.',
+    "Mahadasha kisi ek graha ka lamba daur hota hai, aur Vimshottari system mein 9 grahon ke daur milkar 120 saal banate hain. Aapki abhi kaunsi mahadasha chal rahi hai, yeh janam ke samay Chandra ke nakshatra se tay hota hai. [Free kundli mein apni dasha dekhein](/kundli); neeche order, har graha ke saal aur antardasha ka tareeka samjhaya hai.",
   body: [
+    {
+      type: "p",
+      text: '"Meri Shani ki mahadasha chal rahi hai — kya sab kharab hoga?" "Rahu ki dasha kab khatam hogi?" Questions like these come up in almost every Indian family that looks at a kundli. Mahadasha is one of the most used — and most misunderstood — ideas in Vedic astrology. In this guide we explain, in plain language, what mahadasha, antardasha and pratyantardasha mean, how the 120-year Vimshottari system works, the standard order and length of each planet\'s period, how to find your own current dasha from your Moon nakshatra, and how to think calmly about the periods people worry about most: Shani, Rahu, Guru and Shukra. No fear, no gemstone upsell — just how the system works and how to read it sensibly.',
+    },
     {
       type: "p",
       text: "This guide is in simple English, using the Hinglish words people actually use: dasha, mahadasha, antardasha, graha.",
@@ -3023,7 +3055,7 @@ const vimshottariMahadasha: Post = {
       type: "p",
       text: "This is also why the Moon's exact position matters. The Moon moves roughly 13° a day, so a two-hour error in birth time moves it about 1° — which can shift dasha dates by several months. For Ketu or Sun periods the effect is smaller in absolute terms; for Venus it is larger. If your birth time is approximate, treat dasha start and end dates as approximate too.",
     },
-    { type: "h2", text: "Apni current Mahadasha kaise check karein (How to check in your kundli)" },
+    { type: "h2", text: "Meri abhi kaunsi mahadasha chal rahi hai? (current mahadasha kaise dekhein)" },
     {
       type: "ul",
       items: [
@@ -3036,7 +3068,7 @@ const vimshottariMahadasha: Post = {
     },
     {
       type: "p",
-      text: "Doing steps 3 and 4 by hand is possible but tedious, and easy to get wrong by a year. Any good kundli software does it automatically, which brings us to what our own tool shows.",
+      text: "Doing steps 3 and 4 by hand is possible but tedious, and easy to get wrong by a year. Any good kundli software does it automatically, which brings us to what our own tool shows. Dasha mil jaaye to chart ko [kundli kaise padhein](/blog/ai-kundli-reader) guide se step by step samjhein.",
     },
     { type: "h2", text: "Astrojanta ki kundli mein dasha kya dikhata hai (Honest note on our tool)" },
     {
@@ -3107,7 +3139,7 @@ const vimshottariMahadasha: Post = {
         "Surya (Sun), 6 years: authority, government, father, self-confidence and career visibility.",
         "Chandra (Moon), 10 years: mind, emotions, mother, home, public and travel; often a sensitive, relationship-focused period.",
         "Mangal (Mars), 7 years: energy, courage, property, siblings, sports and technical work; good for initiative, with a need to manage anger and haste.",
-        "Budh (Mercury), 17 years: education, communication, trade, writing, accounts and skills; often busy and mentally active.",
+        "Budh (Mercury), 17 years: education, communication, trade, writing, accounts and skills; often busy and mentally active. Budh ke vakri daur ke liye [Budh vakri 2026](/blog/mercury-retrograde-2026) guide dekhein.",
         "Ketu, 7 years: detachment, spirituality, research and sudden shifts; a good time for depth and inner work.",
       ],
     },
@@ -3834,7 +3866,7 @@ const ganaDosha: Post = {
       type: "ul",
       items: [
         "The overall gun score. Gana is 6 of 36. A pair at 25 gun after losing Gana is in a very different position from one at 14. See our [gun milan guide](/blog/kundli-milan-online-free) for the usual score ranges.",
-        "The Nadi and Bhakoot rows, which carry 8 and 7 points. A clean Nadi and Bhakoot alongside a weak Gana is a far better picture than the other way round; read [Nadi Dosha](/blog/nadi-dosha) and [Bhakoot Dosha](/blog/bhakoot-dosha) for those.",
+        "The Nadi and Bhakoot rows, which carry 8 and 7 points. A clean Nadi and Bhakoot alongside a weak Gana is a far better picture than the other way round; read [Nadi Dosha](/blog/nadi-dosha) and Bhakoot dosha ([bhakut in kundli](/blog/bhakoot-dosha)) for those.",
         "The Graha Maitri row and the two Moon-sign lords, since friendly or identical lords are the main classical Gana exception.",
         "The 7th house and its lord in each chart — the primary indicators of marriage and partnership in the individual kundli.",
         "Venus (Shukra), and for the bride traditionally also Jupiter (Guru), as the natural significators of marriage and the spouse.",
@@ -3950,7 +3982,7 @@ const kitneGunMilneChahiye: Post = {
   keyword: "kitne gun milne chahiye",
   author: "founder",
   published: "2026-11-12",
-  updated: "2026-11-12",
+  updated: "2026-12-02",
   intro:
     "Eighteen. If you want the number and nothing else: 18 out of 36 gun is the minimum that traditional kundli milan treats as acceptable for marriage, and most Indian families are comfortable once the score reaches 25 or more. But the total is a summary of eight separate checks carried out on two charts, and summaries hide things — which is why a 28-gun match can worry a pandit while a 20-gun match is cleared without discussion. This guide explains how the 36 gun are built up koota by koota, what each score band conventionally means, why the total on its own is the least useful part of the report, and — the question most people are really asking — what to actually do when the number comes in below 18. You can run both charts first with the free [kundli matching tool](/matching) and read this with your own score in front of you.",
   body: [
@@ -4147,11 +4179,15 @@ const kitneGunMilneChahiye: Post = {
     { type: "h2", text: "Bottom line" },
     {
       type: "p",
-      text: "Eighteen of 36 is the traditional minimum, 25 and above is the range most families are comfortable with, and 33 or more is rare. But the total is built from eight unequal checks on two Moon positions, and Nadi and Bhakoot alone decide 15 of the points — so which rows failed tells you far more than the sum does. If your score came in below 18, verify the birth details, find the zeros, apply the cancellations, read both full charts and then take it to an astrologer who will look at all of it. Run both charts free with [kundli matching](/matching), check [Manglik status](/manglik) separately for each person, and treat the number as the beginning of the conversation rather than the end of it.",
+      text: "Eighteen of 36 is the traditional minimum, 25 and above is the range most families are comfortable with, and 33 or more is rare. But the total is built from eight unequal checks on two Moon positions, and Nadi and Bhakoot alone decide 15 of the points — so which rows failed tells you far more than the sum does. If your score came in below 18, verify the birth details, find the zeros, apply the cancellations, read both full charts and then take it to an astrologer who will look at all of it. Run both charts free with the [gun milan](/matching) tool, check [Manglik status](/manglik) separately for each person, and treat the number as the beginning of the conversation rather than the end of it.",
     },
     {
       type: "p",
       text: "Once the match looks right and the wedding is planned for early 2027, the 8 confirmed dates for that month, with windows and nakshatras, are in [January 2027 shaadi muhurat](/blog/january-2027-shaadi-muhurat).",
+    },
+    {
+      type: "p",
+      text: "Gun theek hon aur tareekh chunni ho, to [shaadi ki shubh tarikh](/blog/vivah-muhurat-2027) mahine ke hisaab se wahan dekh sakte hain.",
     },
   ],
   faqs: [
@@ -4690,9 +4726,9 @@ const saal2027KaisaRahega: Post = {
   keyword: "saal 2027 kaisa rahega",
   author: "founder",
   published: "2026-11-17",
-  updated: "2026-11-17",
+  updated: "2026-12-02",
   intro:
-    "Saal 2027 kaisa rahega — naukri, paisa, shaadi, sehat — yeh aapki Chandra rashi (Moon sign) par depend karta hai, aur saal do saaf dauron mein banta hai. Is 2027 rashifal guide mein pehle bade grah gochar seedhe IST dates ke saath hain, phir har rashi (Mesh se Meen tak) ke liye career, paisa, rishte, sehat aur ek-do saral upay. Sab kuch Vedic (sidereal, Lahiri) system mein padha gaya hai. Yeh general guidance hai, koi fixed bhavishya nahi — aapka personal saal aapki apni kundli aur dasha se tay hota hai.",
+    "Saal 2027 kaisa rahega — naukri, paisa, shaadi, sehat — yeh aapki Chandra rashi (Moon sign) par depend karta hai, aur saal do saaf dauron mein banta hai. Is 2027 rashifal guide mein pehle bade grah gochar seedhe IST dates ke saath hain, phir har rashi (Mesh se Meen tak) ke liye career, paisa, rishte, sehat aur ek-do saral upay. Sab kuch Vedic (sidereal, Lahiri) system mein padha gaya hai. Yeh general guidance hai, koi fixed bhavishya nahi — aapka personal saal aapki apni kundli aur dasha se tay hota hai. Yeh page 2027 ka overview hai: do daur, bade gochar aur mahine-dar-mahine kya dhyan rakhein. Har rashi ka poora career, shaadi, dhan aur upay [Rashifal 2027](/blog/rashifal-2027) mein hai.",
   body: [
     { type: "h2", text: "Seedha jawab: saal 2027 kaisa rahega?" },
     {
@@ -4707,7 +4743,7 @@ const saal2027KaisaRahega: Post = {
     { type: "h2", text: "2027 ke bade grah gochar (dates IST mein)" },
     {
       type: "p",
-      text: "Saal ka mood dheemi chalne wale grah banate hain: Shani ek rashi mein lagbhag dhai saal, Guru lagbhag ek saal, aur Rahu–Ketu lagbhag dedh saal rehte hain. Neeche 2027 ke main badlav hain. Har date humne kam se kam do panchang sources (Drik Panchang aur ProKerala) se milaayi hai. Ghante-minute har panchang mein thode alag hote hain, isliye yahan sirf tarikh di gayi hai.",
+      text: "Saal ka mood dheemi chalne wale grah banate hain: Shani ek rashi mein lagbhag dhai saal, Guru lagbhag ek saal, aur Rahu–Ketu lagbhag dedh saal rehte hain. Neeche 2027 ke main badlav hain. Har date humne kam se kam do panchang sources (Drik Panchang aur ProKerala) se milaayi hai. Ghante-minute har panchang mein thode alag hote hain, isliye yahan sirf tarikh di gayi hai. Budh (Mercury) tez chalta hai, isliye woh is table mein nahi hai; Budh vakri ka matlab samajhna ho to [Budh vakri 2026](/blog/mercury-retrograde-2026) guide dekhein.",
     },
     {
       type: "table",
@@ -4779,7 +4815,7 @@ const saal2027KaisaRahega: Post = {
     { type: "h2", text: "Pehle apni sahi rashi jaanein" },
     {
       type: "p",
-      text: "Yeh bhavishya Chandra rashi (janam ke samay Chandrama jis rashi mein tha) se padha jaata hai — naam ke pehle akshar wali rashi ya English sun sign se nahi. Agar aapko apni rashi pakki nahi pata, to [free kundli](/kundli) banakar ek minute mein dekh lein; wahi aapka Lagna aur chal rahi dasha bhi dikhayega. Har rashi ka hissa neeche classical gochar niyam par hai: Shani aur Rahu–Ketu 3rd, 6th aur 11th bhaav mein achhe maane jaate hain, aur Guru 2nd, 5th, 7th, 9th aur 11th mein.",
+      text: "Yeh bhavishya Chandra rashi (janam ke samay Chandrama jis rashi mein tha) se padha jaata hai — naam ke pehle akshar wali rashi ya English sun sign se nahi. Agar aapko apni rashi pakki nahi pata, to [free kundli](/kundli) banakar ya [Chandra rashi calculator](/moon-sign) se ek minute mein dekh lein; wahi aapka Lagna aur chal rahi dasha bhi dikhayega. Har rashi ka hissa neeche classical gochar niyam par hai: Shani aur Rahu–Ketu 3rd, 6th aur 11th bhaav mein achhe maane jaate hain, aur Guru 2nd, 5th, 7th, 9th aur 11th mein.",
     },
     {
       type: "table",
@@ -4805,6 +4841,10 @@ const saal2027KaisaRahega: Post = {
     { type: "h3", text: "Mesh rashi 2027 kaisa rahega" },
     {
       type: "p",
+      text: "[Poori Mesh rashifal 2027 padhein](/blog/rashifal-2027#mesh-rashifal-2027) — career, shaadi, dhan aur upay ke saath.",
+    },
+    {
+      type: "p",
       text: "Shani 12th bhaav se aapki rashi par aata hai (3 June – 19 October), yaani Sade Sati ka sabse bhaari hissa. Guru 4th aur phir 5th bhaav mein, aur Rahu poore saal 10th mein.",
     },
     {
@@ -4819,6 +4859,10 @@ const saal2027KaisaRahega: Post = {
     },
 
     { type: "h3", text: "Vrishabh rashi 2027 kaisa rahega" },
+    {
+      type: "p",
+      text: "[Poori Vrishabh rashifal 2027 padhein](/blog/rashifal-2027#vrishabh-rashifal-2027) — career, shaadi, dhan aur upay ke saath.",
+    },
     {
       type: "p",
       text: "Shani June tak 11th bhaav mein (bahut achha), phir 3 June se 12th mein — yahin se aapki Sade Sati shuru hoti hai, jo 20 October ko kuch mahine ke liye ruk jaati hai. Guru 3rd aur 4th mein, Rahu 9th mein.",
@@ -4837,6 +4881,10 @@ const saal2027KaisaRahega: Post = {
     { type: "h3", text: "Mithun rashi 2027 kaisa rahega" },
     {
       type: "p",
+      text: "[Poori Mithun rashifal 2027 padhein](/blog/rashifal-2027#mithun-rashifal-2027) — career, shaadi, dhan aur upay ke saath.",
+    },
+    {
+      type: "p",
       text: "Shani 10th mein, phir June–October 11th mein (labh). Guru January–June aapke 2nd bhaav (dhan) mein, phir 3rd mein. Rahu 8th aur Ketu 2nd mein poore saal.",
     },
     {
@@ -4851,6 +4899,10 @@ const saal2027KaisaRahega: Post = {
     },
 
     { type: "h3", text: "Kark rashi 2027 kaisa rahega" },
+    {
+      type: "p",
+      text: "[Poori Kark rashifal 2027 padhein](/blog/rashifal-2027#kark-rashifal-2027) — career, shaadi, dhan aur upay ke saath.",
+    },
     {
       type: "p",
       text: "25 January se 26 June tak uchch Guru seedha aapki rashi par hai — yeh aapke saal ki sabse badi khabar hai. Phir Guru 2nd bhaav mein. Shani 9th mein, aur June–October 10th mein. Ketu aapki rashi par aur Rahu 7th mein poore saal.",
@@ -4869,6 +4921,10 @@ const saal2027KaisaRahega: Post = {
     { type: "h3", text: "Simha rashi 2027 kaisa rahega" },
     {
       type: "p",
+      text: "[Poori Simha rashifal 2027 padhein](/blog/rashifal-2027#singh-rashifal-2027) — career, shaadi, dhan aur upay ke saath.",
+    },
+    {
+      type: "p",
       text: "Shani 8th bhaav mein (ashtam Shani Dhaiya), sirf June–October mein 9th mein jaakar raahat deta hai. Guru January–June 12th mein, 26 June se wapas aapki rashi par, aur 26 November se 2nd mein. Rahu 6th mein (achha) aur Ketu 12th mein.",
     },
     {
@@ -4883,6 +4939,10 @@ const saal2027KaisaRahega: Post = {
     },
 
     { type: "h3", text: "Kanya rashi 2027 kaisa rahega" },
+    {
+      type: "p",
+      text: "[Poori Kanya rashifal 2027 padhein](/blog/rashifal-2027#kanya-rashifal-2027) — career, shaadi, dhan aur upay ke saath.",
+    },
     {
       type: "p",
       text: "Shani 7th mein, aur 3 June – 19 October 8th mein (ashtam Dhaiya). Guru January–June 11th bhaav (labh) mein, phir 12th mein, aur 26 November se aapki rashi par. Rahu 5th mein aur Ketu 11th mein.",
@@ -4901,6 +4961,10 @@ const saal2027KaisaRahega: Post = {
     { type: "h3", text: "Tula rashi 2027 kaisa rahega" },
     {
       type: "p",
+      text: "[Poori Tula rashifal 2027 padhein](/blog/rashifal-2027#tula-rashifal-2027) — career, shaadi, dhan aur upay ke saath.",
+    },
+    {
+      type: "p",
       text: "Shani 6th bhaav mein (bahut achha) — sirf June–October 7th mein. Guru January–June 10th mein, phir 11th (labh) mein, aur November ke aakhir se 12th mein. Rahu 4th aur Ketu 10th mein.",
     },
     {
@@ -4915,6 +4979,10 @@ const saal2027KaisaRahega: Post = {
     },
 
     { type: "h3", text: "Vrishchik rashi 2027 kaisa rahega" },
+    {
+      type: "p",
+      text: "[Poori Vrishchik rashifal 2027 padhein](/blog/rashifal-2027#vrishchik-rashifal-2027) — career, shaadi, dhan aur upay ke saath.",
+    },
     {
       type: "p",
       text: "Classical gochar ke hisaab se 2027 aapke liye sabse supportive saalon mein se ek hai. Shani 5th mein, aur June–October 6th mein. Guru January–June 9th (bhagya) mein, phir 10th mein, aur November ke aakhir se 11th mein. Rahu poore saal 3rd bhaav mein — himmat aur pahal ka grah.",
@@ -4933,6 +5001,10 @@ const saal2027KaisaRahega: Post = {
     { type: "h3", text: "Dhanu rashi 2027 kaisa rahega" },
     {
       type: "p",
+      text: "[Poori Dhanu rashifal 2027 padhein](/blog/rashifal-2027#dhanu-rashifal-2027) — career, shaadi, dhan aur upay ke saath.",
+    },
+    {
+      type: "p",
       text: "Shani 4th bhaav mein (kantak Dhaiya), June–October 5th mein. Guru January–June 8th mein, 26 June se 9th (bhagya) mein, aur 26 November se 10th mein. Rahu 2nd aur Ketu 8th mein.",
     },
     {
@@ -4947,6 +5019,10 @@ const saal2027KaisaRahega: Post = {
     },
 
     { type: "h3", text: "Makar rashi 2027 kaisa rahega" },
+    {
+      type: "p",
+      text: "[Poori Makar rashifal 2027 padhein](/blog/rashifal-2027#makar-rashifal-2027) — career, shaadi, dhan aur upay ke saath.",
+    },
     {
       type: "p",
       text: "Rahu poore saal aapki rashi par aur Ketu 7th mein. Shani 3rd bhaav mein (bahut achha), sirf 3 June – 19 October 4th mein (kantak Dhaiya). Guru January–June 7th mein (uchch), phir 8th mein, aur November ke aakhir se 9th mein.",
@@ -4965,6 +5041,10 @@ const saal2027KaisaRahega: Post = {
     { type: "h3", text: "Kumbh rashi 2027 kaisa rahega" },
     {
       type: "p",
+      text: "[Poori Kumbh rashifal 2027 padhein](/blog/rashifal-2027#kumbh-rashifal-2027) — career, shaadi, dhan aur upay ke saath.",
+    },
+    {
+      type: "p",
       text: "Aapki Sade Sati ka aakhri charan chal raha hai, par 3 June se 19 October tak Shani 3rd bhaav mein jaakar achhi raahat deta hai. Guru January–June 6th mein, phir 7th mein, aur November ke aakhir se 8th mein. Rahu 12th aur Ketu 6th mein.",
     },
     {
@@ -4979,6 +5059,10 @@ const saal2027KaisaRahega: Post = {
     },
 
     { type: "h3", text: "Meen rashi 2027 kaisa rahega" },
+    {
+      type: "p",
+      text: "[Poori Meen rashifal 2027 padhein](/blog/rashifal-2027#meen-rashifal-2027) — career, shaadi, dhan aur upay ke saath.",
+    },
     {
       type: "p",
       text: "Shani aapki rashi par (Sade Sati ka beech ka hissa), June–October 2nd mein. Guru January–June 5th mein (uchch), phir 6th mein, aur November ke aakhir se 7th mein. Rahu poore saal 11th mein (labh) aur Ketu 5th mein.",
@@ -5080,7 +5164,7 @@ const sadeSati2027: Post = {
   keyword: "sade sati 2027",
   author: "founder",
   published: "2026-11-18",
-  updated: "2026-11-18",
+  updated: "2026-12-02",
   intro:
     "2027 mein Shani (Saturn) ek hi saal mein do baar rashi badalta hai — 3 June ko Meen se Mesh mein, aur vakri hokar 20 October ko wapas Meen mein. Isliye 2027 mein Sade Sati aur Shani Dhaiya ki list bhi do baar badalti hai, aur bahut log confuse ho jaate hain ki unki Sade Sati shuru hui, khatam hui ya ruki. Is guide mein seedha jawab hai: kin rashiyon par kab Sade Sati hai, kaunsa charan (phase) chal raha hai, Dhaiya kis par hai, aur is daur ko shaanti se kaise sambhalein. Sab kuch Vedic (sidereal, Lahiri) system mein aur aapki Chandra rashi (Moon sign) se hai. Dar ki koi baat nahi — Sade Sati mehnat aur sabr ka samay hai, sazaa nahi.",
   body: [
@@ -5096,13 +5180,13 @@ const sadeSati2027: Post = {
     },
     {
       type: "p",
-      text: "Apni sahi Chandra rashi nahi pata? [Moon sign calculator](/moon-sign) se ek minute mein free dekh lein — naam rashi ya English sun sign se Sade Sati nahi dekhi jaati.",
+      text: "Apni sahi Chandra rashi nahi pata? [Chandra rashi calculator](/moon-sign) se ek minute mein free dekh lein — naam rashi ya English sun sign se Sade Sati nahi dekhi jaati. 2026 ki sthiti (Shani poore saal Meen mein) ke liye [Sade Sati 2026](/blog/shani-sade-sati-2026) dekhein.",
     },
 
     { type: "h2", text: "Shani gochar 2027: saari zaroori dates (IST)" },
     {
       type: "p",
-      text: "Shani saal ki shuruaat Meen rashi mein margi (seedhi chaal) mein karta hai. Neeche har date humne Drik Panchang aur ProKerala dono se milaayi hai, aur Sade Sati ke daur AstroSage ki rashi-wise tables se bhi check kiye hain. Ghante-minute har panchang mein thode alag hote hain, isliye yahan sirf tarikh di gayi hai.",
+      text: "Shani saal ki shuruaat Meen rashi mein margi (seedhi chaal) mein karta hai. Neeche har date humne Drik Panchang aur ProKerala dono se milaayi hai, aur Sade Sati ke daur AstroSage ki rashi-wise tables se bhi check kiye hain. Ghante-minute har panchang mein thode alag hote hain, isliye yahan sirf tarikh di gayi hai. Is saal ke grahan (eclipse) ki dates aur sutak ke liye [Grahan 2027](/blog/grahan-2027) dekhein.",
     },
     {
       type: "table",
@@ -5389,7 +5473,7 @@ const naamSeGunMilan: Post = {
     { type: "h2", text: "Astrojanta par milan kaise karein" },
     {
       type: "p",
-      text: "Astrojanta ka [kundli milan tool](/matching) naam se nahi, janam vivaran se milan karta hai — kyunki wahi zyaada sahi hai. Dono ke liye naam (sirf pehchaan ke liye), janam tarikh aur janam sthaan daalein; janam samay pata ho to woh bhi. Samay nahi pata to 'time unknown' tick karein — tool us din dopahar 12 baje ke hisaab se Chandrama ki sthiti leta hai. Result mein dono ki Chandra rashi aur nakshatra, 36 mein se score aur aathon koot ke ank alag-alag dikhte hain, saath mein paramparik cautions bhi.",
+      text: "Astrojanta ka [gun milan tool](/matching) naam se nahi, janam vivaran se milan karta hai — kyunki wahi zyaada sahi hai. Dono ke liye naam (sirf pehchaan ke liye), janam tarikh aur janam sthaan daalein; janam samay pata ho to woh bhi. Samay nahi pata to 'time unknown' tick karein — tool us din dopahar 12 baje ke hisaab se Chandrama ki sthiti leta hai. Result mein dono ki Chandra rashi aur nakshatra, 36 mein se score aur aathon koot ke ank alag-alag dikhte hain, saath mein paramparik cautions bhi.",
     },
     {
       type: "p",
@@ -5433,7 +5517,7 @@ const grahan2027: Post = {
   keyword: "grahan 2027",
   author: "founder",
   published: "2026-11-19",
-  updated: "2026-11-19",
+  updated: "2026-12-02",
   intro:
     "2027 mein kitne grahan hain, kaun sa India mein dikhega, aur sutak kab lagega? Yeh sawaal har saal ghar-ghar mein poocha jaata hai. Achhi khabar yeh hai ki 2027 mein jawab simple hai: duniya bhar mein 5 grahan hain (2 Surya, 3 Chandra), lekin India mein sirf ek hi asli roop se dikhega — 2 August 2027 ka aanshik Surya Grahan, shaam ke samay. Neeche har grahan ki date IST mein, India mein visibility, 2 August ke shehar-wise timings, sutak ka niyam, aur paramparik niyam diye gaye hain — shaant tareeke se, bina dar ke. Har date humne kam se kam do bharosemand sources (NASA eclipse catalogue, timeanddate.com aur panchang sources) se milaayi hai.",
   body: [
@@ -5560,6 +5644,10 @@ const grahan2027: Post = {
     {
       type: "p",
       text: "Jyotish mein maana jaata hai ki grahan jis rashi aur nakshatra mein ho, us rashi walon ke liye woh samay dhyan aur sanyam ka hota hai — 2027 mein India mein dikhne wala grahan Kark rashi, Pushya nakshatra mein hai. Par yeh ek din ki ghatna hai; aapke saal ka asli mood Shani, Guru aur Rahu–Ketu jaise dheemi chaal wale grah banate hain. Uske liye padhein: [saal 2027 ka poora overview](/blog/saal-2027-kaisa-rahega), [Rashifal 2027](/blog/rashifal-2027) aur [Sade Sati 2027](/blog/sade-sati-2027). Apni Chandra rashi nahi pata to [Moon sign calculator](/moon-sign) se dekhein, aur poori jaankari ke liye [free kundli](/kundli) banayein.",
+    },
+    {
+      type: "p",
+      text: "Budh (Mercury) ke vakri daur ka alag guide bhi hai: [Budh vakri 2026](/blog/mercury-retrograde-2026) mein teeno daur ki dates aur asar diye gaye hain.",
     },
   ],
   faqs: [
@@ -6060,7 +6148,7 @@ const rashiKaisePataKare: Post = {
     },
     {
       type: "p",
-      text: "Isliye jab koi pandit ji ya matrimonial form 'rashi' poochhe, to Chandra rashi batayein. Lagna aur poori kundli dekhni ho to [free kundli](/kundli) banayein.",
+      text: "Isliye jab koi pandit ji ya matrimonial form 'rashi' poochhe, to Chandra rashi batayein. Lagna aur poori kundli dekhni ho to [janam kundli by date of birth](/kundli) banayein, aur use [kundli kaise padhein](/blog/ai-kundli-reader) guide se samjhein.",
     },
 
     { type: "h2", text: "Sirf date of birth se rashi kab sahi nikalti hai?" },
@@ -6127,7 +6215,7 @@ const rashiKaisePataKare: Post = {
       items: [
         "Saal kaisa rahega: [Rashifal 2027](/blog/rashifal-2027) aur [saal 2027 overview](/blog/saal-2027-kaisa-rahega).",
         "Shani ka asar: [Sade Sati 2027](/blog/sade-sati-2027) mein dekhein aapki rashi par Sade Sati hai ya nahi.",
-        "Shaadi ke liye: gun milan mein Bhakoot aur Nadi rashi-nakshatra se hi bante hain — [kundli milan free](/matching) karein, [gun milan by date of birth](/blog/gun-milan-by-date-of-birth) se process dekhein, aur [kitne gun milne chahiye](/blog/kitne-gun-milne-chahiye) padhein.",
+        "Shaadi ke liye: gun milan mein [bhakoot dosha](/blog/bhakoot-dosha) aur Nadi rashi-nakshatra se hi bante hain — [kundli milan free](/matching) karein, [gun milan by date of birth](/blog/gun-milan-by-date-of-birth) se process dekhein, aur [kitne gun milne chahiye](/blog/kitne-gun-milne-chahiye) padhein.",
         "Apni rashi ya kundli ke baare mein koi bhi sawal Hindi/Hinglish mein hamare [AI astrologer](/ai-astrologer) se free poochein.",
       ],
     },
@@ -6982,7 +7070,7 @@ const kundliSeShaadiKiUmar: Post = {
   published: "2026-11-28",
   updated: "2026-11-28",
   intro:
-    "Rishta baat chalti hai to ghar mein sabse pehla sawaal aksar yahi hota hai — kundli se batao, shaadi kitni umar mein hogi? Jyotish is sawaal ka ek fixed number nahi deta, jaise \"27 saal 4 mahine\". Jo milta hai, woh vivah yog aur timing windows hain: 7th house, Shukra aur Guru, Navamsa (D9), chal rahi mahadasha-antardasha, aur gochar. Is guide mein yahi cheezein step by step hain — kya check karein, kaunse myths hain, aur birth time galat ho to result kyun shift ho sakta hai. Apni chart dekhne ke liye free [Janam Kundli](/kundli) banayein, phir [AI astrologer](/ai-astrologer) se Hindi ya Hinglish mein poochhein.",
+    'Rishta baat chalti hai to ghar mein sabse pehla sawaal aksar yahi hota hai — kundli se batao, shaadi kitni umar mein hogi? Jyotish is sawaal ka ek fixed number nahi deta, jaise "27 saal 4 mahine". Jo milta hai, woh vivah yog aur timing windows hain: 7th house, Shukra aur Guru, Navamsa (D9), chal rahi mahadasha-antardasha, aur gochar. Is guide mein yahi cheezein step by step hain — kya check karein, kaunse myths hain, aur birth time galat ho to result kyun shift ho sakta hai. Apni chart dekhne ke liye free [janam kundli by date of birth](/kundli) banayein, phir [AI astrologer](/ai-astrologer) se Hindi ya Hinglish mein poochhein.',
   body: [
     { type: "h2", text: "Seedha jawab: kundli se shaadi ki umar kaise dekhein?" },
     {
@@ -6993,7 +7081,7 @@ const kundliSeShaadiKiUmar: Post = {
         "Shukra (Venus) shaadi aur relationship ka general karaka hai, khas taur par purush kundli mein. Guru (Jupiter) parampara mein stree kundli ke pati/husband ka karaka maana jaata hai.",
         "Navamsa (D9) shaadi ke liye zaroori chart hai. D1 ke saath D9 ka 7th house, Shukra aur Guru milakar padhe jaate hain.",
         "Timing aksar un dasha-antardasha mein sochi jaati hai jahan 7th lord, Shukra, Guru, ya 7th ghar se jude grah active hon — jab gochar, khaas kar Guru, bhi support kare.",
-        "Sahi janm samay zaroori hai. Time galat ho to Lagna, Navamsa aur dasha balance badal sakte hain, isliye \"calculator ne 26 saal bata diya\" wala jawab bharosemand nahi hota.",
+        'Sahi janm samay zaroori hai. Time galat ho to Lagna, Navamsa aur dasha balance badal sakte hain, isliye "calculator ne 26 saal bata diya" wala jawab bharosemand nahi hota.',
         "Apni chart free [Janam Kundli](/kundli) par banayein: Lagna, 7th house, Navamsa aur Vimshottari dasha wahan milte hain. Phir [AI astrologer](/ai-astrologer) se specific sawaal poochhein.",
       ],
     },
@@ -7005,7 +7093,7 @@ const kundliSeShaadiKiUmar: Post = {
     },
     {
       type: "p",
-      text: "Isliye do alag cheezein mix nahi karni chahiye. [Kundli milan](/blog/kundli-milan-online-free) yeh dekhta hai ki do logon ki Chandra rashi-nakshatra kitni compatible hain — 36 gun, Nadi, Bhakoot, Manglik. Yeh article timing ke baare mein hai: ek vyakti ki apni kundli mein shaadi ka yog kab active ho sakta hai. Milan \"kiske saath\", yeh guide \"kis daur mein\" — dono kaam alag hain, aur dono useful hain.",
+      text: 'Isliye do alag cheezein mix nahi karni chahiye. [Kundli milan](/blog/kundli-milan-online-free) yeh dekhta hai ki do logon ki Chandra rashi-nakshatra kitni compatible hain — 36 gun, Nadi, Bhakoot, Manglik. Yeh article timing ke baare mein hai: ek vyakti ki apni kundli mein shaadi ka yog kab active ho sakta hai. Milan "kiske saath", yeh guide "kis daur mein" — dono kaam alag hain, aur dono useful hain.',
     },
 
     { type: "h2", text: "Kya check karein: ek simple table" },
@@ -7021,7 +7109,7 @@ const kundliSeShaadiKiUmar: Post = {
         [
           "Shukra aur Guru",
           "D1 aur D9",
-          "Dignity, 7th par drishti, combustion ya affliction — kamzor hone ka matlab \"shaadi nahi\" nahi hota",
+          'Dignity, 7th par drishti, combustion ya affliction — kamzor hone ka matlab "shaadi nahi" nahi hota',
         ],
         [
           "Navamsa (D9)",
@@ -7042,7 +7130,7 @@ const kundliSeShaadiKiUmar: Post = {
     },
     {
       type: "p",
-      text: "Yeh table ek reading order hai, prediction nahi. Ek strong box baaki ko cancel nahi karta, aur ek tight 7th house shaadi ko \"band\" nahi kar deta. Poori picture milakar padhein.",
+      text: 'Yeh table ek reading order hai, prediction nahi. Ek strong box baaki ko cancel nahi karta, aur ek tight 7th house shaadi ko "band" nahi kar deta. Poori picture milakar padhein.',
     },
 
     { type: "h2", text: "Step 1: 7th house aur 7th lord" },
@@ -7056,17 +7144,17 @@ const kundliSeShaadiKiUmar: Post = {
     },
     {
       type: "p",
-      text: "Mangal 1st, 2nd, 4th, 7th, 8th ya 12th mein ho to log use [Manglik dosha](/blog/manglik-dosha-meaning) kehte hain. Woh check timing se alag hai, 36 gun mein shamil nahi hota, aur uske apne parihar rules hain. \"28 saal ke baad Manglik khatam\" wala belief usi guide mein saaf discuss hai — use yahan umar-prediction ka formula mat banaein.",
+      text: 'Mangal 1st, 2nd, 4th, 7th, 8th ya 12th mein ho to log use [Manglik dosha](/blog/manglik-dosha-meaning) kehte hain. Woh check timing se alag hai, 36 gun mein shamil nahi hota, aur uske apne parihar rules hain. "28 saal ke baad Manglik khatam" wala belief usi guide mein saaf discuss hai — use yahan umar-prediction ka formula mat banaein.',
     },
 
     { type: "h2", text: "Step 2: Shukra aur Guru, the marriage karakas" },
     {
       type: "p",
-      text: "Ghar aur lord ke saath karaka grahas padhe jaate hain. Shukra love, comfort, spouse aur marriage ka general significator hai; bahut se Parashari readers use purush kundli ke kalatra karaka ke roop mein lete hain. Guru expansion, blessings aur dharma ka karaka hai, aur parampara mein stree kundli ke pati ka significator maana jaata hai. Dono ke liye dono grahas relevant ho sakte hain — ek ko ignore karke sirf \"Venus weak hai\" se faisla nahi hota.",
+      text: 'Ghar aur lord ke saath karaka grahas padhe jaate hain. Shukra love, comfort, spouse aur marriage ka general significator hai; bahut se Parashari readers use purush kundli ke kalatra karaka ke roop mein lete hain. Guru expansion, blessings aur dharma ka karaka hai, aur parampara mein stree kundli ke pati ka significator maana jaata hai. Dono ke liye dono grahas relevant ho sakte hain — ek ko ignore karke sirf "Venus weak hai" se faisla nahi hota.',
     },
     {
       type: "p",
-      text: "Shukra ya Guru 7th ko aspect karein, 7th lord ke saath juden, ya khud acchi dignity mein hon, to vivah yog generally saaf padta hai. Woh same grah neech, combust, ya bahut peedhit hon to timing late ho sakti hai, ya rishta zyada kaam maangta hai. Phir bhi yeh ek factor hai. Karaka ki tightness ko 7th lord, Navamsa aur dasha ke bina \"shaadi nahi hogi\" nahi bolna chahiye.",
+      text: 'Shukra ya Guru 7th ko aspect karein, 7th lord ke saath juden, ya khud acchi dignity mein hon, to vivah yog generally saaf padta hai. Woh same grah neech, combust, ya bahut peedhit hon to timing late ho sakti hai, ya rishta zyada kaam maangta hai. Phir bhi yeh ek factor hai. Karaka ki tightness ko 7th lord, Navamsa aur dasha ke bina "shaadi nahi hogi" nahi bolna chahiye.',
     },
 
     { type: "h2", text: "Step 3: Navamsa (D9) kyun chhodte nahi" },
@@ -7082,7 +7170,7 @@ const kundliSeShaadiKiUmar: Post = {
     { type: "h2", text: "Step 4: Dasha se timing window kaise nikalte hain" },
     {
       type: "p",
-      text: "Vivah yog \"hai\" aur vivah \"ab ho sakta hai\" mein fark [Vimshottari mahadasha](/blog/vimshottari-mahadasha) se padha jaata hai. Yeh 120-saal ka sequence Moon ki janm nakshatra se chalta hai. Har mahadasha ke andar antardashas hote hain, aur shaadi jaise event ke liye log dono ko saath dekhte hain. Sirf yeh dekhna kaafi nahi ki \"Guru ki 16-saal ki mahadasha chal rahi hai, isliye is saal shaadi pakki hai.\"",
+      text: 'Vivah yog "hai" aur vivah "ab ho sakta hai" mein fark [Vimshottari mahadasha](/blog/vimshottari-mahadasha) se padha jaata hai. Yeh 120-saal ka sequence Moon ki janm nakshatra se chalta hai. Har mahadasha ke andar antardashas hote hain, aur shaadi jaise event ke liye log dono ko saath dekhte hain. Sirf yeh dekhna kaafi nahi ki "Guru ki 16-saal ki mahadasha chal rahi hai, isliye is saal shaadi pakki hai."',
     },
     {
       type: "p",
@@ -7100,7 +7188,7 @@ const kundliSeShaadiKiUmar: Post = {
     },
     {
       type: "p",
-      text: "Shukra ki mahadasha 20 saal ki hoti hai, Guru ki 16 saal ki. Itne lambe daur mein shaadi har mahine nahi hoti; antardasha, 7th house ki condition aur gochar decide karte hain ki kaun sa hissa zyada relevant hai. Apni current mahadasha-antardasha [kundli](/kundli) ki timeline par dekhein, ya [AI astrologer](/ai-astrologer) se poochhein: \"Meri chal rahi dasha shaadi ke yog se kaise judti hai?\" — yeh \"meri shaadi kab pakki hai?\" se zyada useful sawaal hai.",
+      text: 'Shukra ki mahadasha 20 saal ki hoti hai, Guru ki 16 saal ki. Itne lambe daur mein shaadi har mahine nahi hoti; antardasha, 7th house ki condition aur gochar decide karte hain ki kaun sa hissa zyada relevant hai. Apni current mahadasha-antardasha [kundli](/kundli) ki timeline par dekhein, ya [AI astrologer](/ai-astrologer) se poochhein: "Meri chal rahi dasha shaadi ke yog se kaise judti hai?" — yeh "meri shaadi kab pakki hai?" se zyada useful sawaal hai.',
     },
 
     { type: "h2", text: "Step 5: Gochar — Guru, Shani aur Rahu-Ketu" },
@@ -7112,7 +7200,7 @@ const kundliSeShaadiKiUmar: Post = {
       type: "ul",
       items: [
         "Guru ka 7th house, 7th lord, ya Shukra par transit ya aspect aksar supportive window maana jaata hai, kyunki Guru expansion aur blessings ka karaka hai.",
-        "Shani 7th ya Shukra par delay, seriousness, ya late-but-stable commitment la sakta hai. Yeh automatically \"mana\" nahi hai; kai charts mein Shani ke daur ke baad hi shaadi settle hoti hai.",
+        'Shani 7th ya Shukra par delay, seriousness, ya late-but-stable commitment la sakta hai. Yeh automatically "mana" nahi hai; kai charts mein Shani ke daur ke baad hi shaadi settle hoti hai.',
         "Rahu-Ketu jab 1/7 axis par hon, to rishta achanak, unusual, ya foreign/out-of-circle connection ke roop mein aa sakta hai. Iske saath bhi dasha aur 7th lord padhna zaroori hai — nodes akeli guarantee nahi hain.",
       ],
     },
@@ -7120,7 +7208,7 @@ const kundliSeShaadiKiUmar: Post = {
     { type: "h2", text: "Delay alag hai, denial alag hai" },
     {
       type: "p",
-      text: "Late shaadi ke common indicators — 7th ya Shukra par Shani, 7th mein Ketu, 7th lord ka dusthana mein hona, ya shaadi-karakas ki dasha life mein baad mein aana — aksar timing ko peeche dhakelte hain. Unhe \"is janam shaadi nahi hogi\" nahi padha jaana chahiye, khaskar ek yog dekh kar. Careful astrologers ek alone yoga se aisa claim rarely karte hain, kyunki Navamsa, dasha sequence, aur doosre supporting houses picture badal dete hain.",
+      text: 'Late shaadi ke common indicators — 7th ya Shukra par Shani, 7th mein Ketu, 7th lord ka dusthana mein hona, ya shaadi-karakas ki dasha life mein baad mein aana — aksar timing ko peeche dhakelte hain. Unhe "is janam shaadi nahi hogi" nahi padha jaana chahiye, khaskar ek yog dekh kar. Careful astrologers ek alone yoga se aisa claim rarely karte hain, kyunki Navamsa, dasha sequence, aur doosre supporting houses picture badal dete hain.',
     },
     {
       type: "p",
@@ -7130,12 +7218,12 @@ const kundliSeShaadiKiUmar: Post = {
     { type: "h2", text: "Birth time, online calculators, aur jo claims avoid karni chahiye" },
     {
       type: "p",
-      text: "Date of birth se planets ki rashi aksar theek aa jaati hai, lekin Lagna, houses aur Navamsa janm samay aur jagah par depend karte hain. Dasha balance bhi Moon ke exact degree se chalta hai. Time na pata ho to Chandra-based reading ek starting point ho sakti hai, lekin \"shaadi ki umar\" usse nikalna weak hota hai. Time dhoondhne ke tips ke liye [rashi kaise pata kare](/blog/rashi-kaise-pata-kare) dekh sakte hain, aur chart banana ho to [free AI kundli guide](/blog/free-ai-kundli-online) use karein.",
+      text: 'Date of birth se planets ki rashi aksar theek aa jaati hai, lekin Lagna, houses aur Navamsa janm samay aur jagah par depend karte hain. Dasha balance bhi Moon ke exact degree se chalta hai. Time na pata ho to Chandra-based reading ek starting point ho sakti hai, lekin "shaadi ki umar" usse nikalna weak hota hai. Time dhoondhne ke tips ke liye [rashi kaise pata kare](/blog/rashi-kaise-pata-kare) dekh sakte hain, aur chart banana ho to [free AI kundli guide](/blog/free-ai-kundli-online) use karein.',
     },
     {
       type: "ul",
       items: [
-        "Jo tool sirf date of birth maang kar \"aapki shaadi 26 saal mein hogi\" likh de, usme dasha, 7th lord aur Navamsa ka kaam almost missing hota hai. Use result nahi maanein.",
+        'Jo tool sirf date of birth maang kar "aapki shaadi 26 saal mein hogi" likh de, usme dasha, 7th lord aur Navamsa ka kaam almost missing hota hai. Use result nahi maanein.',
         "Jo insaan exact mahina guarantee kare aur uske liye mehngi puja ya ratna beche, usse door rahein. Timing windows suggest kiye jaate hain, lock nahi kiye jaate.",
         "Dasha ke naam se rishta reject karna, ya medical/career faisla rokna, Jyotish ka sahi use nahi hai. Chart ek reflective lens hai, replacement nahi.",
       ],
@@ -7147,7 +7235,7 @@ const kundliSeShaadiKiUmar: Post = {
       items: [
         "Sahi date, time aur place ke saath free [Janam Kundli](/kundli) banayein. Lagna, 12 bhav, Shukra-Guru, Navamsa aur current Vimshottari dasha note karein.",
         "Upar wali table ke order mein 7th house, karakas, D9 aur chal rahi dasha likh lein. Confusion ho to [kundli kaise padhein](/blog/ai-kundli-reader) guide kaam aati hai.",
-        "Free account se [AI astrologer](/ai-astrologer) ko specific sawaal dein, jaise: \"Lagna se 7th lord kahan hai, aur meri chal rahi dasha usse kaise judti hai?\" ya \"Navamsa mein Shukra kaisa hai?\" Pakki tarikh mat maangiye; explanation maangiye.",
+        'Free account se [AI astrologer](/ai-astrologer) ko specific sawaal dein, jaise: "Lagna se 7th lord kahan hai, aur meri chal rahi dasha usse kaise judti hai?" ya "Navamsa mein Shukra kaisa hai?" Pakki tarikh mat maangiye; explanation maangiye.',
         "Agar koi rishta chal raha hai, timing ke saath [kundli matching](/matching) bhi karein. Gun milan compatibility hai; yeh article aapki khud ki window ki baat karti hai.",
         "Jab koi daur supportive lage, tab date shortlist ke liye [Vivah Muhurat 2027](/blog/vivah-muhurat-2027) dekh sakte hain — pehle yog aur milan, phir muhurat.",
       ],
@@ -7186,7 +7274,7 @@ const kundliSeShaadiKiUmar: Post = {
     },
     {
       q: "Manglik ho to shaadi kab hogi?",
-      a: "Manglik hona ek alag check hai, timing formula nahi. Mars ke 1, 2, 4, 7, 8 ya 12 mein hone se dosha padhta hai, uske parihar rules alag hain, aur \"28 saal ke baad khatam\" wala belief automatic nahi hai. Detail Manglik dosha guide mein hai; umar ke liye phir bhi 7th lord, dasha aur Navamsa dekhein.",
+      a: 'Manglik hona ek alag check hai, timing formula nahi. Mars ke 1, 2, 4, 7, 8 ya 12 mein hone se dosha padhta hai, uske parihar rules alag hain, aur "28 saal ke baad khatam" wala belief automatic nahi hai. Detail Manglik dosha guide mein hai; umar ke liye phir bhi 7th lord, dasha aur Navamsa dekhein.',
     },
     {
       q: "Navamsa (D9) shaadi ke liye kyun zaroori hai?",
@@ -7443,7 +7531,7 @@ const gunMilanByDateOfBirth: Post = {
   keyword: "gun milan by date of birth",
   author: "founder",
   published: "2026-11-30",
-  updated: "2026-11-30",
+  updated: "2026-12-02",
   intro:
     "Rishta aaya hai, dono ki janam tarikh haath mein hai, aur ghar ka pehla sawaal aksar yahi hota hai: date of birth se gun milan kaise karein? Seedha jawab — dono ki janam tithi, janam sthan, aur jitna ho sake janam samay se Chandra rashi aur nakshatra nikalte hain, phir unhi se 8 koot ke 36 gun ka Ashtakoot milan hota hai. Yeh [naam se gun milan](/blog/naam-se-gun-milan) se isliye alag hai kyunki yahan rashi-nakshatra naam ke akshar se andaze nahi kiye jaate, janam ke pal ki Chandrama ki sthiti se calculate hote hain. Is guide mein step-by-step hai ki time aur place kyun maayne rakhte hain, samay na pata ho to kya karein, 36 gun kaise bante hain, score ka matlab kya hai, aur Nadi ya Bhakoot dosha dikhe to kya dekhna chahiye. Jab details taiyar hon, [free kundli matching](/matching) tool mein dono ke janam vivaran daal dein.",
   body: [
@@ -7631,6 +7719,10 @@ const gunMilanByDateOfBirth: Post = {
     {
       type: "p",
       text: "Milan ho gaya aur shaadi January 2027 mein rakhni hai? [January 2027 shaadi muhurat](/blog/january-2027-shaadi-muhurat) mein 15 se 31 January ki 8 shubh tarikh time aur nakshatra ke saath hain.",
+    },
+    {
+      type: "p",
+      text: "Mahine-wise tarikhein ek jagah chahiye? [vivah muhurat 2027](/blog/vivah-muhurat-2027) mein sabhi mahino ki shubh tarikhein hain.",
     },
   ],
   faqs: [

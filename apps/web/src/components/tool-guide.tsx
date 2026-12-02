@@ -2,6 +2,7 @@ import Link from "next/link";
 import { postsFor } from "@/content/clusters";
 import type { ToolGuide } from "@/content/tool-guides";
 import { absoluteUrl, SITE_NAME } from "@/lib/site";
+import { BlogText } from "./blog-text";
 import { JsonLd } from "./json-ld";
 
 /** Renders the long-form guide, FAQ and matching JSON-LD for a tool page. */
@@ -43,15 +44,27 @@ export function ToolGuideSection({ guide }: { guide: ToolGuide }) {
   return (
     <section className="mx-auto mt-16 max-w-3xl text-left" aria-labelledby={`${guide.id}-guide`}>
       <JsonLd data={jsonLd} />
+      {guide.lead && (
+        <div className="mb-14">
+          <h2 className="font-display text-2xl font-semibold tracking-tight sm:text-3xl">{guide.lead.heading}</h2>
+          <p className="mt-3 leading-relaxed text-muted">
+            <BlogText text={guide.lead.text} />
+          </p>
+        </div>
+      )}
       <h2 id={`${guide.id}-guide`} className="font-display text-2xl font-semibold tracking-tight sm:text-3xl">
         {guide.heading}
       </h2>
       {guide.sections.map((s) => (
         <div key={s.title} className="mt-8">
-          <h3 className="font-display text-xl font-semibold">{s.title}</h3>
+          {s.asH2 ? (
+            <h2 className="font-display text-2xl font-semibold tracking-tight sm:text-3xl">{s.title}</h2>
+          ) : (
+            <h3 className="font-display text-xl font-semibold">{s.title}</h3>
+          )}
           {s.paragraphs.map((p) => (
             <p key={p.slice(0, 40)} className="mt-3 leading-relaxed text-muted">
-              {p}
+              <BlogText text={p} />
             </p>
           ))}
         </div>
@@ -67,7 +80,7 @@ export function ToolGuideSection({ guide }: { guide: ToolGuide }) {
                   href={`/blog/${p.slug}`}
                   className="text-gold-200 underline underline-offset-4 hover:text-gold-400"
                 >
-                  {p.title}
+                  {guide.guides?.anchors?.[p.slug] ?? p.title}
                 </Link>
               </li>
             ))}

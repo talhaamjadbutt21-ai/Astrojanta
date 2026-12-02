@@ -3,10 +3,13 @@ export type ToolGuide = {
   path: string;
   appName: string;
   heading: string;
-  sections: { title: string; paragraphs: string[] }[];
+  /** Short answer-first block rendered above the long guide (visible copy, [text](/path) links allowed). */
+  lead?: { heading: string; text: string };
+  /** Paragraphs may contain [text](/path) inline links. `asH2` renders the section title as an H2. */
+  sections: { title: string; paragraphs: string[]; asH2?: boolean }[];
   related: { href: string; label: string; text: string }[];
   /** Blog guides linked from the tool page (slugs from content/blog.ts). */
-  guides?: { heading: string; intro: string; slugs: string[] };
+  guides?: { heading: string; intro: string; slugs: string[]; anchors?: Record<string, string> };
   faqs: { q: string; a: string }[];
 };
 
@@ -15,6 +18,10 @@ export const kundliGuide: ToolGuide = {
   path: "/kundli",
   appName: "Astrojanta Free Janam Kundli",
   heading: "What is a Janam Kundli?",
+  lead: {
+    heading: "Janam kundli by date of birth: kaise banayein",
+    text: "Janam kundli by date of birth kaise banayein: 1) janam tithi, 2) janam ka samay, 3) janam ki jagah daalein. Free kundli mein Lagna, Rashi, Nakshatra, Navamsa, dasha, Manglik aur Sade Sati dikhte hain, Hindi naamon ke saath. Kuch bhi save nahi hota jab tak aap khud save na karein.",
+  },
   sections: [
     {
       title: "Your birth chart in Vedic astrology",
@@ -124,9 +131,13 @@ export const matchingGuide: ToolGuide = {
   path: "/matching",
   appName: "Astrojanta Kundli Matching",
   heading: "How Kundli Matching (Ashtakoot Guna Milan) works",
+  lead: {
+    heading: "Gun milan kya hai?",
+    text: "Gun milan kya hai? Ashtakoot milan mein ladke aur ladki ki Chandra rashi aur nakshatra se 8 koot ke kul 36 gun milaye jaate hain. Janam tithi, samay aur jagah daalkar free gun milan karein; result mein har koot ka score aur Nadi aur Bhakoot dosha ke flags dikhte hain.",
+  },
   sections: [
     {
-      title: "What is Gun Milan?",
+      title: "Gun milan kya hai? (Ashtakoot milan, 36 gun)",
       paragraphs: [
         "Kundli matching, also called Gun Milan or Guna Milan (गुण मिलान), is the traditional Vedic method of checking marriage compatibility between two people. The most widely used system in North India is Ashtakoot — 'eight factors' — which compares the Moon sign (Rashi) and birth Nakshatra of the bride and groom and awards up to 36 points (gunas).",
         "Because it is based on the Moon, accurate birth date, time and place for both people matter. The Moon moves through a Nakshatra in about a day, so a wrong birth date or time can change the result.",
@@ -142,6 +153,7 @@ export const matchingGuide: ToolGuide = {
     {
       title: "How many gunas should match?",
       paragraphs: [
+        "Kitne gun milne chahiye? Poori detail [kitne gun milne chahiye](/blog/kitne-gun-milne-chahiye) guide mein hai.",
         "By common convention, fewer than 18 out of 36 is considered not recommended, 18–24 is average or acceptable, 25–32 is very good, and above 32 is excellent. These ranges are guidelines, not hard rules — an astrologer will also look at the full charts, the 7th house, Venus, the Navamsa and Manglik status.",
       ],
     },
@@ -150,6 +162,7 @@ export const matchingGuide: ToolGuide = {
       paragraphs: [
         "Nadi dosha occurs when both people have the same Nadi, giving 0 out of 8 points in that koota. Bhakoot dosha occurs when the Moon signs are in certain positions from each other (2/12, 6/8 or 5/9), giving 0 out of 7. Classical texts list exceptions (parihara) that can cancel these doshas, for example when the Moon-sign lords are the same or friends, or in some cases when the Nakshatras differ. Your matching report flags these doshas so you can discuss them in context.",
         "Kundli matching is one input among many. Compatibility, communication and shared values still matter most; treat the score as guidance rather than a verdict.",
+        "Pehle milan, phir shaadi ki tareekh: gun milan ke baad muhurat dekhna ho to [vivah muhurat 2027](/blog/vivah-muhurat-2027) mein cited panchang ke hisaab se shubh tarikhein hain.",
       ],
     },
   ],
@@ -195,6 +208,10 @@ export const matchingGuide: ToolGuide = {
       "janmakshar-matching",
       "kundli-se-shaadi-ki-umar",
     ],
+    anchors: {
+      "naam-se-gun-milan": "gun milan by name",
+      "gun-milan-by-date-of-birth": "gun milan by date of birth",
+    },
   },
   faqs: [
     {
@@ -225,9 +242,14 @@ export const manglikGuide: ToolGuide = {
   path: "/manglik",
   appName: "Astrojanta Manglik Dosha Calculator",
   heading: "What is Manglik Dosha?",
+  lead: {
+    heading: "Manglik hoon ya nahi?",
+    text: "Manglik hoon ya nahi? Agar janam kundli mein Mangal (Mars) Lagna ya Chandra se 1, 2, 4, 7, 8 ya 12ve bhav mein hai, to kundli ko Manglik kaha jaata hai. Upar janam tithi, samay aur jagah daalkar free check karein; result mein cancellation (parihar) notes bhi dikhte hain. Is calculator ko log Mangal dosha ya Kuja dosha calculator bhi kehte hain.",
+  },
   sections: [
     {
-      title: "Meaning of Manglik (Mangal) Dosha",
+      title: "Manglik kya hota hai? (Mangal dosha meaning)",
+      asH2: true,
       paragraphs: [
         "Manglik dosha, also called Mangal dosha or Kuja dosha (मंगल दोष), is a placement of Mars that Vedic astrology traditionally links to friction in marriage. A person is called Manglik when Mars sits in the 1st, 2nd, 4th, 7th, 8th or 12th house of the birth chart. Many astrologers check this from the Lagna (ascendant) and also from the Moon, and some from Venus as well.",
         "Mars represents energy, drive, courage and aggression. In houses connected with self, family, home, partnership, longevity and the bed, its fiery nature is said to show up as impatience, arguments or intensity in relationships — which is why the check is part of pre-marriage matching.",
@@ -240,7 +262,8 @@ export const manglikGuide: ToolGuide = {
       ],
     },
     {
-      title: "Common cancellation conditions",
+      title: "Manglik dosh cancel kaise hota hai? (cancellation conditions)",
+      asH2: true,
       paragraphs: [
         "Classical and traditional texts list several situations where Manglik dosha is considered cancelled or reduced. The best known is when both partners are Manglik, so the energies are said to balance. Others include Mars in its own or exaltation sign, Mars in certain signs for specific houses, and strong Jupiter or Venus influence. Different traditions use different lists, so the calculator shows where Mars is placed and notes the cancellation factors it finds rather than giving a single yes/no verdict.",
         "Many people also mention an age-based cancellation (often 28). This is a popular belief rather than a rule found consistently in classical texts.",
@@ -274,6 +297,7 @@ export const manglikGuide: ToolGuide = {
       "bhakoot-dosha",
       "kaal-sarp-dosh",
     ],
+    anchors: { "manglik-dosha-meaning": "Manglik dosh cancel kaise hota hai" },
   },
   faqs: [
     {
@@ -304,6 +328,10 @@ export const moonSignGuide: ToolGuide = {
   path: "/moon-sign",
   appName: "Astrojanta Moon Sign & Nakshatra Calculator",
   heading: "Moon sign (Rashi) and Nakshatra explained",
+  lead: {
+    heading: "Chandra rashi (Moon sign) kya hai?",
+    text: "Chandra rashi (Moon sign) woh rashi hai jismein janm ke samay Chandrama tha. Janam tithi, samay aur jagah daalkar apni Chandra rashi, nakshatra aur pada free mein jaanein - Vedic (Lahiri) calculation, sign-up ki zaroorat nahi. Find your Vedic moon sign by date of birth: this is the sign used for rashifal, Sade Sati and kundli matching in India, and it is different from your Western sun sign.",
+  },
   sections: [
     {
       title: "What is a Moon sign in Vedic astrology?",
@@ -330,6 +358,7 @@ export const moonSignGuide: ToolGuide = {
       title: "How to use your result",
       paragraphs: [
         "Use your Rashi to read rashifal and to check Sade Sati — the roughly seven-and-a-half-year period when Saturn transits the sign before, the sign of, and the sign after your Moon. Use your Nakshatra and pada for naming, Kundli matching and understanding your dasha sequence. For the complete picture, generate your full Janam Kundli.",
+        "Do Chandra rashiyon ki ek-doosre se position se [bhakoot dosha](/blog/bhakoot-dosha) bhi banta ya cancel hota hai, isliye kundli milan mein Chandra rashi sabse pehle dekhi jaati hai.",
       ],
     },
   ],

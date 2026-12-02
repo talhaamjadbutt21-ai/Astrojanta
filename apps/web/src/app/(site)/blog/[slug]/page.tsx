@@ -37,6 +37,9 @@ export async function generateMetadata({ params }: { params: Promise<{ slug: str
   };
 }
 
+/** FAQ answers may use [text](/path) links; structured data needs plain text. */
+const stripLinks = (t: string) => t.replace(/\[([^\]]+)\]\([^)]+\)/g, "$1");
+
 const fmt = (d: string) =>
   new Date(`${d}T00:00:00Z`).toLocaleDateString("en-IN", {
     day: "numeric",
@@ -90,7 +93,7 @@ export default async function BlogPostPage({ params }: { params: Promise<{ slug:
       mainEntity: post.faqs.map((f) => ({
         "@type": "Question",
         name: f.q,
-        acceptedAnswer: { "@type": "Answer", text: f.a },
+        acceptedAnswer: { "@type": "Answer", text: stripLinks(f.a) },
       })),
     },
   ];
@@ -138,13 +141,17 @@ export default async function BlogPostPage({ params }: { params: Promise<{ slug:
           switch (b.type) {
             case "h2":
               return (
-                <h2 key={i} className={h2}>
+                <h2 key={i} id={b.id} className={`${h2}${b.id ? " scroll-mt-24" : ""}`}>
                   {b.text}
                 </h2>
               );
             case "h3":
               return (
-                <h3 key={i} className="mt-8 font-display text-xl font-semibold">
+                <h3
+                  key={i}
+                  id={b.id}
+                  className={`mt-8 font-display text-xl font-semibold${b.id ? " scroll-mt-24" : ""}`}
+                >
                   {b.text}
                 </h3>
               );
@@ -237,7 +244,9 @@ export default async function BlogPostPage({ params }: { params: Promise<{ slug:
             {post.faqs.map((f) => (
               <details key={f.q} className="glass rounded-2xl px-5 py-4">
                 <summary className="cursor-pointer font-medium">{f.q}</summary>
-                <p className="mt-3 leading-relaxed text-muted">{f.a}</p>
+                <p className="mt-3 leading-relaxed text-muted">
+                  <BlogText text={f.a} />
+                </p>
               </details>
             ))}
           </div>

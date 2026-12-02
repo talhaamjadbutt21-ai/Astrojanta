@@ -17,7 +17,7 @@ export default function MoonSignPage() {
     <div className="mx-auto max-w-6xl px-4 pb-10 pt-8 sm:px-6 sm:pt-12">
       <header className="mx-auto max-w-2xl text-center">
         <h1 className="font-display text-4xl font-semibold tracking-tight sm:text-5xl">
-          Moon Sign <span className="text-gradient-gold">&amp; Nakshatra</span> Calculator
+          Moon Sign (Chandra Rashi) <span className="text-gradient-gold">&amp; Nakshatra</span> Calculator
         </h1>
         <p className="mt-4 text-muted">
           Your Vedic rashi is the Moon’s sidereal sign — not the Western sun sign.{" "}
