@@ -6,11 +6,11 @@ import { absoluteUrl } from "@/lib/site";
 // on every deploy teaches Google to ignore it. Bump a date when that page's content really changes.
 const PUBLIC_PATHS: Record<string, string> = {
   "/": "2026-11-26",
-  "/ai-astrologer": "2026-11-13",
-  "/kundli": "2026-11-10",
-  "/matching": "2026-11-12",
-  "/manglik": "2026-11-24",
-  "/moon-sign": "2026-11-24",
+  "/ai-astrologer": "2026-12-02",
+  "/kundli": "2026-12-02",
+  "/matching": "2026-12-02",
+  "/manglik": "2026-12-02",
+  "/moon-sign": "2026-12-02",
   "/pricing": "2026-11-17",
   "/blog": "2026-11-27",
   "/about": "2026-11-16",

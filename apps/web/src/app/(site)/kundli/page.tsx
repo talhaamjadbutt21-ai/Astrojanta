@@ -21,7 +21,8 @@ export default function KundliPage() {
     <div className="mx-auto max-w-6xl px-4 pb-10 pt-8 sm:px-6 sm:pt-12">
       <header className="mx-auto max-w-2xl text-center">
         <h1 className="font-display text-4xl font-semibold tracking-tight sm:text-5xl">
-          Free <span className="text-gradient-gold">AI Kundli</span> Online — Janam Kundli in Hindi &amp; English
+          Free <span className="text-gradient-gold">Janam Kundli</span> by Date of Birth — AI Kundli in Hindi &amp;
+          English
         </h1>
         <p className="mt-4 text-muted">
           Accurate Vedic birth chart with dasha periods, Manglik and Sade Sati check — no sign-up needed — then ask the
