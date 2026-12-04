@@ -40,6 +40,21 @@ export const FOUNDER = {
   email: "talha.amjadbutt.21@gmail.com",
 } as const;
 
+/**
+ * Official Astrojanta profiles, used as the Organization's `sameAs`.
+ * Only add a profile the owner actually controls — a wrong one is worse than none.
+ */
+export const BRAND_PROFILES = [
+  { label: "X", url: "https://x.com/astrojanta" },
+  { label: "Pinterest", url: "https://www.pinterest.com/astrojanta/" },
+] as const;
+
+/** The same profiles as a plain list, for the Organization's `sameAs`. */
+export const BRAND_SAME_AS: string[] = BRAND_PROFILES.map((p) => p.url);
+
+export const SITE_DESCRIPTION =
+  "Astrojanta is a free Vedic (Jyotish) astrology web app: Janam Kundli, Ashtakoot Kundli matching out of 36 gun, Manglik and Moon sign calculators, and an AI astrologer that explains your own chart in Hindi, Hinglish or English. Charts are computed from an astronomical ephemeris with the Lahiri (Chitrapaksha) ayanamsa and whole-sign houses; the AI interprets that chart and never calculates it.";
+
 export const ORGANIZATION_ID = `${SITE_URL}/#organization`;
 export const FOUNDER_ID = `${SITE_URL}/#founder`;
 
@@ -50,5 +65,7 @@ export const founderJsonLd = {
   name: FOUNDER.name,
   email: `mailto:${FOUNDER.email}`,
   jobTitle: "Founder",
+  description: `${FOUNDER.name} founded Astrojanta and runs it as a one-person project — the Vedic calculation engine, the website and the AI astrologer. He writes the site's Jyotish guides and publishes the calculation methodology in full.`,
+  url: absoluteUrl("/about-methodology"),
   worksFor: { "@id": ORGANIZATION_ID },
 } as const;
