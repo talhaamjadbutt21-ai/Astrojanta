@@ -1,10 +1,13 @@
 import type { Metadata } from "next";
 import Link from "next/link";
+import { DataTable } from "@/components/data-table";
 import { JsonLd } from "@/components/json-ld";
 import { ButtonLink } from "@/components/ui/button";
-import { absoluteUrl, pageOpenGraph, SITE_NAME } from "@/lib/site";
+import { UpdatedOn } from "@/components/updated-on";
+import { absoluteUrl, FOUNDER, pageOpenGraph, SITE_NAME } from "@/lib/site";
 
 const PATH = "/ai-astrologer";
+const UPDATED = "2026-12-04";
 const TITLE = "Free AI Astrologer in Hindi — Ask Your Kundli";
 const DESCRIPTION =
   "Poochhiye AI astrologer se Hindi, Hinglish ya English mein. It reads your real Janam Kundli and answers on career, shaadi aur dasha. No puja upsells.";
@@ -53,6 +56,78 @@ const FAQS = [
     q: "Is my birth data private?",
     a: "Birth details are encrypted at rest, we do not sell gemstones or pujas, and you can delete your data at any time from your account.",
   },
+];
+
+/** Answer-first summary rendered directly under the H1, as a label/value table. */
+const QUICK_FACTS = [
+  [
+    "What it is",
+    "A Vedic AI astrologer: it reads your calculated Janam Kundli and answers questions about that chart in chat.",
+  ],
+  [
+    "Free limits",
+    "Signed out: 1 Kundli and 3 attempts on each other chart tool per day. Free account: 2 per tool per day, including AI chat. [Pro](/pricing): 6. Limits reset at midnight UTC (5:30 AM IST).",
+  ],
+  [
+    "Sign-up needed?",
+    "No for the [Kundli](/kundli), [matching](/matching), [Manglik](/manglik) and [Moon sign](/moon-sign) tools. Yes, a free account, for the AI chat.",
+  ],
+  ["Languages", "Hindi (Devanagari), Hinglish and English — the reply comes back in the language you wrote in."],
+  [
+    "How the chart is calculated",
+    "Astronomy Engine ephemeris, sidereal zodiac with the Lahiri (Chitrapaksha) ayanamsa, whole-sign houses and Vimshottari dasha. The AI never calculates positions; it only interprets them. [Full methodology](/about-methodology).",
+  ],
+  [
+    "Privacy",
+    "Birth details are encrypted at rest, nothing is sold to you, and you can delete your data from your account. [Privacy policy](/privacy).",
+  ],
+  ["Pro price", "$2.99 a month or $29.99 a year, which raises every tool to 6 attempts a day. [Pricing](/pricing)."],
+  ["Who runs it", `${FOUNDER.name}, founder of ${SITE_NAME}. [About the founder](/about-methodology).`],
+];
+
+/** Two-column comparison with a row-label column; replaces the old bullet list. */
+const AI_VS_HUMAN = [
+  [
+    "Availability",
+    "Instant, at any hour, with follow-up questions inside your daily limit",
+    "By appointment, and a follow-up usually means another sitting",
+  ],
+  ["Cost", "Free within daily limits; Pro is $2.99 a month", "Paid per consultation, and the fee varies by astrologer"],
+  [
+    "Consistency",
+    "The same chart data and the same rules are applied every time",
+    "Judgement can differ between astrologers, and between sittings",
+  ],
+  [
+    "Showing the reasoning",
+    "Each answer names the houses, lords, yogas and dasha it is based on",
+    "Depends on how much the astrologer chooses to explain",
+  ],
+  [
+    "Privacy",
+    "You can ask things you would not say out loud; birth data is encrypted",
+    "You discuss personal matters with another person",
+  ],
+  [
+    "Conflicting chart factors",
+    "Weaker — it can miss how several factors balance each other out",
+    "Stronger — experience across many charts is hard to replace",
+  ],
+  [
+    "Emotional context",
+    "None. It reads a chart, not the person in front of it",
+    "Reads the person as well as the chart",
+  ],
+  [
+    "Remedies",
+    "No gemstone, puja or fear-based selling",
+    "Varies — some consultations come with remedies to buy, many do not",
+  ],
+  [
+    "Best used for",
+    "Understanding your own chart and everyday questions",
+    "Decisions where you want a person's judgement",
+  ],
 ];
 
 const FEATURES = [
@@ -160,7 +235,15 @@ export default function AiAstrologerPage() {
             Make my free Kundli first
           </ButtonLink>
         </div>
+        <UpdatedOn date={UPDATED} className="mt-6" />
       </header>
+
+      <section className="mx-auto mt-12 max-w-3xl text-left" aria-labelledby="quick-facts">
+        <h2 id="quick-facts" className="font-display text-2xl font-semibold tracking-tight sm:text-3xl">
+          Astrojanta AI astrologer at a glance
+        </h2>
+        <DataTable rows={QUICK_FACTS} rowHeader />
+      </section>
 
       <article className="mx-auto mt-16 max-w-3xl text-left">
         <section>
@@ -242,24 +325,8 @@ export default function AiAstrologerPage() {
             them. That is valuable, and nothing here is meant to replace it for life’s biggest decisions. But
             consultations can be expensive, hard to schedule, and sometimes come with pressure to buy remedies.
           </p>
-          <p className={p}>An AI astrologer is strongest where a human consultation is weakest:</p>
-          <ul className="mt-4 list-disc space-y-2 pl-5 text-muted">
-            <li>
-              <strong className="text-ink">Instant and available any time</strong> — ask at midnight, ask follow-ups,
-              ask the same question a different way.
-            </li>
-            <li>
-              <strong className="text-ink">Consistent</strong> — the same chart and rules are applied every time, and
-              the chart factors behind each answer are shown.
-            </li>
-            <li>
-              <strong className="text-ink">Private</strong> — you can ask about things you would not want to say out
-              loud to another person.
-            </li>
-            <li>
-              <strong className="text-ink">Free or low cost</strong>, with no gemstone or puja sales attached.
-            </li>
-          </ul>
+          <p className={p}>Side by side, the two work out like this:</p>
+          <DataTable head={["", "AI astrologer (Astrojanta)", "Human astrologer"]} rows={AI_VS_HUMAN} rowHeader />
           <p className={p}>
             Where a human still has the edge is in judgement across complex, conflicting chart factors and in emotional
             context. A sensible approach is to use the AI to understand your chart and everyday questions, and to
