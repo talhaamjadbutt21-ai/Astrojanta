@@ -1,5 +1,6 @@
 import type { Metadata } from "next";
 import { ToolGuideSection } from "@/components/tool-guide";
+import { UpdatedOn } from "@/components/updated-on";
 import { kundliGuide } from "@/content/tool-guides";
 import { pageOpenGraph } from "@/lib/site";
 import { KundliTool } from "./kundli-tool";
@@ -28,6 +29,7 @@ export default function KundliPage() {
           Accurate Vedic birth chart with dasha periods, Manglik and Sade Sati check — no sign-up needed — then ask the
           AI astrologer what it means. <span className="font-devanagari">मुफ़्त जन्म कुंडली हिंदी में</span>
         </p>
+        <UpdatedOn date={kundliGuide.updated} className="mt-3" />
       </header>
       <KundliTool />
       <ToolGuideSection guide={kundliGuide} />

@@ -1,5 +1,6 @@
 import type { Metadata } from "next";
 import { ToolGuideSection } from "@/components/tool-guide";
+import { UpdatedOn } from "@/components/updated-on";
 import { moonSignGuide } from "@/content/tool-guides";
 import { pageOpenGraph } from "@/lib/site";
 import { MoonSignTool } from "./moon-sign-tool";
@@ -23,6 +24,7 @@ export default function MoonSignPage() {
           Your Vedic rashi is the Moon’s sidereal sign — not the Western sun sign.{" "}
           <span className="font-devanagari">चंद्र राशि</span>
         </p>
+        <UpdatedOn date={moonSignGuide.updated} className="mt-3" />
       </header>
       <MoonSignTool />
       <ToolGuideSection guide={moonSignGuide} />

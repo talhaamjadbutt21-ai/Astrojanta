@@ -1,5 +1,6 @@
 import type { Metadata } from "next";
 import { ToolGuideSection } from "@/components/tool-guide";
+import { UpdatedOn } from "@/components/updated-on";
 import { matchingGuide } from "@/content/tool-guides";
 import { pageOpenGraph } from "@/lib/site";
 import { MatchingTool } from "./matching-tool";
@@ -23,6 +24,7 @@ export default function MatchingPage() {
           Ashtakoot Guna Milan out of 36 points, from both Moon signs and nakshatras.{" "}
           <span className="font-devanagari">कुंडली मिलान</span>
         </p>
+        <UpdatedOn date={matchingGuide.updated} className="mt-3" />
       </header>
       <MatchingTool />
       <ToolGuideSection guide={matchingGuide} />
