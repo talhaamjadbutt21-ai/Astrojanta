@@ -3,6 +3,7 @@ import { postsFor } from "@/content/clusters";
 import type { ToolGuide } from "@/content/tool-guides";
 import { absoluteUrl, SITE_NAME } from "@/lib/site";
 import { BlogText } from "./blog-text";
+import { DataTable } from "./data-table";
 import { JsonLd } from "./json-ld";
 
 /** Renders the long-form guide, FAQ and matching JSON-LD for a tool page. */
@@ -67,6 +68,7 @@ export function ToolGuideSection({ guide }: { guide: ToolGuide }) {
               <BlogText text={p} />
             </p>
           ))}
+          {s.table && <DataTable head={s.table.head} rows={s.table.rows} />}
         </div>
       ))}
       {guide.guides && guidePosts.length > 0 && (
