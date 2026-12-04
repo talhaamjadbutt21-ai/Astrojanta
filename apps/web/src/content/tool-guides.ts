@@ -3,10 +3,20 @@ export type ToolGuide = {
   path: string;
   appName: string;
   heading: string;
+  /** ISO date shown as a visible "Updated" line in the page header. Bump it when the copy changes. */
+  updated: string;
   /** Short answer-first block rendered above the long guide (visible copy, [text](/path) links allowed). */
   lead?: { heading: string; text: string };
-  /** Paragraphs may contain [text](/path) inline links. `asH2` renders the section title as an H2. */
-  sections: { title: string; paragraphs: string[]; asH2?: boolean }[];
+  /**
+   * Paragraphs may contain [text](/path) inline links. `asH2` renders the section title as an H2.
+   * An optional `table` is rendered after the paragraphs; its cells may contain inline links too.
+   */
+  sections: {
+    title: string;
+    paragraphs: string[];
+    asH2?: boolean;
+    table?: { head: string[]; rows: string[][] };
+  }[];
   related: { href: string; label: string; text: string }[];
   /** Blog guides linked from the tool page (slugs from content/blog.ts). */
   guides?: { heading: string; intro: string; slugs: string[]; anchors?: Record<string, string> };
@@ -18,6 +28,7 @@ export const kundliGuide: ToolGuide = {
   path: "/kundli",
   appName: "Astrojanta Free Janam Kundli",
   heading: "What is a Janam Kundli?",
+  updated: "2026-12-04",
   lead: {
     heading: "Janam kundli by date of birth: kaise banayein",
     text: "Janam kundli by date of birth kaise banayein: 1) janam tithi, 2) janam ka samay, 3) janam ki jagah daalein. Free kundli mein Lagna, Rashi, Nakshatra, Navamsa, dasha, Manglik aur Sade Sati dikhte hain, Hindi naamon ke saath. Kuch bhi save nahi hota jab tak aap khud save na karein.",
@@ -131,6 +142,7 @@ export const matchingGuide: ToolGuide = {
   path: "/matching",
   appName: "Astrojanta Kundli Matching",
   heading: "How Kundli Matching (Ashtakoot Guna Milan) works",
+  updated: "2026-12-04",
   lead: {
     heading: "Gun milan kya hai?",
     text: "Gun milan kya hai? Ashtakoot milan mein ladke aur ladki ki Chandra rashi aur nakshatra se 8 koot ke kul 36 gun milaye jaate hain. Janam tithi, samay aur jagah daalkar free gun milan karein; result mein har koot ka score aur Nadi aur Bhakoot dosha ke flags dikhte hain.",
@@ -146,15 +158,46 @@ export const matchingGuide: ToolGuide = {
     {
       title: "The 8 kootas and their points",
       paragraphs: [
-        "Varna (1 point) — spiritual and ego compatibility. Vashya (2) — mutual attraction and influence. Tara (3) — birth-star compatibility and wellbeing. Yoni (4) — physical and sexual compatibility, based on the animal symbol of each Nakshatra. Graha Maitri (5) — friendship between the lords of the two Moon signs, i.e. mental compatibility. Gana (6) — temperament: Deva, Manushya or Rakshasa. Bhakoot (7) — the relative position of the two Moon signs, linked to family welfare and finances. Nadi (8) — Adi, Madhya or Antya nadi, traditionally linked to health and progeny.",
-        "Together these add up to 36 points. Higher-weighted kootas such as Nadi, Bhakoot and Gana carry the most importance.",
+        "The eight kootas and their maximum gun are fixed. Your result shows the score you actually got in each one, out of the maximum below.",
       ],
+      table: {
+        head: ["Koot", "Max gun", "What it compares"],
+        rows: [
+          ["Varna", "1", "Spiritual and ego compatibility, from the varna of each Moon sign"],
+          ["Vashya", "2", "Mutual attraction and who influences whom"],
+          ["Tara", "3", "Birth-star compatibility, counted from one nakshatra to the other"],
+          ["Yoni", "4", "Physical compatibility, from the animal symbol of each nakshatra"],
+          ["Graha Maitri", "5", "Mental wavelength: friendship between the two Moon-sign lords"],
+          ["Gana", "6", "Temperament: Deva, Manushya or Rakshasa"],
+          ["Bhakoot", "7", "Family welfare and finances, from the relative position of the Moon signs"],
+          ["Nadi", "8", "Health and progeny, from the Adi, Madhya or Antya nadi"],
+          ["Total", "36", "The full Ashtakoot score"],
+        ],
+      },
     },
     {
       title: "How many gunas should match?",
       paragraphs: [
+        "By common convention the total is read in four bands. These are guidelines, not hard rules — an astrologer will also look at the full charts, the 7th house, Venus, the Navamsa and Manglik status.",
+      ],
+      table: {
+        head: ["Gun out of 36", "How it is usually read"],
+        rows: [
+          [
+            "Below 18",
+            "Not recommended in classical practice; families usually look at the doshas and the full charts before going ahead",
+          ],
+          ["18–24", "Average or acceptable, especially when Nadi and Bhakoot are clear"],
+          ["25–32", "Very good — the range most families are happy with"],
+          ["33–36", "Excellent on paper, and rare; Manglik status and the 7th house are still checked"],
+        ],
+      },
+    },
+    {
+      title: "Reading the score sensibly",
+      paragraphs: [
         "Kitne gun milne chahiye? Poori detail [kitne gun milne chahiye](/blog/kitne-gun-milne-chahiye) guide mein hai.",
-        "By common convention, fewer than 18 out of 36 is considered not recommended, 18–24 is average or acceptable, 25–32 is very good, and above 32 is excellent. These ranges are guidelines, not hard rules — an astrologer will also look at the full charts, the 7th house, Venus, the Navamsa and Manglik status.",
+        "Nadi (8) and Bhakoot (7) carry 15 of the 36 points between them, so a zero in either drops the total sharply. That is why a 28-gun match with Nadi dosha can worry a pandit more than a 21-gun match with every koot clear — the band alone is never the whole answer.",
       ],
     },
     {
@@ -242,16 +285,17 @@ export const manglikGuide: ToolGuide = {
   path: "/manglik",
   appName: "Astrojanta Manglik Dosha Calculator",
   heading: "What is Manglik Dosha?",
+  updated: "2026-12-04",
   lead: {
     heading: "Manglik hoon ya nahi?",
-    text: "Manglik hoon ya nahi? Agar janam kundli mein Mangal (Mars) Lagna ya Chandra se 1, 2, 4, 7, 8 ya 12ve bhav mein hai, to kundli ko Manglik kaha jaata hai. Upar janam tithi, samay aur jagah daalkar free check karein; result mein cancellation (parihar) notes bhi dikhte hain. Is calculator ko log Mangal dosha ya Kuja dosha calculator bhi kehte hain.",
+    text: "Manglik hoon ya nahi? Agar janam kundli mein Mangal (Mars) 1, 2, 4, 7, 8 ya 12ve bhav mein hai, to kundli ko Manglik kaha jaata hai. Astrojanta Mangal ko Lagna se aur Chandra se — dono se — ginta hai; kuch paramparayein Shukra (Venus) se bhi ginti hain. Upar janam tithi, samay aur jagah daalkar free check karein; result mein cancellation (parihar) notes bhi dikhte hain. Is calculator ko log Mangal dosha ya Kuja dosha calculator bhi kehte hain.",
   },
   sections: [
     {
       title: "Manglik kya hota hai? (Mangal dosha meaning)",
       asH2: true,
       paragraphs: [
-        "Manglik dosha, also called Mangal dosha or Kuja dosha (मंगल दोष), is a placement of Mars that Vedic astrology traditionally links to friction in marriage. A person is called Manglik when Mars sits in the 1st, 2nd, 4th, 7th, 8th or 12th house of the birth chart. Many astrologers check this from the Lagna (ascendant) and also from the Moon, and some from Venus as well.",
+        "Manglik dosha, also called Mangal dosha or Kuja dosha (मंगल दोष), is a placement of Mars that Vedic astrology traditionally links to friction in marriage. A person is called Manglik when Mars sits in the 1st, 2nd, 4th, 7th, 8th or 12th house of the birth chart. Astrojanta checks Mars from the Lagna (ascendant) and from the Moon; some traditions also count from Venus.",
         "Mars represents energy, drive, courage and aggression. In houses connected with self, family, home, partnership, longevity and the bed, its fiery nature is said to show up as impatience, arguments or intensity in relationships — which is why the check is part of pre-marriage matching.",
       ],
     },
@@ -318,7 +362,7 @@ export const manglikGuide: ToolGuide = {
     },
     {
       q: "Is Manglik dosha checked from Lagna or Moon?",
-      a: "Both. Astrojanta checks Mars from the Lagna and from the Moon; a dosha present from both is considered stronger.",
+      a: "Both. Astrojanta checks Mars from the Lagna and from the Moon, and some traditions also count from Venus. A dosha present from both the Lagna and the Moon is considered stronger.",
     },
   ],
 };
@@ -328,6 +372,7 @@ export const moonSignGuide: ToolGuide = {
   path: "/moon-sign",
   appName: "Astrojanta Moon Sign & Nakshatra Calculator",
   heading: "Moon sign (Rashi) and Nakshatra explained",
+  updated: "2026-12-04",
   lead: {
     heading: "Chandra rashi (Moon sign) kya hai?",
     text: "Chandra rashi (Moon sign) woh rashi hai jismein janm ke samay Chandrama tha. Janam tithi, samay aur jagah daalkar apni Chandra rashi, nakshatra aur pada free mein jaanein - Vedic (Lahiri) calculation, sign-up ki zaroorat nahi. Find your Vedic moon sign by date of birth: this is the sign used for rashifal, Sade Sati and kundli matching in India, and it is different from your Western sun sign.",
@@ -344,7 +389,30 @@ export const moonSignGuide: ToolGuide = {
       title: "Why your Vedic sign differs from your Western sign",
       paragraphs: [
         "Western astrology uses the tropical zodiac and usually talks about your Sun sign. Vedic astrology uses the sidereal zodiac, aligned with the fixed stars, and focuses on the Moon. The gap between the two zodiacs (the ayanamsa) is currently about 24 degrees, so planets often fall one sign earlier in a Vedic chart. Astrojanta uses the Lahiri ayanamsa.",
-        "The Moon moves fast — about one sign every two and a half days — so you need the correct date and, ideally, birth time and place. Near a sign boundary the time can change your Rashi.",
+        "The table below compares the two for the Sun, because that is the sign newspapers and Western apps quote. Vedic Sun-sign dates follow the sankranti and shift by about three to four weeks, which is why someone born on 25 July is Leo in a Western horoscope but Kark (Cancer) in a Vedic one. Dates are approximate and can move by a day from year to year; born near a boundary, check with the calculator above.",
+      ],
+      table: {
+        head: ["Rashi (Vedic sign)", "Vedic Sun dates (sidereal, approx.)", "Western Sun dates (tropical)"],
+        rows: [
+          ["Mesh (Aries)", "14 April – 14 May", "21 March – 19 April"],
+          ["Vrishabh (Taurus)", "15 May – 14 June", "20 April – 20 May"],
+          ["Mithun (Gemini)", "15 June – 15/16 July", "21 May – 20 June"],
+          ["Kark (Cancer)", "16/17 July – 16 August", "21 June – 22 July"],
+          ["Simha (Leo)", "17 August – 16 September", "23 July – 22 August"],
+          ["Kanya (Virgo)", "17 September – 16/17 October", "23 August – 22 September"],
+          ["Tula (Libra)", "17/18 October – 15/16 November", "23 September – 22 October"],
+          ["Vrishchik (Scorpio)", "16/17 November – 15 December", "23 October – 21 November"],
+          ["Dhanu (Sagittarius)", "16 December – 13/14 January", "22 November – 21 December"],
+          ["Makar (Capricorn)", "14/15 January – 12 February", "22 December – 19 January"],
+          ["Kumbh (Aquarius)", "13 February – 14 March", "20 January – 18 February"],
+          ["Meen (Pisces)", "15 March – 13 April", "19 February – 20 March"],
+        ],
+      },
+    },
+    {
+      title: "Moon sign, not Sun sign",
+      paragraphs: [
+        "One thing the table cannot do is give you your Rashi. In India “meri rashi” means the Moon sign, and the Moon moves about one sign every two and a half days, so it has to be calculated from your date, time and place of birth — there are no fixed calendar dates for it. Near a sign boundary the birth time decides it. Step-by-step help is in [rashi kaise pata kare](/blog/rashi-kaise-pata-kare).",
       ],
     },
     {

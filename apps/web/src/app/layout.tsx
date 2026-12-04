@@ -6,10 +6,12 @@ import { JsonLd } from "@/components/json-ld";
 import { Providers } from "@/components/providers";
 import {
   absoluteUrl,
+  BRAND_SAME_AS,
   CONTACT_EMAIL,
   FOUNDER_ID,
   founderJsonLd,
   ORGANIZATION_ID,
+  SITE_DESCRIPTION,
   SITE_NAME,
   SITE_URL,
 } from "@/lib/site";
@@ -94,6 +96,8 @@ const siteJsonLd = [
     name: SITE_NAME,
     url: absoluteUrl("/"),
     logo: absoluteUrl("/logo.png"),
+    description: SITE_DESCRIPTION,
+    sameAs: BRAND_SAME_AS,
     email: `mailto:${CONTACT_EMAIL}`,
     founder: { "@id": FOUNDER_ID },
     contactPoint: { "@type": "ContactPoint", contactType: "customer support", email: CONTACT_EMAIL },

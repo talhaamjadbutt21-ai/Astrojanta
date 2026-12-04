@@ -2,6 +2,7 @@ import type { Metadata } from "next";
 import Link from "next/link";
 import { notFound } from "next/navigation";
 import { BlogText } from "@/components/blog-text";
+import { DataTable } from "@/components/data-table";
 import { JsonLd } from "@/components/json-ld";
 import { ButtonLink } from "@/components/ui/button";
 import { getPost, POSTS } from "@/content/blog";
@@ -134,6 +135,16 @@ export default async function BlogPostPage({ params }: { params: Promise<{ slug:
             </>
           )}
         </p>
+        {post.shortAnswer && (
+          <section className="glass mt-6 rounded-2xl px-5 py-5" aria-labelledby="short-answer">
+            <h2 id="short-answer" className="font-display text-xl font-semibold tracking-tight">
+              {post.shortAnswer.heading}
+            </h2>
+            <p className="mt-3 leading-relaxed text-ink/90">
+              <BlogText text={post.shortAnswer.text} />
+            </p>
+          </section>
+        )}
         <p className="mt-6 text-lg leading-relaxed text-ink/90">
           <BlogText text={post.intro} />
         </p>
@@ -172,32 +183,7 @@ export default async function BlogPostPage({ params }: { params: Promise<{ slug:
                 </ul>
               );
             case "table":
-              return (
-                <div key={i} className="glass mt-6 overflow-x-auto rounded-2xl">
-                  <table className="w-full text-left text-sm">
-                    <thead>
-                      <tr>
-                        {b.head.map((h) => (
-                          <th key={h} className="px-4 py-3 font-semibold text-ink">
-                            {h}
-                          </th>
-                        ))}
-                      </tr>
-                    </thead>
-                    <tbody>
-                      {b.rows.map((r) => (
-                        <tr key={r[0]} className="border-t border-white/8">
-                          {r.map((c) => (
-                            <td key={c} className="px-4 py-3 text-muted">
-                              {c}
-                            </td>
-                          ))}
-                        </tr>
-                      ))}
-                    </tbody>
-                  </table>
-                </div>
-              );
+              return <DataTable key={i} head={b.head} rows={b.rows} />;
           }
         })}
 

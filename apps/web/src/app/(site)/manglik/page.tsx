@@ -1,5 +1,6 @@
 import type { Metadata } from "next";
 import { ToolGuideSection } from "@/components/tool-guide";
+import { UpdatedOn } from "@/components/updated-on";
 import { manglikGuide } from "@/content/tool-guides";
 import { pageOpenGraph } from "@/lib/site";
 import { ManglikTool } from "./manglik-tool";
@@ -20,9 +21,10 @@ export default function ManglikPage() {
           <span className="text-gradient-gold">Manglik Dosha</span> Calculator (Free)
         </h1>
         <p className="mt-4 text-muted">
-          Mars in the 1st, 2nd, 4th, 7th, 8th or 12th from Lagna or Moon, with cancellation notes.{" "}
-          <span className="font-devanagari">मंगल दोष</span>
+          Mars in the 1st, 2nd, 4th, 7th, 8th or 12th, counted from both the Lagna and the Moon, with cancellation
+          notes. <span className="font-devanagari">मंगल दोष</span>
         </p>
+        <UpdatedOn date={manglikGuide.updated} className="mt-3" />
       </header>
       <ManglikTool />
       <ToolGuideSection guide={manglikGuide} />

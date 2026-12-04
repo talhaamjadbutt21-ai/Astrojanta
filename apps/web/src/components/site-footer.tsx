@@ -1,4 +1,5 @@
 import Link from "next/link";
+import { BRAND_PROFILES } from "@/lib/site";
 import { Logo } from "./logo";
 import { ProductHuntBadge } from "./product-hunt-badge";
 
@@ -12,6 +13,22 @@ export function SiteFooter() {
             Accurate Vedic Kundli, explained by an AI astrologer in your own language — instant, private and affordable.
           </p>
           <ProductHuntBadge lazy className="inline-block" />
+          <p className="text-sm text-muted">
+            Follow Astrojanta:{" "}
+            {BRAND_PROFILES.map((p, i) => (
+              <span key={p.url}>
+                {i > 0 && " · "}
+                <a
+                  className="text-gold-300/90 underline underline-offset-2 hover:text-gold-200"
+                  href={p.url}
+                  rel="me noopener"
+                  target="_blank"
+                >
+                  {p.label}
+                </a>
+              </span>
+            ))}
+          </p>
         </div>
         <div>
           <p className="mb-3 text-sm font-semibold text-ink">Tools</p>
