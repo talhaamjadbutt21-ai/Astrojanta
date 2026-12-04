@@ -19,6 +19,11 @@ export type Post = {
   author?: "founder";
   published: string; // ISO date
   updated: string;
+  /**
+   * Answer-first block rendered above the intro, for guides whose intro opens with a story.
+   * Use it instead of a "Short answer" heading inside `body`, so the answer is the first thing read.
+   */
+  shortAnswer?: { heading: string; text: string };
   intro: string;
   body: Block[];
   faqs: { q: string; a: string }[];
@@ -732,16 +737,16 @@ const kundliMilanOnlineFree: Post = {
   description:
     "Kundli milan kaise karein? 8 koot aur 36 gun ka matlab, kitne gun achhe hain, Nadi-Bhakoot dosha, Manglik aur parihar — step by step, saral bhasha mein.",
   keyword: "kundli milan kaise karein",
+  author: "founder",
   published: "2026-11-01",
-  updated: "2026-12-02",
+  updated: "2026-12-04",
+  shortAnswer: {
+    heading: "Short answer: kundli milan kaise hota hai?",
+    text: "Kundli milan (Ashtakoot gun milan) mein ladke aur ladki ki Chandra rashi aur nakshatra se 8 koot milaaye jaate hain, jinke kul 36 gun hote hain. 18 se kam gun paramparik roop se theek nahi maane jaate, 18–24 average aur 25–32 bahut achha. Score ke saath Nadi, Bhakoot aur Manglik alag se zaroor dekhein.",
+  },
   intro:
     "In most Indian families, the first serious step after a rishta is suggested is not the meeting over chai, it is the kundli milan. Parents in Delhi, Jaipur, Lucknow, Pune, Chennai and Kolkata still send the boy's and girl's birth details to a trusted pandit and wait anxiously for one number: how many gun matched out of 36. Today you can do the same kundli matching online free in a few seconds. This guide explains how gun milan works, what each of the eight kootas means, which score is considered good for shaadi, how Nadi dosha, Bhakoot dosha and Manglik dosha are judged, and how to read the result sensibly. When you are ready, open the [free kundli matching tool](/matching) and enter both birth details.",
   body: [
-    { type: "h2", text: "Short answer: kundli milan kaise hota hai?" },
-    {
-      type: "p",
-      text: "Kundli milan (Ashtakoot gun milan) mein ladke aur ladki ki Chandra rashi aur nakshatra se 8 koot milaaye jaate hain, jinke kul 36 gun hote hain. 18 se kam gun paramparik roop se theek nahi maane jaate, 18–24 average aur 25–32 bahut achha. Score ke saath Nadi, Bhakoot aur Manglik alag se zaroor dekhein.",
-    },
     { type: "h2", text: "What is kundli milan (gun milan)?" },
     {
       type: "p",
@@ -933,15 +938,14 @@ const manglikDoshaMeaning: Post = {
   keyword: "manglik dosha meaning",
   author: "founder",
   published: "2026-11-02",
-  updated: "2026-12-02",
+  updated: "2026-12-04",
+  shortAnswer: {
+    heading: "Short answer: Manglik dosha kya hai?",
+    text: "Manglik (Mangal) dosha tab maana jaata hai jab Mangal kundli ke 1st, 2nd, 4th, 7th, 8th ya 12th ghar mein ho. Astrojanta Mangal ko Lagna se aur Chandra se — dono se — ginta hai; kuch paramparayein Shukra (Venus) se bhi ginti hain. Yeh 36 gun ka hissa nahi hai. Kayi parihar (cancellation) rules hain, aur dono partner milti-julti strength ke Manglik hon to dosh aam taur par cancel maana jaata hai.",
+  },
   intro:
     '"Ladki Manglik hai" is probably the most anxious sentence in an Indian rishta conversation. In many families, the moment a pandit says mangal dosh (मंगल दोष), the mood in the room changes and a good match is quietly dropped. Yet Manglik dosha — मांगलिक दोष, Kuja dosha in the South, Bhaum dosha in older books — is one of the most misunderstood ideas in Vedic astrology. Mars falls in one of the so-called Manglik houses in roughly half of all charts, traditions disagree about which houses even count, and the same tradition lists a long set of conditions under which the dosha is considered weak or cancelled. This guide explains what Manglik dosha actually means, how it is calculated from the Lagna, the Moon and Venus, how high Manglik differs from anshik Manglik, which cancellation rules are commonly used, whether the dosha really ends at 28, and which remedies are traditionally followed — in calm language, with no fear and no guarantees. If you only want to know "main Manglik hoon ya nahi", start with the free [Manglik dosha calculator](/manglik).',
   body: [
-    { type: "h2", text: "Short answer: Manglik dosha kya hai?" },
-    {
-      type: "p",
-      text: "Manglik (Mangal) dosha tab maana jaata hai jab Mangal kundli ke 1st, 2nd, 4th, 7th, 8th ya 12th ghar mein ho, jise Lagna, Chandra aur Shukra se dekha jaata hai. Yeh 36 gun ka hissa nahi hai. Kayi parihar (cancellation) rules hain, aur dono partner milti-julti strength ke Manglik hon to dosh aam taur par cancel maana jaata hai.",
-    },
     {
       type: "p",
       text: "Written in plain English, with the Hinglish words families actually use during matching: mangal dosh, manglik, anshik, parihar, nivaran, upay, rishta.",
@@ -2688,15 +2692,14 @@ const nadiDosha: Post = {
   keyword: "nadi dosha",
   author: "founder",
   published: "2026-11-07",
-  updated: "2026-11-09",
+  updated: "2026-12-04",
+  shortAnswer: {
+    heading: "Short answer: Nadi Dosha kya hai?",
+    text: "Nadi Dosha tab banta hai jab ladke aur ladki ka Chandra nakshatra ek hi nadi (Adi, Madhya ya Antya) mein ho. Same nadi par Nadi koot 8 mein se 0 gun deta hai, alag nadi par poore 8. Same rashi alag nakshatra, ya same nakshatra alag rashi ya pada ho to ise aam taur par cancel maana jaata hai.",
+  },
   intro:
     '"Gun to 26 mil gaye, par Nadi mein zero hai — ab kya karein?" In shaadi season, this is one of the most common worries in Indian families. Nadi Dosha is the single biggest deduction in kundli milan, and its traditional link with health and children makes it sound frightening. In this guide we explain what Nadi Dosha actually is, the three nadis — Adi, Madhya and Antya — with a complete, checked table of all 27 nakshatras, how to check it in your own kundli matching, the classical exceptions under which it is considered cancelled, and what a sensible family should really look at before deciding. No fear, no upsell — just the rules, and how to read them.',
   body: [
-    { type: "h2", text: "Short answer: Nadi Dosha kya hai?" },
-    {
-      type: "p",
-      text: "Nadi Dosha tab banta hai jab ladke aur ladki ka Chandra nakshatra ek hi nadi (Adi, Madhya ya Antya) mein ho. Same nadi par Nadi koot 8 mein se 0 gun deta hai, alag nadi par poore 8. Same rashi alag nakshatra, ya same nakshatra alag rashi ya pada ho to ise aam taur par cancel maana jaata hai.",
-    },
     {
       type: "p",
       text: "This guide is in simple English, using the Hinglish words families and pandits actually use: gun, nadi, parihar, shaadi.",
@@ -4247,7 +4250,7 @@ const vivahMuhurat2027: Post = {
   keyword: "vivah muhurat 2027",
   author: "founder",
   published: "2026-11-16",
-  updated: "2026-11-16",
+  updated: "2026-12-04",
   intro:
     "Drik Panchang (New Delhi) 2027 mein shaadi ki 96 shubh tarikh deta hai, 15 January se 14 December tak; is page par woh 94 hain jin par Drik aur GaneshaSpeaks dono sehmat hain. Baaki do, 24 January aur 1 July, sirf Drik par hain, GaneshaSpeaks par nahi, isliye unhein table se bahar rakh kar neeche alag se bataya gaya hai. May (18 dates) aur June (16) sabse khule mahine hain; August, September aur October mein ek bhi date nahi hai. Neeche har mahine ki table hai — tarikh, din, muhurat window New Delhi IST mein, nakshatra aur tithi — plus yeh samjhaya gaya hai ki jo mahine band hain woh kyun band hain. Ek baat shuru mein hi saaf kar dein: yeh panchang shuddhi hai, lagna shuddhi nahi. Date shortlist karne ke liye isko use karein, phir [kundli matching](/matching) se dono charts dekhein aur final tarikh apne purohit se confirm karayein.",
   body: [
@@ -4648,7 +4651,7 @@ const vivahMuhurat2027: Post = {
       items: [
         "Run both charts through the free [kundli matching tool](/matching) to see the 36 gun and the koota-by-koota breakdown.",
         "If the score looks low, our guide to [kitne gun milne chahiye](/blog/kitne-gun-milne-chahiye) explains the bands and what a total below 18 actually calls for.",
-        "Check Manglik status separately for each person — it is not part of the 36 gun. The [Manglik dosha guide](/blog/manglik-dosha-meaning) covers the houses, the cancellation rules and the age-28 belief.",
+        "Check Manglik status separately for each person — it is not part of the 36 gun. Run the free [Manglik dosha calculator](/manglik) for both, and the [Manglik dosha guide](/blog/manglik-dosha-meaning) covers the houses, the cancellation rules and the age-28 belief.",
         "A free [kundli](/kundli) for each person shows the Lagna, Moon sign, nakshatra and running dasha, which is what a purohit will ask for when choosing between two dates. Individual timing windows — 7th house, Navamsa and dasha — are explained in [kundli se shaadi ki umar](/blog/kundli-se-shaadi-ki-umar).",
       ],
     },
@@ -6109,7 +6112,7 @@ const rashiKaisePataKare: Post = {
   keyword: "rashi kaise pata kare",
   author: "founder",
   published: "2026-11-22",
-  updated: "2026-11-22",
+  updated: "2026-12-04",
   intro:
     "Aapki asli rashi woh hai jisme aapke janm ke samay Chandrama tha — isse Chandra rashi (Moon sign) kehte hain, aur Bharat mein rashifal, gun milan aur Sade Sati sab isi se dekhe jaate hain. Ise pakka jaanne ke liye teen cheezein chahiye: janm tithi (date of birth), janm ka samay aur janm sthan — ye daal kar hamare free [Moon sign calculator](/moon-sign) mein ek minute mein rashi aur nakshatra mil jaate hain. Neeche samjhaya hai ki sirf date se rashi kab sahi nikalti hai, time na pata ho to kya karein, aur naam ya akhbaar wali rashi aksar alag kyun aati hai.",
   body: [
@@ -6188,7 +6191,7 @@ const rashiKaisePataKare: Post = {
     { type: "h2", text: "Akhbaar wali rashi alag kyun hoti hai?" },
     {
       type: "p",
-      text: "Western astrology sayan (tropical) zodiac use karti hai aur Vedic jyotish niryan (sidereal). Dono ke beech abhi lagbhag 24° ka farak (ayanamsha) hai, isliye Western sun sign ki tarikhein Vedic Surya rashi se lagbhag 3–4 hafte pehle shuru hoti hain. Is wajah se aksar log Western hisaab se 'Leo' aur Vedic hisaab se Kark nikalte hain. Dono mein koi galat nahi — bas aadhar alag hai. Indian rashifal aur gun milan ke liye Vedic Chandra rashi hi dekhi jaati hai.",
+      text: "Western astrology sayan (tropical) zodiac use karti hai aur Vedic jyotish niryan (sidereal). Dono ke beech abhi lagbhag 24° ka farak (ayanamsha) hai, isliye Western sun sign ki tarikhein Vedic Surya rashi se lagbhag 3–4 hafte pehle shuru hoti hain. Is wajah se aksar log Western hisaab se 'Leo' aur Vedic hisaab se Kark nikalte hain. Dono mein koi galat nahi — bas aadhar alag hai. Dono zodiac ki tarikhein side by side dekhni hon to [Moon sign calculator](/moon-sign) page par Vedic vs Western table di gayi hai. Indian rashifal aur gun milan ke liye Vedic Chandra rashi hi dekhi jaati hai.",
     },
 
     { type: "h2", text: "Naam se rashi kaise pata kare — kab sahi hai?" },
