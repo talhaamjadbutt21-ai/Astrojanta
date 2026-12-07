@@ -1792,7 +1792,11 @@ const shaniSadeSati2026: Post = {
   keyword: "shani sade sati 2026",
   author: "founder",
   published: "2026-11-04",
-  updated: "2026-12-02",
+  updated: "2026-12-07",
+  shortAnswer: {
+    heading: "Shani margi kab hai?",
+    text: "Shani 11 December 2026 ko lagbhag 5:05 AM IST par Meen rashi mein margi (seedhi chaal mein) hoga. Isse Sade Sati ya Dhaiya ki list nahi badalti: Kumbh, Meen aur Mesh par Sade Sati, aur Simha aur Dhanu par Dhaiya jaari rehti hai.",
+  },
   intro:
     '"Kya meri Sade Sati chal rahi hai?" is one of the most searched astrology questions in India, and in 2026 the answer is simpler than usual. Shani (Saturn) spends the entire year in Meena rashi (Pisces), so no rashi enters or leaves Sade Sati in 2026. Kumbh (Aquarius), Meen (Pisces) and Mesh (Aries) Moon signs are under Shani Sade Sati, while Simha (Leo) and Dhanu (Sagittarius) are under Shani Dhaiya. Below you will find the exact Shani vakri and margi dates in IST, what each phase of Sade Sati means, rashi-wise effects, what really changes during the retrograde, the dates for 2027–2028, and practical, budget-friendly upay — without the fear that usually comes with the word "Shani".',
   body: [
