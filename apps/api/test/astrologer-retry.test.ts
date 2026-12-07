@@ -43,6 +43,21 @@ describe("llmAstrologer retries a provider capacity error", () => {
     expect(calls()).toBe(5);
   });
 
+  it("stops retrying when too little time is left for an attempt to finish", async () => {
+    // Deadline 5s out: there is no point waiting and starting a stream that will be cut off.
+    const { model, calls } = scriptedModel([capacityError(), "unreachable"]);
+    const stream = astrologer(model).stream({ ...input, deadlineAt: Date.now() + 5_000 });
+    await expect(collect(stream)).rejects.toBeInstanceOf(AstrologerBusyError);
+    expect(calls()).toBe(1);
+  });
+
+  it("still retries when the deadline leaves room", async () => {
+    const { model, calls } = scriptedModel([capacityError(), "Your Moon is in Pisces."]);
+    const stream = astrologer(model).stream({ ...input, deadlineAt: Date.now() + 120_000 });
+    expect(await collect(stream)).toBe("Your Moon is in Pisces.");
+    expect(calls()).toBe(2);
+  });
+
   it("does not retry an error that is not about capacity", async () => {
     const badKey = new APICallError({
       message: "API key not valid",

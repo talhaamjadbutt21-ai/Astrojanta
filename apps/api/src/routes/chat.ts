@@ -159,6 +159,7 @@ export async function chatRoutes(app: FastifyInstance, { db, env, profiles, astr
         "x-conversation-id": conversationId,
       });
       reply.raw.on("close", onClientGone);
+      const deadlineAt = Date.now() + env.CHAT_MODEL_TIMEOUT_MS;
       timeout = setTimeout(() => {
         timedOut = true;
         abort.abort();
@@ -181,6 +182,7 @@ export async function chatRoutes(app: FastifyInstance, { db, env, profiles, astr
               language: input.language,
               history,
               abortSignal: abort.signal,
+              deadlineAt,
             });
           })();
 

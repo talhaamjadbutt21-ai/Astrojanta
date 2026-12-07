@@ -13,6 +13,8 @@ export interface AstrologerInput {
   language: ChatLanguage;
   history: { role: "user" | "assistant"; content: string }[];
   abortSignal?: AbortSignal;
+  /** Epoch ms when `abortSignal` will fire. Retries stop in time for one last attempt to finish. */
+  deadlineAt?: number;
 }
 
 export interface Astrologer {
@@ -50,10 +52,16 @@ function isCapacityError(err: unknown): boolean {
 /**
  * Waits before each retry of the whole stream. The AI SDK's own retries are disabled in favour of this
  * schedule: its three attempts all land within about eight seconds, which was not enough to outlast the
- * capacity spikes seen in production. Five attempts over ~18s still leave most of CHAT_MODEL_TIMEOUT_MS
- * for the last one to stream an answer.
+ * capacity spikes seen in production.
  */
 const RETRY_DELAYS_MS = [500, 2_000, 5_000, 10_000];
+
+/**
+ * Time a retry must leave on the clock before it is worth starting. Answers normally stream in 8-12s,
+ * but Gemma has taken as long as 55s to send a first token, so retrying into a smaller window than this
+ * would trade a plain "overloaded" message for a request that runs until it is cut off.
+ */
+const MIN_ATTEMPT_BUDGET_MS = 30_000;
 
 function sleep(ms: number, signal?: AbortSignal): Promise<void> {
   return new Promise((resolve, reject) => {
@@ -144,7 +152,10 @@ export function llmAstrologer(model: LanguageModel, retryDelaysMs = RETRY_DELAYS
           // Retrying after partial text would repeat or contradict what the reader already sees.
           if (yielded || input.abortSignal?.aborted || !isRetryableProviderError(err)) throw err;
           const delay = retryDelaysMs[attempt];
-          if (delay === undefined) throw isCapacityError(err) ? new AstrologerBusyError(err) : err;
+          const giveUp =
+            delay === undefined ||
+            (input.deadlineAt !== undefined && Date.now() + delay + MIN_ATTEMPT_BUDGET_MS > input.deadlineAt);
+          if (giveUp) throw isCapacityError(err) ? new AstrologerBusyError(err) : err;
           await sleep(delay, input.abortSignal);
         }
       }

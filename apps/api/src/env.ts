@@ -77,8 +77,12 @@ const envSchema = z
     GOOGLE_GENERATIVE_AI_API_KEY: opt(z.string()),
     OPENAI_API_KEY: opt(z.string()),
     AI_MODEL: z.string().default("gemma-4-26b-a4b-it"),
-    /** Abort a hung model call so it cannot pin the serverless function (default 60s). */
-    CHAT_MODEL_TIMEOUT_MS: z.coerce.number().int().min(1).default(60_000),
+    /**
+     * Abort a hung model call so it cannot pin the serverless function. Gemma has been measured taking
+     * up to 55s to send a first token, so 60s cut off answers that would have arrived; 90s still leaves
+     * headroom under the function's 120s maxDuration.
+     */
+    CHAT_MODEL_TIMEOUT_MS: z.coerce.number().int().min(1).default(90_000),
     /** Daily attempts per tool without an account. */
     GUEST_DAILY_ATTEMPTS: z.coerce.number().int().min(0).default(3),
     /** Daily Kundli attempts without an account (overrides GUEST_DAILY_ATTEMPTS for the kundli tool). */
