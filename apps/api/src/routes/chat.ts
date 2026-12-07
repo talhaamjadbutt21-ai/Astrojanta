@@ -3,6 +3,7 @@ import { type Conversation, chatRequestSchema, type StoredChatMessage } from "@a
 import { and, asc, desc, eq } from "drizzle-orm";
 import type { FastifyInstance } from "fastify";
 import { z } from "zod";
+import { AstrologerBusyError } from "../ai/agent";
 import { CRISIS_REPLY, isCrisisMessage } from "../ai/safety";
 import type { AppContext } from "../app";
 import { conversations, messages } from "../db/schema";
@@ -12,6 +13,16 @@ import { requireAuth } from "../plugins/auth";
 import { readFeatureQuota, releaseFeature, reserveFeature } from "../services/usage";
 
 const HISTORY_LIMIT = 20;
+
+/**
+ * Shown in place of (or after) the answer when it cannot be completed. Every one of these refunds the
+ * attempt, so they say "try again" without hedging — the reader loses nothing by asking twice.
+ */
+const BUSY_NOTICE =
+  "_The AI astrologer is getting more questions than it can answer right now. Please ask again in a minute — this attempt was not counted._";
+const FAILED_NOTICE = "\n\n_Sorry, I couldn't finish that answer. Please try again in a moment._";
+const TIMEOUT_NOTICE = "\n\n_The answer stopped early because the astrologer took too long. Please ask again._";
+const NO_ANSWER_NOTICE = "_I couldn't generate an answer just now. Please try again._";
 
 const toConversation = (c: typeof conversations.$inferSelect): Conversation => ({
   id: c.id,
@@ -84,6 +95,7 @@ export async function chatRoutes(app: FastifyInstance, { db, env, profiles, astr
     let conversationId = input.conversationId;
     let hijacked = false;
     let succeeded = false;
+    let timedOut = false;
     let answer = "";
     let timeout: ReturnType<typeof setTimeout> | undefined;
     const abort = new AbortController();
@@ -92,6 +104,11 @@ export async function chatRoutes(app: FastifyInstance, { db, env, profiles, astr
     // cancel the LLM before any tokens arrive.
     const onClientGone = () => {
       if (!reply.raw.writableFinished) abort.abort();
+    };
+    /** Appends a notice to both the live stream and the text stored in history. */
+    const write = (text: string) => {
+      answer += text;
+      if (!reply.raw.writableEnded) reply.raw.write(text);
     };
 
     try {
@@ -142,7 +159,10 @@ export async function chatRoutes(app: FastifyInstance, { db, env, profiles, astr
         "x-conversation-id": conversationId,
       });
       reply.raw.on("close", onClientGone);
-      timeout = setTimeout(() => abort.abort(), env.CHAT_MODEL_TIMEOUT_MS);
+      timeout = setTimeout(() => {
+        timedOut = true;
+        abort.abort();
+      }, env.CHAT_MODEL_TIMEOUT_MS);
       // Flush a zero-width space immediately so reverse proxies start the stream
       // before tool calls finish (otherwise a 30s idle timeout returns 500).
       reply.raw.write("\u200b");
@@ -168,22 +188,27 @@ export async function chatRoutes(app: FastifyInstance, { db, env, profiles, astr
         answer += chunk;
         if (!reply.raw.writableEnded) reply.raw.write(chunk);
       }
-      if (abort.signal.aborted) {
-        // Timed out or the client left mid-stream: keep the partial text for history, but refund.
+      if (timedOut) {
+        // Keep whatever text arrived for history, but always say why the answer stops here.
+        write(answer.trim() ? TIMEOUT_NOTICE : NO_ANSWER_NOTICE);
+      } else if (abort.signal.aborted) {
+        // The client left mid-stream: keep the partial text for history, but refund.
       } else if (!answer.trim()) {
-        const notice = "_I couldn't generate an answer just now. Please try again._";
-        answer = notice;
-        if (!reply.raw.writableEnded) reply.raw.write(notice);
+        write(NO_ANSWER_NOTICE);
       } else {
         succeeded = true;
       }
     } catch (err) {
       if (!hijacked) throw err;
-      if (!abort.signal.aborted) {
+      if (timedOut) {
+        request.log.warn({ err }, "astrologer stream timed out");
+        write(answer.trim() ? TIMEOUT_NOTICE : NO_ANSWER_NOTICE);
+      } else if (err instanceof AstrologerBusyError) {
+        request.log.warn({ err: err.cause }, "astrologer provider out of capacity");
+        write(BUSY_NOTICE);
+      } else if (!abort.signal.aborted) {
         request.log.error({ err }, "astrologer stream failed");
-        const notice = "\n\n_Sorry, I couldn't finish that answer. Please try again in a moment._";
-        answer += notice;
-        if (!reply.raw.writableEnded) reply.raw.write(notice);
+        write(FAILED_NOTICE);
       }
     } finally {
       if (timeout !== undefined) clearTimeout(timeout);
