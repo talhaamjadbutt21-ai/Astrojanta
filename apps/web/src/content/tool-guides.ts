@@ -290,7 +290,7 @@ export const manglikGuide: ToolGuide = {
   path: "/manglik",
   appName: "Astrojanta Manglik Dosha Calculator",
   heading: "What is Manglik Dosha?",
-  updated: "2026-12-04",
+  updated: "2026-12-07",
   lead: {
     heading: "Manglik hoon ya nahi?",
     text: "Manglik hoon ya nahi? Agar janam kundli mein Mangal (Mars) 1, 2, 4, 7, 8 ya 12ve bhav mein hai, to kundli ko Manglik kaha jaata hai. Astrojanta Mangal ko Lagna se aur Chandra se — dono se — ginta hai; kuch paramparayein Shukra (Venus) se bhi ginti hain. Upar janam tithi, samay aur jagah daalkar free check karein; result mein cancellation (parihar) notes bhi dikhte hain. Is calculator ko log Mangal dosha ya Kuja dosha calculator bhi kehte hain.",
@@ -308,6 +308,23 @@ export const manglikGuide: ToolGuide = {
       title: "Effects and how seriously to take it",
       paragraphs: [
         "Mars falls in one of these six houses for a large share of people, so being Manglik is very common. Its strength varies: Mars in its own signs (Aries, Scorpio) or exalted (Capricorn), or aspected by benefics like Jupiter, is generally considered milder. Results also depend on the rest of the chart and the running dasha. Treat a Manglik result as something to understand, not something to fear.",
+      ],
+    },
+    {
+      title: "Manglik result kaise padhein?",
+      asH2: true,
+      paragraphs: [],
+      table: {
+        head: ["Result", "Matlab"],
+        rows: [
+          ["Lagna se Manglik", "Mangal Lagna se 1, 2, 4, 7, 8 ya 12ve bhav mein hai"],
+          ["Chandra se Manglik", "Mangal Chandra se in bhavon mein hai"],
+          ["Dono se", "Mangal Lagna aur Chandra, dono se in bhavon mein hai"],
+          ["Koi nahi", "Dono se Mangal in bhavon mein nahi hai"],
+        ],
+      },
+      afterTable: [
+        "Astrojanta Lagna aur Chandra se ginta hai; Shukra se ginti karne wali paramparayein alag result de sakti hain. Parihar (cancellation) ke rules ke liye [Manglik dosh cancel kaise hota hai](/blog/manglik-dosha-meaning#manglik-dosha-cancellation-rules) padhein.",
       ],
     },
     {
