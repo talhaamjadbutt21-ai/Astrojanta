@@ -5171,7 +5171,7 @@ const sadeSati2027: Post = {
   keyword: "sade sati 2027",
   author: "founder",
   published: "2026-11-18",
-  updated: "2026-12-02",
+  updated: "2026-12-07",
   intro:
     "2027 mein Shani (Saturn) ek hi saal mein do baar rashi badalta hai — 3 June ko Meen se Mesh mein, aur vakri hokar 20 October ko wapas Meen mein. Isliye 2027 mein Sade Sati aur Shani Dhaiya ki list bhi do baar badalti hai, aur bahut log confuse ho jaate hain ki unki Sade Sati shuru hui, khatam hui ya ruki. Is guide mein seedha jawab hai: kin rashiyon par kab Sade Sati hai, kaunsa charan (phase) chal raha hai, Dhaiya kis par hai, aur is daur ko shaanti se kaise sambhalein. Sab kuch Vedic (sidereal, Lahiri) system mein aur aapki Chandra rashi (Moon sign) se hai. Dar ki koi baat nahi — Sade Sati mehnat aur sabr ka samay hai, sazaa nahi.",
   body: [
@@ -5187,7 +5187,11 @@ const sadeSati2027: Post = {
     },
     {
       type: "p",
-      text: "Apni sahi Chandra rashi nahi pata? [Chandra rashi calculator](/moon-sign) se ek minute mein free dekh lein — naam rashi ya English sun sign se Sade Sati nahi dekhi jaati. 2026 ki sthiti (Shani poore saal Meen mein) ke liye [Sade Sati 2026](/blog/shani-sade-sati-2026) dekhein.",
+      text: "Abhi (2026) ki Sade Sati aur Dhaiya ka status [Sade Sati 2026](/blog/shani-sade-sati-2026) mein hai — Shani poore saal Meen rashi mein rehta hai.",
+    },
+    {
+      type: "p",
+      text: "Apni sahi Chandra rashi nahi pata? [Chandra rashi calculator](/moon-sign) se ek minute mein free dekh lein — naam rashi ya English sun sign se Sade Sati nahi dekhi jaati.",
     },
 
     { type: "h2", text: "Shani gochar 2027: saari zaroori dates (IST)" },
