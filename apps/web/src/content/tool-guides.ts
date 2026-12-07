@@ -147,19 +147,16 @@ export const matchingGuide: ToolGuide = {
   path: "/matching",
   appName: "Astrojanta Kundli Matching",
   heading: "How Kundli Matching (Ashtakoot Guna Milan) works",
-  updated: "2026-12-04",
+  updated: "2026-12-07",
   lead: {
-    heading: "Gun milan kya hai?",
+    heading: "Gun milan kya hai? (Ashtakoot milan, 36 gun)",
     text: "Gun milan kya hai? Ashtakoot milan mein ladke aur ladki ki Chandra rashi aur nakshatra se 8 koot ke kul 36 gun milaye jaate hain. Janam tithi, samay aur jagah daalkar free gun milan karein; result mein har koot ka score aur Nadi aur Bhakoot dosha ke flags dikhte hain.",
+    paragraphs: [
+      "Kundli matching, also called Gun Milan or Guna Milan (गुण मिलान), is the traditional Vedic method of checking marriage compatibility between two people. The most widely used system in North India is Ashtakoot — 'eight factors' — which compares the Moon sign (Rashi) and birth Nakshatra of the bride and groom and awards up to 36 points (gunas).",
+      "Because it is based on the Moon, accurate birth date, time and place for both people matter. The Moon moves through a Nakshatra in about a day, so a wrong birth date or time can change the result.",
+    ],
   },
   sections: [
-    {
-      title: "Gun milan kya hai? (Ashtakoot milan, 36 gun)",
-      paragraphs: [
-        "Kundli matching, also called Gun Milan or Guna Milan (गुण मिलान), is the traditional Vedic method of checking marriage compatibility between two people. The most widely used system in North India is Ashtakoot — 'eight factors' — which compares the Moon sign (Rashi) and birth Nakshatra of the bride and groom and awards up to 36 points (gunas).",
-        "Because it is based on the Moon, accurate birth date, time and place for both people matter. The Moon moves through a Nakshatra in about a day, so a wrong birth date or time can change the result.",
-      ],
-    },
     {
       title: "The 8 kootas and their points",
       paragraphs: [
