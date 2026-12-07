@@ -5,17 +5,22 @@ export type ToolGuide = {
   heading: string;
   /** ISO date shown as a visible "Updated" line in the page header. Bump it when the copy changes. */
   updated: string;
-  /** Short answer-first block rendered above the long guide (visible copy, [text](/path) links allowed). */
-  lead?: { heading: string; text: string };
+  /**
+   * Short answer-first block rendered above the long guide (visible copy, [text](/path) links allowed).
+   * `paragraphs` holds any further copy that belongs under the same heading.
+   */
+  lead?: { heading: string; text: string; paragraphs?: string[] };
   /**
    * Paragraphs may contain [text](/path) inline links. `asH2` renders the section title as an H2.
    * An optional `table` is rendered after the paragraphs; its cells may contain inline links too.
+   * `afterTable` paragraphs follow the table, for notes that only make sense once it has been read.
    */
   sections: {
     title: string;
     paragraphs: string[];
     asH2?: boolean;
     table?: { head: string[]; rows: string[][] };
+    afterTable?: string[];
   }[];
   related: { href: string; label: string; text: string }[];
   /** Blog guides linked from the tool page (slugs from content/blog.ts). */
@@ -142,19 +147,16 @@ export const matchingGuide: ToolGuide = {
   path: "/matching",
   appName: "Astrojanta Kundli Matching",
   heading: "How Kundli Matching (Ashtakoot Guna Milan) works",
-  updated: "2026-12-04",
+  updated: "2026-12-07",
   lead: {
-    heading: "Gun milan kya hai?",
+    heading: "Gun milan kya hai? (Ashtakoot milan, 36 gun)",
     text: "Gun milan kya hai? Ashtakoot milan mein ladke aur ladki ki Chandra rashi aur nakshatra se 8 koot ke kul 36 gun milaye jaate hain. Janam tithi, samay aur jagah daalkar free gun milan karein; result mein har koot ka score aur Nadi aur Bhakoot dosha ke flags dikhte hain.",
+    paragraphs: [
+      "Kundli matching, also called Gun Milan or Guna Milan (गुण मिलान), is the traditional Vedic method of checking marriage compatibility between two people. The most widely used system in North India is Ashtakoot — 'eight factors' — which compares the Moon sign (Rashi) and birth Nakshatra of the bride and groom and awards up to 36 points (gunas).",
+      "Because it is based on the Moon, accurate birth date, time and place for both people matter. The Moon moves through a Nakshatra in about a day, so a wrong birth date or time can change the result.",
+    ],
   },
   sections: [
-    {
-      title: "Gun milan kya hai? (Ashtakoot milan, 36 gun)",
-      paragraphs: [
-        "Kundli matching, also called Gun Milan or Guna Milan (गुण मिलान), is the traditional Vedic method of checking marriage compatibility between two people. The most widely used system in North India is Ashtakoot — 'eight factors' — which compares the Moon sign (Rashi) and birth Nakshatra of the bride and groom and awards up to 36 points (gunas).",
-        "Because it is based on the Moon, accurate birth date, time and place for both people matter. The Moon moves through a Nakshatra in about a day, so a wrong birth date or time can change the result.",
-      ],
-    },
     {
       title: "The 8 kootas and their points",
       paragraphs: [
@@ -285,7 +287,7 @@ export const manglikGuide: ToolGuide = {
   path: "/manglik",
   appName: "Astrojanta Manglik Dosha Calculator",
   heading: "What is Manglik Dosha?",
-  updated: "2026-12-04",
+  updated: "2026-12-07",
   lead: {
     heading: "Manglik hoon ya nahi?",
     text: "Manglik hoon ya nahi? Agar janam kundli mein Mangal (Mars) 1, 2, 4, 7, 8 ya 12ve bhav mein hai, to kundli ko Manglik kaha jaata hai. Astrojanta Mangal ko Lagna se aur Chandra se — dono se — ginta hai; kuch paramparayein Shukra (Venus) se bhi ginti hain. Upar janam tithi, samay aur jagah daalkar free check karein; result mein cancellation (parihar) notes bhi dikhte hain. Is calculator ko log Mangal dosha ya Kuja dosha calculator bhi kehte hain.",
@@ -303,6 +305,23 @@ export const manglikGuide: ToolGuide = {
       title: "Effects and how seriously to take it",
       paragraphs: [
         "Mars falls in one of these six houses for a large share of people, so being Manglik is very common. Its strength varies: Mars in its own signs (Aries, Scorpio) or exalted (Capricorn), or aspected by benefics like Jupiter, is generally considered milder. Results also depend on the rest of the chart and the running dasha. Treat a Manglik result as something to understand, not something to fear.",
+      ],
+    },
+    {
+      title: "Manglik result kaise padhein?",
+      asH2: true,
+      paragraphs: [],
+      table: {
+        head: ["Result", "Matlab"],
+        rows: [
+          ["Lagna se Manglik", "Mangal Lagna se 1, 2, 4, 7, 8 ya 12ve bhav mein hai"],
+          ["Chandra se Manglik", "Mangal Chandra se in bhavon mein hai"],
+          ["Dono se", "Mangal Lagna aur Chandra, dono se in bhavon mein hai"],
+          ["Koi nahi", "Dono se Mangal in bhavon mein nahi hai"],
+        ],
+      },
+      afterTable: [
+        "Astrojanta Lagna aur Chandra se ginta hai; Shukra se ginti karne wali paramparayein alag result de sakti hain. Parihar (cancellation) ke rules ke liye [Manglik dosh cancel kaise hota hai](/blog/manglik-dosha-meaning#manglik-dosha-cancellation-rules) padhein.",
       ],
     },
     {

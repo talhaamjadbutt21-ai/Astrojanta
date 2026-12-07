@@ -1099,7 +1099,11 @@ const manglikDoshaMeaning: Post = {
       text: "And one thing should be said plainly, because older books are often quoted selectively to frighten families: no responsible astrologer predicts death, illness or the failure of a marriage from this single factor. Astrology is a lens for reflection, not a medical, legal or financial opinion, and a chart cannot tell you how two adults will choose to treat each other. If someone uses Manglik dosha to frighten you, that is a statement about them, not about the chart.",
     },
 
-    { type: "h2", text: "Manglik dosha cancellation rules (mangal dosh parihar)" },
+    {
+      type: "h2",
+      text: "Manglik dosha cancellation rules (mangal dosh parihar)",
+      id: "manglik-dosha-cancellation-rules",
+    },
     {
       type: "p",
       text: "Traditional practice lists many conditions under which mangal dosh is considered cancelled (bhang) or greatly reduced. These are rules of thumb used by astrologers, and they vary between schools; none of them is a guarantee of anything, and none should be used to pressure a family into a decision. The most widely used are:",
@@ -1792,7 +1796,11 @@ const shaniSadeSati2026: Post = {
   keyword: "shani sade sati 2026",
   author: "founder",
   published: "2026-11-04",
-  updated: "2026-12-02",
+  updated: "2026-12-07",
+  shortAnswer: {
+    heading: "Shani margi kab hai?",
+    text: "Shani 11 December 2026 ko lagbhag 5:05 AM IST par Meen rashi mein margi (seedhi chaal mein) hoga. Isse Sade Sati ya Dhaiya ki list nahi badalti: Kumbh, Meen aur Mesh par Sade Sati, aur Simha aur Dhanu par Dhaiya jaari rehti hai.",
+  },
   intro:
     '"Kya meri Sade Sati chal rahi hai?" is one of the most searched astrology questions in India, and in 2026 the answer is simpler than usual. Shani (Saturn) spends the entire year in Meena rashi (Pisces), so no rashi enters or leaves Sade Sati in 2026. Kumbh (Aquarius), Meen (Pisces) and Mesh (Aries) Moon signs are under Shani Sade Sati, while Simha (Leo) and Dhanu (Sagittarius) are under Shani Dhaiya. Below you will find the exact Shani vakri and margi dates in IST, what each phase of Sade Sati means, rashi-wise effects, what really changes during the retrograde, the dates for 2027–2028, and practical, budget-friendly upay — without the fear that usually comes with the word "Shani".',
   body: [
@@ -5167,7 +5175,7 @@ const sadeSati2027: Post = {
   keyword: "sade sati 2027",
   author: "founder",
   published: "2026-11-18",
-  updated: "2026-12-02",
+  updated: "2026-12-07",
   intro:
     "2027 mein Shani (Saturn) ek hi saal mein do baar rashi badalta hai — 3 June ko Meen se Mesh mein, aur vakri hokar 20 October ko wapas Meen mein. Isliye 2027 mein Sade Sati aur Shani Dhaiya ki list bhi do baar badalti hai, aur bahut log confuse ho jaate hain ki unki Sade Sati shuru hui, khatam hui ya ruki. Is guide mein seedha jawab hai: kin rashiyon par kab Sade Sati hai, kaunsa charan (phase) chal raha hai, Dhaiya kis par hai, aur is daur ko shaanti se kaise sambhalein. Sab kuch Vedic (sidereal, Lahiri) system mein aur aapki Chandra rashi (Moon sign) se hai. Dar ki koi baat nahi — Sade Sati mehnat aur sabr ka samay hai, sazaa nahi.",
   body: [
@@ -5183,7 +5191,11 @@ const sadeSati2027: Post = {
     },
     {
       type: "p",
-      text: "Apni sahi Chandra rashi nahi pata? [Chandra rashi calculator](/moon-sign) se ek minute mein free dekh lein — naam rashi ya English sun sign se Sade Sati nahi dekhi jaati. 2026 ki sthiti (Shani poore saal Meen mein) ke liye [Sade Sati 2026](/blog/shani-sade-sati-2026) dekhein.",
+      text: "Abhi (2026) ki Sade Sati aur Dhaiya ka status [Sade Sati 2026](/blog/shani-sade-sati-2026) mein hai — Shani poore saal Meen rashi mein rehta hai.",
+    },
+    {
+      type: "p",
+      text: "Apni sahi Chandra rashi nahi pata? [Chandra rashi calculator](/moon-sign) se ek minute mein free dekh lein — naam rashi ya English sun sign se Sade Sati nahi dekhi jaati.",
     },
 
     { type: "h2", text: "Shani gochar 2027: saari zaroori dates (IST)" },
