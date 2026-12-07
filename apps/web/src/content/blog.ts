@@ -1099,7 +1099,11 @@ const manglikDoshaMeaning: Post = {
       text: "And one thing should be said plainly, because older books are often quoted selectively to frighten families: no responsible astrologer predicts death, illness or the failure of a marriage from this single factor. Astrology is a lens for reflection, not a medical, legal or financial opinion, and a chart cannot tell you how two adults will choose to treat each other. If someone uses Manglik dosha to frighten you, that is a statement about them, not about the chart.",
     },
 
-    { type: "h2", text: "Manglik dosha cancellation rules (mangal dosh parihar)" },
+    {
+      type: "h2",
+      text: "Manglik dosha cancellation rules (mangal dosh parihar)",
+      id: "manglik-dosha-cancellation-rules",
+    },
     {
       type: "p",
       text: "Traditional practice lists many conditions under which mangal dosh is considered cancelled (bhang) or greatly reduced. These are rules of thumb used by astrologers, and they vary between schools; none of them is a guarantee of anything, and none should be used to pressure a family into a decision. The most widely used are:",
