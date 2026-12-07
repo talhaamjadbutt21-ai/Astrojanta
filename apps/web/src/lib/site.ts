@@ -57,6 +57,59 @@ export const SITE_DESCRIPTION =
 
 export const ORGANIZATION_ID = `${SITE_URL}/#organization`;
 export const FOUNDER_ID = `${SITE_URL}/#founder`;
+/** The whole app is one schema.org entity, so the home page and /pricing describe the same node. */
+export const WEB_APP_ID = `${SITE_URL}/#webapp`;
+
+export const PRO_PRICE_MONTHLY = "2.99";
+export const PRO_PRICE_YEARLY = "29.99";
+
+/**
+ * Astrojanta is a web app with a free tier and a paid subscription, not a shop product: the plans are
+ * `Offer`s on the `WebApplication` entity. `Product` is deliberately not used — Google validates it as a
+ * merchant listing and demands image, return policy, shipping and ratings that do not exist here.
+ */
+const offer = (price: string, name: string, unitCode?: "MON" | "ANN") => ({
+  "@type": "Offer",
+  name,
+  price,
+  priceCurrency: "USD",
+  url: absoluteUrl("/pricing"),
+  availability: "https://schema.org/InStock",
+  ...(unitCode
+    ? {
+        category: "subscription",
+        priceSpecification: {
+          "@type": "UnitPriceSpecification",
+          price,
+          priceCurrency: "USD",
+          billingDuration: 1,
+          billingIncrement: 1,
+          unitCode,
+        },
+      }
+    : {}),
+});
+
+/** Shared `WebApplication` node. Emitted on the home page and on /pricing under the same `@id`. */
+export const webApplicationJsonLd = {
+  "@type": "WebApplication",
+  "@id": WEB_APP_ID,
+  name: SITE_NAME,
+  alternateName: "Astrology for Everyone",
+  url: absoluteUrl("/"),
+  applicationCategory: "LifestyleApplication",
+  operatingSystem: "Web",
+  inLanguage: ["en-IN", "hi-IN"],
+  isAccessibleForFree: true,
+  provider: { "@type": "Organization", "@id": ORGANIZATION_ID },
+  description:
+    "Free Vedic Kundli generator with an AI astrologer that explains your chart in Hindi and English. Astrojanta Pro raises every tool — Janam Kundli, Kundli matching, Manglik, Moon sign and the AI astrologer chat — to 6 attempts a day.",
+  offers: [
+    offer("0", `${SITE_NAME} Free`),
+    offer(PRO_PRICE_MONTHLY, `${SITE_NAME} Pro, monthly`, "MON"),
+    offer(PRO_PRICE_YEARLY, `${SITE_NAME} Pro, yearly`, "ANN"),
+  ],
+} as const;
 
 /** schema.org Person for the founder; referenced by `@id` from the Organization. */
 export const founderJsonLd = {
