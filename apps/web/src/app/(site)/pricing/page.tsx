@@ -1,9 +1,7 @@
 import type { Metadata } from "next";
 import { JsonLd } from "@/components/json-ld";
-import { absoluteUrl, ORGANIZATION_ID, SITE_NAME } from "@/lib/site";
+import { webApplicationJsonLd } from "@/lib/site";
 import { ProRequest } from "./pro-request";
-
-const PATH = "/pricing";
 
 export const metadata: Metadata = {
   title: "Pricing — Free vs Pro AI Astrologer",
@@ -30,35 +28,8 @@ const PRO = [
   "Pay via a personal payment link (email request)",
 ];
 
-/** One Offer per billing period, so the price is machine-readable as well as visible. */
-const offer = (price: string, unitCode: "MON" | "ANN", name: string) => ({
-  "@type": "Offer",
-  name,
-  price,
-  priceCurrency: "USD",
-  url: absoluteUrl(PATH),
-  availability: "https://schema.org/InStock",
-  category: "subscription",
-  priceSpecification: {
-    "@type": "UnitPriceSpecification",
-    price,
-    priceCurrency: "USD",
-    billingDuration: 1,
-    billingIncrement: 1,
-    unitCode,
-  },
-});
-
-const jsonLd = {
-  "@context": "https://schema.org",
-  "@type": "Product",
-  name: `${SITE_NAME} Pro`,
-  description:
-    "Astrojanta Pro raises every tool — Janam Kundli, Kundli matching, Manglik, Moon sign and the AI astrologer chat — to 6 attempts a day. Billed monthly or yearly; access is set up through a personal payment link requested by email.",
-  url: absoluteUrl(PATH),
-  brand: { "@id": ORGANIZATION_ID },
-  offers: [offer("2.99", "MON", `${SITE_NAME} Pro, monthly`), offer("29.99", "ANN", `${SITE_NAME} Pro, yearly`)],
-};
+/** Free and Pro are plans of the one web app, so this repeats the home page's `WebApplication` node. */
+const jsonLd = { "@context": "https://schema.org", ...webApplicationJsonLd };
 
 export default function PricingPage() {
   return (

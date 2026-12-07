@@ -17,7 +17,7 @@ import { ButtonLink } from "@/components/ui/button";
 import { Card } from "@/components/ui/card";
 import { ZodiacWheel } from "@/components/zodiac-wheel";
 import { clusterById, postsFor } from "@/content/clusters";
-import { HOME_URL, pageOpenGraph } from "@/lib/site";
+import { HOME_URL, pageOpenGraph, webApplicationJsonLd } from "@/lib/site";
 
 /** Topic clusters (content/clusters.ts) shown as guide lists on the homepage. */
 const HOME_GUIDE_CLUSTERS = ["gun-milan", "2027", "kundli"];
@@ -101,15 +101,7 @@ const FAQ = [
 const jsonLd = {
   "@context": "https://schema.org",
   "@graph": [
-    {
-      "@type": "WebApplication",
-      name: "Astrojanta",
-      alternateName: "Astrology for Everyone",
-      applicationCategory: "LifestyleApplication",
-      operatingSystem: "Web",
-      offers: { "@type": "Offer", price: "0", priceCurrency: "USD" },
-      description: "Free Vedic Kundli generator with an AI astrologer that explains your chart in Hindi and English.",
-    },
+    webApplicationJsonLd,
     {
       "@type": "FAQPage",
       mainEntity: FAQ.map((f) => ({
