@@ -51,6 +51,11 @@ export function ToolGuideSection({ guide }: { guide: ToolGuide }) {
           <p className="mt-3 leading-relaxed text-muted">
             <BlogText text={guide.lead.text} />
           </p>
+          {guide.lead.paragraphs?.map((p) => (
+            <p key={p.slice(0, 40)} className="mt-3 leading-relaxed text-muted">
+              <BlogText text={p} />
+            </p>
+          ))}
         </div>
       )}
       <h2 id={`${guide.id}-guide`} className="font-display text-2xl font-semibold tracking-tight sm:text-3xl">
@@ -69,6 +74,11 @@ export function ToolGuideSection({ guide }: { guide: ToolGuide }) {
             </p>
           ))}
           {s.table && <DataTable head={s.table.head} rows={s.table.rows} />}
+          {s.afterTable?.map((p) => (
+            <p key={p.slice(0, 40)} className="mt-3 leading-relaxed text-muted">
+              <BlogText text={p} />
+            </p>
+          ))}
         </div>
       ))}
       {guide.guides && guidePosts.length > 0 && (

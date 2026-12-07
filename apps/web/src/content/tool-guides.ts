@@ -5,17 +5,22 @@ export type ToolGuide = {
   heading: string;
   /** ISO date shown as a visible "Updated" line in the page header. Bump it when the copy changes. */
   updated: string;
-  /** Short answer-first block rendered above the long guide (visible copy, [text](/path) links allowed). */
-  lead?: { heading: string; text: string };
+  /**
+   * Short answer-first block rendered above the long guide (visible copy, [text](/path) links allowed).
+   * `paragraphs` holds any further copy that belongs under the same heading.
+   */
+  lead?: { heading: string; text: string; paragraphs?: string[] };
   /**
    * Paragraphs may contain [text](/path) inline links. `asH2` renders the section title as an H2.
    * An optional `table` is rendered after the paragraphs; its cells may contain inline links too.
+   * `afterTable` paragraphs follow the table, for notes that only make sense once it has been read.
    */
   sections: {
     title: string;
     paragraphs: string[];
     asH2?: boolean;
     table?: { head: string[]; rows: string[][] };
+    afterTable?: string[];
   }[];
   related: { href: string; label: string; text: string }[];
   /** Blog guides linked from the tool page (slugs from content/blog.ts). */
