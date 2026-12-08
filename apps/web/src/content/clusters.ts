@@ -40,6 +40,7 @@ export const CLUSTERS: Cluster[] = [
       "rashifal-2027",
       "vivah-muhurat-2027",
       "january-2027-shaadi-muhurat",
+      "february-2027-shaadi-muhurat",
       "griha-pravesh-muhurat-2027",
       "mundan-muhurat-2027",
       "grahan-2027",
