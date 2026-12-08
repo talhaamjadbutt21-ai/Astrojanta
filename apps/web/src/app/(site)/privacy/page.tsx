@@ -6,14 +6,15 @@ import { pageOpenGraph, CONTACT_EMAIL as SUPPORT } from "@/lib/site";
 
 export const metadata: Metadata = {
   title: "Privacy Policy",
-  description: "How Astrojanta collects, uses and protects your birth details and account data under Indian DPDP rules.",
+  description:
+    "How Astrojanta collects, uses and protects your birth details and account data under Indian DPDP rules.",
   alternates: { canonical: "/privacy" },
   openGraph: pageOpenGraph("/privacy"),
 };
 
 export default function PrivacyPage() {
   return (
-    <LegalArticle title="Privacy Policy" updated="26 October 2026">
+    <LegalArticle title="Privacy Policy" updated="26 October 2026" breadcrumb={{ current: "Privacy Policy" }}>
       <p>
         Astrojanta (“we”, “us”) provides Vedic astrology tools and an optional AI chat. This policy explains what we
         collect, why, and your rights under India’s Digital Personal Data Protection Act, 2023 (DPDP Act).
@@ -39,8 +40,9 @@ export default function PrivacyPage() {
           <strong>Chat:</strong> questions you send to the AI astrologer and the replies, tied to your account.
         </li>
         <li>
-          <strong>Payments:</strong> Pro is sold via a personal payment link sent by email. Payment details are collected
-          by that payment app or bank, not stored in Astrojanta. We only record that your account should have Pro access.
+          <strong>Payments:</strong> Pro is sold via a personal payment link sent by email. Payment details are
+          collected by that payment app or bank, not stored in Astrojanta. We only record that your account should have
+          Pro access.
         </li>
         <li>
           <strong>Technical:</strong> cookies needed to keep you signed in, and standard server logs (IP, user agent)
@@ -57,9 +59,9 @@ export default function PrivacyPage() {
 
       <h2>Cookies</h2>
       <p>
-        After you sign in we set httpOnly cookies (<code>astrojanta_session</code> and <code>astrojanta_refresh</code>) so
-        the browser can call our API. Signed-out visitors receive <code>astrojanta_guest</code> so we can apply the daily
-        tool limit. These cookies are not used for advertising. You can sign out to clear the session cookies.
+        After you sign in we set httpOnly cookies (<code>astrojanta_session</code> and <code>astrojanta_refresh</code>)
+        so the browser can call our API. Signed-out visitors receive <code>astrojanta_guest</code> so we can apply the
+        daily tool limit. These cookies are not used for advertising. You can sign out to clear the session cookies.
       </p>
       <p>
         We do not currently run a separate analytics or tracking service. Our hosting provider (Vercel) and API keep
@@ -111,8 +113,8 @@ export default function PrivacyPage() {
         Account, profiles and chats stay until you delete your account. You can delete your account from the dashboard
         (right of erasure), which removes your account, saved charts and conversations. You can also delete individual
         profiles and conversations. If you cannot sign in, email <a href={`mailto:${SUPPORT}`}>{SUPPORT}</a> from your
-        account address to request deletion. Encrypted birth details become unreadable if we rotate the encryption key without a
-        migration.
+        account address to request deletion. Encrypted birth details become unreadable if we rotate the encryption key
+        without a migration.
       </p>
 
       <h2>Your rights</h2>
@@ -130,8 +132,8 @@ export default function PrivacyPage() {
 
       <h2>Security</h2>
       <p>
-        Traffic uses HTTPS in production. Birth payloads are encrypted with AES-256-GCM. Session tokens live in
-        httpOnly cookies. No method is perfect; please use a unique password.
+        Traffic uses HTTPS in production. Birth payloads are encrypted with AES-256-GCM. Session tokens live in httpOnly
+        cookies. No method is perfect; please use a unique password.
       </p>
 
       <h2>Changes</h2>

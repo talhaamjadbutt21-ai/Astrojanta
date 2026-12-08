@@ -19,7 +19,18 @@ export const metadata: Metadata = {
 
 export default function MethodologyPage() {
   return (
-    <LegalArticle eyebrow="Company" title="About Astrojanta & our methodology" updated="2 November 2026">
+    <LegalArticle
+      eyebrow="Company"
+      title="About Astrojanta & our methodology"
+      updated="2 November 2026"
+      breadcrumb={{
+        current: "Methodology",
+        trail: [
+          { href: "/", label: "Home" },
+          { href: "/about", label: "About" },
+        ],
+      }}
+    >
       <JsonLd
         data={[
           {
@@ -117,6 +128,12 @@ export default function MethodologyPage() {
         The engine is covered by automated tests against known reference points — for example the Lahiri ayanamsa at
         J2000, the Sun entering sidereal Capricorn at Makar Sankranti, the ascendant at sunrise, historical Indian time
         zones and the well-known chart for Indian Independence (15 August 1947, midnight, Delhi).
+      </p>
+
+      <p>
+        How the written guides on this site are sourced, reviewed and updated — which panchang the muhurat dates come
+        from, how often transit pages are revisited, and how corrections are handled — is set out separately in our{" "}
+        <Link href="/editorial-policy">editorial policy</Link>.
       </p>
 
       <h2>How AI is used</h2>
