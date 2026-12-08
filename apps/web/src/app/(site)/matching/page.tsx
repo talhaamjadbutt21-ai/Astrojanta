@@ -1,4 +1,5 @@
 import type { Metadata } from "next";
+import { Breadcrumbs } from "@/components/breadcrumbs";
 import { ToolGuideSection } from "@/components/tool-guide";
 import { UpdatedOn } from "@/components/updated-on";
 import { matchingGuide } from "@/content/tool-guides";
@@ -16,7 +17,8 @@ export const metadata: Metadata = {
 export default function MatchingPage() {
   return (
     <div className="mx-auto max-w-6xl px-4 pb-10 pt-8 sm:px-6 sm:pt-12">
-      <header className="mx-auto max-w-2xl text-center">
+      <Breadcrumbs current="Kundli Matching" className="mx-auto max-w-3xl" />
+      <header className="mx-auto mt-6 max-w-2xl text-center">
         <h1 className="font-display text-4xl font-semibold tracking-tight sm:text-5xl">
           Kundli <span className="text-gradient-gold">Matching</span> (36 Gun Milan)
         </h1>
