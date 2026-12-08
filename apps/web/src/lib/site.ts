@@ -48,11 +48,20 @@ export function breadcrumbJsonLd(items: { path: string; name: string }[]) {
 
 export const CONTACT_EMAIL = process.env.NEXT_PUBLIC_SUPPORT_EMAIL ?? "talha.amjadbutt.21@gmail.com";
 
+/** Support phone: `tel:` needs the bare E.164 form, schema.org and humans read the spaced one. */
+export const CONTACT_PHONE_E164 = "+923049474328";
+export const CONTACT_PHONE_DISPLAY = "+92 304 9474328";
+export const CONTACT_PHONE_SCHEMA = "+92-304-9474328";
+
 /** Founder and owner of Astrojanta. Only facts confirmed by the owner — no invented credentials. */
 export const FOUNDER = {
   name: "Talha Amjad",
   email: "talha.amjadbutt.21@gmail.com",
+  linkedin: "https://www.linkedin.com/in/talha-amjad-43b209340",
 } as const;
+
+/** The founder's own profiles, used as the `Person`'s `sameAs` (distinct from the brand's). */
+export const FOUNDER_SAME_AS: string[] = [FOUNDER.linkedin];
 
 /**
  * Official Astrojanta profiles, used as the Organization's `sameAs`.
@@ -131,6 +140,7 @@ export const founderJsonLd = {
   "@id": FOUNDER_ID,
   name: FOUNDER.name,
   email: `mailto:${FOUNDER.email}`,
+  sameAs: FOUNDER_SAME_AS,
   jobTitle: "Founder",
   description: `${FOUNDER.name} founded Astrojanta and runs it as a one-person project — the Vedic calculation engine, the website and the AI astrologer. He writes the site's Jyotish guides and publishes the calculation methodology in full.`,
   url: absoluteUrl("/about-methodology"),

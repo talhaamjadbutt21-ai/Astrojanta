@@ -54,11 +54,14 @@ export default function AboutPage() {
       </p>
       <h2>Who runs Astrojanta</h2>
       <p>
-        Astrojanta is built and run by <strong>Talha Amjad</strong>, as a one-person project. The idea came from a
-        simple gap: there are plenty of kundli calculators, but almost nowhere could you actually chat about your chart
-        and ask follow-up questions in your own words. So Talha combined traditional Vedic calculations with AI. The
-        chart, dasha and guna scores are calculated with standard Vedic methods, and the AI astrologer explains them in
-        plain Hindi, Hinglish or English.
+        Astrojanta is built and run by <strong>{FOUNDER.name}</strong> (
+        <a href={FOUNDER.linkedin} rel="me noopener" target="_blank">
+          LinkedIn
+        </a>
+        ), as a one-person project. The idea came from a simple gap: there are plenty of kundli calculators, but almost
+        nowhere could you actually chat about your chart and ask follow-up questions in your own words. So Talha
+        combined traditional Vedic calculations with AI. The chart, dasha and guna scores are calculated with standard
+        Vedic methods, and the AI astrologer explains them in plain Hindi, Hinglish or English.
       </p>
       <p>
         For Talha, Astrojanta is a labour of love, built for the self-satisfaction of making something genuinely useful,

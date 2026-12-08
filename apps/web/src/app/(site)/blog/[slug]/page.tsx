@@ -125,7 +125,16 @@ export default async function BlogPostPage({ params }: { params: Promise<{ slug:
           <Link href="/about-methodology" className="underline underline-offset-4 hover:text-ink">
             {FOUNDER.name}, founder of {SITE_NAME}
           </Link>{" "}
-          · Published <time dateTime={post.published}>{fmt(post.published)}</time>
+          (
+          <a
+            href={FOUNDER.linkedin}
+            rel="me noopener"
+            target="_blank"
+            className="underline underline-offset-4 hover:text-ink"
+          >
+            LinkedIn
+          </a>
+          ) · Published <time dateTime={post.published}>{fmt(post.published)}</time>
           {post.updated > post.published && (
             <>
               {" "}
