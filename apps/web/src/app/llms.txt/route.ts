@@ -40,6 +40,11 @@ const PAGES: { path: string; name: string; text: string }[] = [
   },
   { path: "/about", name: "About", text: `Who builds Astrojanta: ${FOUNDER.name}, founder and sole maintainer.` },
   {
+    path: "/editorial-policy",
+    name: "Editorial policy",
+    text: "Who writes the guides, which sources every panchang date and transit timing is checked against, how pages are reviewed and updated, and where AI is and is not used.",
+  },
+  {
     path: "/pricing",
     name: "Pricing",
     text: "Free daily limits, and Pro at $2.99 a month or $29.99 a year for 6 attempts a day on every tool.",
@@ -53,6 +58,7 @@ const PAGES: { path: string; name: string; text: string }[] = [
   { path: "/terms", name: "Terms of use", text: "Terms covering the tools and the AI astrologer." },
   { path: "/disclaimer", name: "Disclaimer", text: "The limits of astrological guidance on this site." },
   { path: "/contact", name: "Contact", text: "Questions and corrections." },
+  { path: "/sitemap", name: "Sitemap", text: "Every page on the site, with the guides grouped by topic." },
 ];
 
 const line = (path: string, name: string, text: string) => `- [${name}](${absoluteUrl(path)}): ${text}`;
@@ -85,7 +91,8 @@ function llmsTxt(): string {
     "",
     "- Charts are computed by Astrojanta's own engine from the Astronomy Engine ephemeris, using the sidereal zodiac with the Lahiri (Chitrapaksha) ayanamsa, whole-sign houses, mean lunar nodes and IANA historical time zones.",
     "- The AI astrologer never calculates chart data. It interprets the chart the engine produced.",
-    `- ${SITE_NAME} is founded, built and run by ${FOUNDER.name}.`,
+    `- ${SITE_NAME} is founded, built and run by ${FOUNDER.name}, who writes and maintains every guide on the site.`,
+    "- Panchang and muhurat dates are taken from Drik Panchang for the city named on the page and cross-checked against a second published list; eclipse data comes from the NASA eclipse catalogue, cross-checked against timeanddate.",
     "- Astrology is presented as traditional guidance and reflection, not as certainty, and never as medical, legal, financial or psychological advice. Astrojanta does not sell gemstones, pujas or remedies.",
     "- Content is written for Indian readers in English, Hindi and Hinglish.",
     "",
