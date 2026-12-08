@@ -7,6 +7,9 @@ import {
   BRAND_PROFILES,
   breadcrumbJsonLd,
   CONTACT_EMAIL,
+  CONTACT_PHONE_DISPLAY,
+  CONTACT_PHONE_E164,
+  CONTACT_PHONE_SCHEMA,
   FOUNDER,
   pageOpenGraph,
   SITE_NAME,
@@ -38,7 +41,12 @@ export default function ContactPage() {
               "@type": "Organization",
               name: SITE_NAME,
               url: absoluteUrl("/"),
-              contactPoint: { "@type": "ContactPoint", contactType: "customer support", email: CONTACT_EMAIL },
+              contactPoint: {
+                "@type": "ContactPoint",
+                contactType: "customer support",
+                email: CONTACT_EMAIL,
+                telephone: CONTACT_PHONE_SCHEMA,
+              },
             },
           },
           breadcrumbJsonLd([
@@ -50,6 +58,10 @@ export default function ContactPage() {
       <p>We read every message. The best way to reach us is by email:</p>
       <p className="text-lg">
         <a href={`mailto:${CONTACT_EMAIL}`}>{CONTACT_EMAIL}</a>
+      </p>
+      <p>
+        Phone: <a href={`tel:${CONTACT_PHONE_E164}`}>{CONTACT_PHONE_DISPLAY}</a> (Pakistan time, UTC+5). Email still
+        gets the fullest answer, because a chart or a billing question usually needs something written down.
       </p>
 
       <h2>Who you are writing to</h2>

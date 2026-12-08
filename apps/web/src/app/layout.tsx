@@ -8,6 +8,7 @@ import {
   absoluteUrl,
   BRAND_SAME_AS,
   CONTACT_EMAIL,
+  CONTACT_PHONE_SCHEMA,
   FOUNDER_ID,
   founderJsonLd,
   ORGANIZATION_ID,
@@ -100,7 +101,12 @@ const siteJsonLd = [
     sameAs: BRAND_SAME_AS,
     email: `mailto:${CONTACT_EMAIL}`,
     founder: { "@id": FOUNDER_ID },
-    contactPoint: { "@type": "ContactPoint", contactType: "customer support", email: CONTACT_EMAIL },
+    contactPoint: {
+      "@type": "ContactPoint",
+      contactType: "customer support",
+      email: CONTACT_EMAIL,
+      telephone: CONTACT_PHONE_SCHEMA,
+    },
   },
   { "@context": "https://schema.org", ...founderJsonLd },
   {

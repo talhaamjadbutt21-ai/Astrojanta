@@ -48,6 +48,11 @@ export function breadcrumbJsonLd(items: { path: string; name: string }[]) {
 
 export const CONTACT_EMAIL = process.env.NEXT_PUBLIC_SUPPORT_EMAIL ?? "talha.amjadbutt.21@gmail.com";
 
+/** Support phone: `tel:` needs the bare E.164 form, schema.org and humans read the spaced one. */
+export const CONTACT_PHONE_E164 = "+923049474328";
+export const CONTACT_PHONE_DISPLAY = "+92 304 9474328";
+export const CONTACT_PHONE_SCHEMA = "+92-304-9474328";
+
 /** Founder and owner of Astrojanta. Only facts confirmed by the owner — no invented credentials. */
 export const FOUNDER = {
   name: "Talha Amjad",
