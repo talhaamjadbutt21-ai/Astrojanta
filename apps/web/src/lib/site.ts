@@ -32,6 +32,20 @@ export function pageOpenGraph(path: string, title?: string, description?: string
   };
 }
 
+/** `BreadcrumbList` for a page, from the same trail the visible breadcrumbs render. */
+export function breadcrumbJsonLd(items: { path: string; name: string }[]) {
+  return {
+    "@context": "https://schema.org",
+    "@type": "BreadcrumbList",
+    itemListElement: items.map((item, i) => ({
+      "@type": "ListItem",
+      position: i + 1,
+      name: item.name,
+      item: absoluteUrl(item.path),
+    })),
+  };
+}
+
 export const CONTACT_EMAIL = process.env.NEXT_PUBLIC_SUPPORT_EMAIL ?? "talha.amjadbutt.21@gmail.com";
 
 /** Founder and owner of Astrojanta. Only facts confirmed by the owner — no invented credentials. */
