@@ -14,7 +14,7 @@ export const metadata: Metadata = {
 
 export default function DisclaimerPage() {
   return (
-    <LegalArticle title="Disclaimer" updated="16 November 2026">
+    <LegalArticle title="Disclaimer" updated="16 November 2026" breadcrumb={{ current: "Disclaimer" }}>
       <p>
         This page sets out, in one place, what Astrojanta is for and what it is not for. It sits alongside our{" "}
         <Link href="/terms">Terms of Use</Link> and <Link href="/privacy">Privacy Policy</Link>, and expands on the
@@ -78,7 +78,8 @@ export default function DisclaimerPage() {
       <p>
         Dates and timings published in our guides are calculated for a stated city and are panchang shuddhi only. They
         do not check a wedding lagna and they know nothing about a particular couple’s charts. Treat them as a shortlist
-        to confirm with your own family purohit and local panchang.
+        to confirm with your own family purohit and local panchang. Which panchang each list is taken from, and how it
+        is cross-checked before publishing, is set out in our <Link href="/editorial-policy">editorial policy</Link>.
       </p>
 
       <h2>Contact</h2>

@@ -1,9 +1,10 @@
 import type { Metadata } from "next";
 import Link from "next/link";
+import { Breadcrumbs } from "@/components/breadcrumbs";
 import { JsonLd } from "@/components/json-ld";
 import { POSTS } from "@/content/blog";
 import { CLUSTERS, postsFor } from "@/content/clusters";
-import { absoluteUrl, pageOpenGraph, SITE_NAME } from "@/lib/site";
+import { absoluteUrl, FOUNDER, pageOpenGraph, SITE_NAME } from "@/lib/site";
 
 const PATH = "/blog";
 const TITLE = "Astrology Blog: Kundli Milan, Dosh & Rashifal";
@@ -27,6 +28,7 @@ const fmt = (d: string) =>
 
 export default function BlogIndex() {
   const posts = [...POSTS].sort((a, b) => b.published.localeCompare(a.published));
+  const newest = POSTS.reduce((max, p) => (p.updated > max ? p.updated : max), "");
   const jsonLd = [
     {
       "@context": "https://schema.org",
@@ -53,10 +55,23 @@ export default function BlogIndex() {
   return (
     <div className="mx-auto max-w-3xl px-4 pb-16 pt-8 sm:px-6 sm:pt-12">
       <JsonLd data={jsonLd} />
-      <h1 className="font-display text-4xl font-semibold tracking-tight sm:text-5xl">
+      <Breadcrumbs current="Blog" />
+      <h1 className="mt-6 font-display text-4xl font-semibold tracking-tight sm:text-5xl">
         Astrojanta <span className="text-gradient-gold">Blog</span>
       </h1>
       <p className="mt-4 text-muted">{DESCRIPTION}</p>
+      <p className="mt-4 text-sm text-muted">
+        {posts.length} guides, all written by{" "}
+        <Link href="/about-methodology" className="underline underline-offset-4 hover:text-ink">
+          {FOUNDER.name}
+        </Link>
+        , founder of {SITE_NAME}. Panchang dates and transit timings are checked against the sources named in our{" "}
+        <Link href="/editorial-policy" className="underline underline-offset-4 hover:text-ink">
+          editorial policy
+        </Link>
+        , and each guide carries the date it was last revised. Newest update:{" "}
+        <time dateTime={newest}>{fmt(newest)}</time>.
+      </p>
       <nav aria-labelledby="topics" className="mt-10">
         <h2 id="topics" className="font-display text-2xl font-semibold tracking-tight">
           Topic se padhein

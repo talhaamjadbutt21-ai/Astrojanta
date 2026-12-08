@@ -58,10 +58,8 @@ export default async function BlogPostPage({ params }: { params: Promise<{ slug:
   // other posts link the pillar plus neighbours, so older posts are not orphaned by newer ones.
   const related = relatedPosts(post.slug);
   const org = { "@type": "Organization", name: SITE_NAME, url: absoluteUrl("/") };
-  const byFounder = post.author === "founder";
-  const author = byFounder
-    ? { "@type": "Person", "@id": FOUNDER_ID, name: FOUNDER.name, url: absoluteUrl("/about-methodology") }
-    : org;
+  // Astrojanta is a one-person project, so every guide is credited to its actual author.
+  const author = { "@type": "Person", "@id": FOUNDER_ID, name: FOUNDER.name, url: absoluteUrl("/editorial-policy") };
   const jsonLd = [
     {
       "@context": "https://schema.org",
@@ -123,9 +121,9 @@ export default async function BlogPostPage({ params }: { params: Promise<{ slug:
       <article className="mt-6">
         <h1 className="font-display text-3xl font-semibold tracking-tight sm:text-5xl">{post.h1}</h1>
         <p className="mt-3 text-sm text-muted">
-          By{byFounder ? " " : " the "}
+          By{" "}
           <Link href="/about-methodology" className="underline underline-offset-4 hover:text-ink">
-            {byFounder ? `${FOUNDER.name}, founder of ${SITE_NAME}` : `${SITE_NAME} team`}
+            {FOUNDER.name}, founder of {SITE_NAME}
           </Link>{" "}
           · Published <time dateTime={post.published}>{fmt(post.published)}</time>
           {post.updated > post.published && (
@@ -133,7 +131,11 @@ export default async function BlogPostPage({ params }: { params: Promise<{ slug:
               {" "}
               · Updated <time dateTime={post.updated}>{fmt(post.updated)}</time>
             </>
-          )}
+          )}{" "}
+          ·{" "}
+          <Link href="/editorial-policy" className="underline underline-offset-4 hover:text-ink">
+            Editorial policy
+          </Link>
         </p>
         {post.shortAnswer && (
           <section className="glass mt-6 rounded-2xl px-5 py-5" aria-labelledby="short-answer">
@@ -238,7 +240,20 @@ export default async function BlogPostPage({ params }: { params: Promise<{ slug:
           </div>
         </section>
         <p className="mt-10 text-xs leading-relaxed text-muted/80">
-          Astrology offers guidance and reflection, not certainty, and is not a substitute for professional advice.
+          Astrology offers guidance and reflection, not certainty. Nothing in this guide is medical, legal, financial or
+          psychological advice — see our{" "}
+          <Link href="/disclaimer" className="underline underline-offset-2 hover:text-ink">
+            disclaimer
+          </Link>
+          . Dates and rules here are checked against the sources named in our{" "}
+          <Link href="/editorial-policy" className="underline underline-offset-2 hover:text-ink">
+            editorial policy
+          </Link>
+          ; if something looks wrong,{" "}
+          <Link href="/contact" className="underline underline-offset-2 hover:text-ink">
+            tell us
+          </Link>{" "}
+          and we will fix it.
         </p>
       </article>
     </div>

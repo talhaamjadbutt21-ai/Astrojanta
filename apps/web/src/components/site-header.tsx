@@ -14,6 +14,7 @@ const NAV = [
   { href: "/kundli", label: "Free Kundli" },
   { href: "/matching", label: "Matching" },
   { href: "/manglik", label: "Manglik" },
+  { href: "/moon-sign", label: "Moon Sign" },
   { href: "/blog", label: "Blog" },
   { href: "/pricing", label: "Pro" },
 ];
@@ -67,7 +68,7 @@ export function SiteHeader() {
             <Link
               key={item.href}
               href={item.href}
-              className="rounded-full px-4 py-2 text-sm text-muted transition-colors hover:bg-white/5 hover:text-ink"
+              className="whitespace-nowrap rounded-full px-3 py-2 text-sm text-muted transition-colors hover:bg-white/5 hover:text-ink"
             >
               {item.label}
             </Link>

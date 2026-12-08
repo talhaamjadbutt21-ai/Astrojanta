@@ -1,10 +1,11 @@
 import Link from "next/link";
 import { postsFor } from "@/content/clusters";
 import type { ToolGuide } from "@/content/tool-guides";
-import { absoluteUrl, SITE_NAME } from "@/lib/site";
+import { absoluteUrl, FOUNDER, SITE_NAME } from "@/lib/site";
 import { BlogText } from "./blog-text";
 import { DataTable } from "./data-table";
 import { JsonLd } from "./json-ld";
+import { formatLongDate } from "./updated-on";
 
 /** Renders the long-form guide, FAQ and matching JSON-LD for a tool page. */
 export function ToolGuideSection({ guide }: { guide: ToolGuide }) {
@@ -123,6 +124,23 @@ export function ToolGuideSection({ guide }: { guide: ToolGuide }) {
           ))}
         </div>
       </div>
+      <p className="mt-10 text-xs leading-relaxed text-muted/80">
+        Written and maintained by {FOUNDER.name}, founder of {SITE_NAME}, and last updated on{" "}
+        <time dateTime={guide.updated}>{formatLongDate(guide.updated)}</time>. The calculation behind this tool is
+        documented in our{" "}
+        <Link href="/about-methodology" className="underline underline-offset-2 hover:text-ink">
+          methodology
+        </Link>
+        , and how pages here are sourced and revised is set out in our{" "}
+        <Link href="/editorial-policy" className="underline underline-offset-2 hover:text-ink">
+          editorial policy
+        </Link>
+        . Astrology is guidance and reflection, not certainty, and never medical, legal or financial advice — see the{" "}
+        <Link href="/disclaimer" className="underline underline-offset-2 hover:text-ink">
+          full disclaimer
+        </Link>
+        .
+      </p>
     </section>
   );
 }

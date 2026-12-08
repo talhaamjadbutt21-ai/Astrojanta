@@ -15,8 +15,6 @@ export type Post = {
   h1: string;
   description: string;
   keyword: string;
-  /** "founder" credits Talha Amjad (byline + Article schema Person); default is the Astrojanta team. */
-  author?: "founder";
   published: string; // ISO date
   updated: string;
   /**
@@ -737,7 +735,6 @@ const kundliMilanOnlineFree: Post = {
   description:
     "Kundli milan kaise karein? 8 koot aur 36 gun ka matlab, kitne gun achhe hain, Nadi-Bhakoot dosha, Manglik aur parihar — step by step, saral bhasha mein.",
   keyword: "kundli milan kaise karein",
-  author: "founder",
   published: "2026-11-01",
   updated: "2026-12-04",
   shortAnswer: {
@@ -936,7 +933,6 @@ const manglikDoshaMeaning: Post = {
   description:
     "Manglik ladka, non-manglik ladki — kab shaadi theek hai? Mangal dosh ke 6 ghar, parihar (cancellation) rules, age 28 myth, upay and a free Manglik check.",
   keyword: "manglik dosha meaning",
-  author: "founder",
   published: "2026-11-02",
   updated: "2026-12-04",
   shortAnswer: {
@@ -1521,7 +1517,6 @@ const aiAstrologerFreeHindi: Post = {
   description:
     "AI astrologer kitna sahi hai? Yeh kundli kaise padhta hai, AI vs pandit, Hindi-Hinglish examples, accuracy ki seemayein aur privacy — bina hype ke.",
   keyword: "ai astrologer kitna sahi hai",
-  author: "founder",
   published: "2026-11-04",
   updated: "2026-11-09",
   intro:
@@ -1794,7 +1789,6 @@ const shaniSadeSati2026: Post = {
   description:
     "Shani 2026 mein Meen rashi mein: Kumbh, Meen aur Mesh par Sade Sati, Simha aur Dhanu par Dhaiya. Phase-wise asar, IST dates aur saral upay jaanein.",
   keyword: "shani sade sati 2026",
-  author: "founder",
   published: "2026-11-04",
   updated: "2026-12-07",
   shortAnswer: {
@@ -2037,7 +2031,6 @@ const rashifal2027: Post = {
   description:
     "Varshik rashifal 2027 for all 12 rashis: Shani enters Mesh 3 Jun, Guru exalted in Kark 25 Jan–26 Jun. Career, shaadi, dhan, Sade Sati aur saral upay.",
   keyword: "rashifal 2027",
-  author: "founder",
   published: "2026-11-05",
   updated: "2026-12-02",
   intro:
@@ -2447,7 +2440,6 @@ const kaalSarpDosh: Post = {
   description:
     "Kaal Sarp Dosh kya hai aur apni kundli mein kaise check karein? Rahu-Ketu axis, 12 types, lakshan, saral upay, aur Ujjain-Trimbakeshwar puja ka sach.",
   keyword: "kaal sarp dosh",
-  author: "founder",
   published: "2026-11-06",
   updated: "2026-11-09",
   intro:
@@ -2698,7 +2690,6 @@ const nadiDosha: Post = {
   description:
     "Nadi dosha kya hai? Same nadi = 0 of 8 gun. Adi, Madhya, Antya nakshatra table, parihar rules jo ise cancel karte hain, aur shaadi se pehle kya dekhein.",
   keyword: "nadi dosha",
-  author: "founder",
   published: "2026-11-07",
   updated: "2026-12-04",
   shortAnswer: {
@@ -2983,7 +2974,6 @@ const vimshottariMahadasha: Post = {
   description:
     "Apni mahadasha kaise dekhein: 9 grahon ke saal aur kram, dasha balance, aur kundli se abhi kaunsi dasha chal rahi hai. Shani aur Rahu ka matlab bhi seedha.",
   keyword: "mahadasha",
-  author: "founder",
   published: "2026-11-08",
   updated: "2026-12-02",
   intro:
@@ -3230,7 +3220,6 @@ const bhakootDosha: Post = {
   description:
     "Bhakoot dosha kya hai? Rashi koot ke 7 gun, 2/12, 5/9 aur 6/8 Moon sign table, parihar rules jo ise cancel karte hain, aur shaadi se pehle kya dekhein.",
   keyword: "bhakoot dosha",
-  author: "founder",
   published: "2026-11-09",
   updated: "2026-11-09",
   intro:
@@ -3568,7 +3557,6 @@ const ganaDosha: Post = {
   description:
     "Gana dosha kya hai? Dev, Manushya aur Rakshasa gana, sabhi 27 nakshatra, 6 of 36 gun kaise milte hain, parihar, aur Rakshasa gana ka asli matlab.",
   keyword: "gana dosha",
-  author: "founder",
   published: "2026-11-10",
   updated: "2026-11-10",
   intro:
@@ -3991,7 +3979,6 @@ const kitneGunMilneChahiye: Post = {
   description:
     "18 of 36 gun is the traditional minimum for shaadi. Score bands, why Nadi aur Bhakoot outweigh the total, kam gun milne par kya karein, plus a free check.",
   keyword: "kitne gun milne chahiye",
-  author: "founder",
   published: "2026-11-12",
   updated: "2026-12-02",
   intro:
@@ -4256,7 +4243,6 @@ const vivahMuhurat2027: Post = {
   description:
     "2027 ki shubh shaadi tarikh, month by month, IST mein. May-June mein zyada dates, August se October band. Pehle gun milan karein, phir muhurat chunein.",
   keyword: "vivah muhurat 2027",
-  author: "founder",
   published: "2026-11-16",
   updated: "2026-12-04",
   intro:
@@ -4735,7 +4721,6 @@ const saal2027KaisaRahega: Post = {
   description:
     "Saal 2027 kaisa rahega aapki rashi par? Do daur: Jan–June Guru uchch, 3 June se Shani Mesh. Career, paisa, shaadi, sehat aur saral upay — 12 rashi.",
   keyword: "saal 2027 kaisa rahega",
-  author: "founder",
   published: "2026-11-17",
   updated: "2026-12-02",
   intro:
@@ -5173,7 +5158,6 @@ const sadeSati2027: Post = {
   description:
     "2027 mein Sade Sati kis rashi par? Shani 3 June ko Mesh mein, 20 Oct ko wapas Meen mein. Rashi-wise phase, Dhaiya, IST dates aur shaant, saral upay jaanein.",
   keyword: "sade sati 2027",
-  author: "founder",
   published: "2026-11-18",
   updated: "2026-12-07",
   intro:
@@ -5374,7 +5358,6 @@ const naamSeGunMilan: Post = {
   description:
     "Gun milan by name kaise hota hai? Naam ke pehle akshar se rashi-nakshatra, 36 gun, aur iski asli seemayein. Janam tarikh ho to sahi milan free mein karein.",
   keyword: "gun milan by name",
-  author: "founder",
   published: "2026-11-19",
   updated: "2026-11-19",
   intro:
@@ -5520,6 +5503,10 @@ const naamSeGunMilan: Post = {
       q: "Kya Astrojanta par naam se milan hota hai?",
       a: "Nahi. Astrojanta ka kundli milan janam tarikh aur jagah se hota hai (samay optional), kyunki yeh naam wale anumaan se zyaada sahi hai. Apni sahi rashi jaanne ke liye Moon sign calculator bhi free hai.",
     },
+    {
+      q: "Gujarati janmakshar se milan isse alag hai kya?",
+      a: "Haan, aur woh zyaada bharosemand hai. Janmakshar par rashi aur nakshatra-charan pehle se likhe hote hain, isliye naam ke akshar se anumaan lagane ki zaroorat nahi padti — poori detail [janmakshar matching](/blog/janmakshar-matching) guide mein hai.",
+    },
   ],
 };
 
@@ -5530,7 +5517,6 @@ const grahan2027: Post = {
   description:
     "2027 mein 5 grahan, par India mein sirf 2 August ka Surya Grahan dikhega. Sabhi dates IST mein, shehar-wise time, sutak aur shaant, saral niyam yahan jaanein.",
   keyword: "grahan 2027",
-  author: "founder",
   published: "2026-11-19",
   updated: "2026-12-02",
   intro:
@@ -5700,7 +5686,6 @@ const grihaPraveshMuhurat2027: Post = {
   description:
     "Griha Pravesh Muhurat 2027: 45 shubh tarikhein, month-wise time, nakshatra aur tithi ke saath. Kharmas, Shukra-Guru asta aur Jul–Oct ka gap bhi saaf samjhaya.",
   keyword: "griha pravesh muhurat 2027",
-  author: "founder",
   published: "2026-11-20",
   updated: "2026-11-20",
   intro:
@@ -5932,7 +5917,6 @@ const mundanMuhurat2027: Post = {
   description:
     "Mundan Muhurat 2027: Jan–July ki 18 shubh tarikhein, samay, nakshatra aur tithi ke saath. Aug–Dec mein muhurat kyun nahi aur lists mein farak kyun, sab yahan.",
   keyword: "mundan muhurat 2027",
-  author: "founder",
   published: "2026-11-21",
   updated: "2026-11-21",
   intro:
@@ -6122,7 +6106,6 @@ const rashiKaisePataKare: Post = {
   description:
     "Apni rashi kaise pata kare? Date of birth, time aur jagah se Chandra rashi turant jaanein, bina time ke kya karein, aur naam wali rashi alag kyun aati hai.",
   keyword: "rashi kaise pata kare",
-  author: "founder",
   published: "2026-11-22",
   updated: "2026-12-04",
   intro:
@@ -6276,7 +6259,6 @@ const janmakshar: Post = {
   description:
     "Janmakshar matching kya hai? Gujarati janmakshar se 36 gun milan, rashi akshar chart (અ, લ, ઈ...), naam ke akshar se milan kitna sahi hai, aur free milan.",
   keyword: "janmakshar matching",
-  author: "founder",
   published: "2026-11-23",
   updated: "2026-11-23",
   intro:
@@ -6437,7 +6419,6 @@ const yoniKoota: Post = {
   description:
     "Yoni koota kya hai kundli milan mein? 27 nakshatra ki 14 yoni table, 4 gun kaise milte hain, Yoni 0 (enemy yoni) ka matlab, aur free kundli milan tool.",
   keyword: "yoni koota",
-  author: "founder",
   published: "2026-11-25",
   updated: "2026-11-25",
   intro:
@@ -6639,7 +6620,6 @@ const taraKoota: Post = {
   description:
     "Tara koota kya hai kundli milan mein? 9 tara, vadhu-var counting method, 3-1.5-0 gun kaise milte hain, kam score ka matlab, aur free kundli milan tool.",
   keyword: "tara koota",
-  author: "founder",
   published: "2026-11-27",
   updated: "2026-11-27",
   intro:
@@ -6847,7 +6827,6 @@ const grahaMaitri: Post = {
   description:
     "Graha Maitri kya hai? Rashi lord ki friend, neutral, enemy table, 5 gun kaise milte hain, kam score ka matlab aur parihar, plus free kundli milan tool.",
   keyword: "graha maitri",
-  author: "founder",
   published: "2026-11-26",
   updated: "2026-11-26",
   intro:
@@ -7081,7 +7060,6 @@ const kundliSeShaadiKiUmar: Post = {
   description:
     "Kundli se shaadi ki umar kaise dekhein? 7th house, Shukra-Guru, Navamsa, mahadasha aur gochar se vivah yog samjhiye — bina guarantee, seedhe steps ke saath.",
   keyword: "kundli se shaadi ki umar",
-  author: "founder",
   published: "2026-11-28",
   updated: "2026-11-28",
   intro:
@@ -7313,7 +7291,6 @@ const vashyaKoota: Post = {
   description:
     "Vashya koota kya hai? 5 rashi types ki table, 2 gun kaise milte hain, 0 aaye to shaadi ke liye matlab, aur free kundli milan tool.",
   keyword: "vashya koota",
-  author: "founder",
   published: "2026-11-29",
   updated: "2026-11-29",
   intro:
@@ -7544,7 +7521,6 @@ const gunMilanByDateOfBirth: Post = {
   description:
     "Gun milan by date of birth kaise karein? Time aur place kyun zaroori, samay na pata ho to kya, 8 koot/36 gun, score ka matlab, Nadi-Bhakoot. Free tool.",
   keyword: "gun milan by date of birth",
-  author: "founder",
   published: "2026-11-30",
   updated: "2026-12-02",
   intro:
@@ -7783,7 +7759,6 @@ const january2027ShaadiMuhurat: Post = {
   description:
     "January 2027 mein shaadi ki 8 shubh tarikh (15–31 Jan): har din ka muhurat time, nakshatra, tithi. 1–14 Jan kyun band, 24 Jan ka sach, date kaise chunein.",
   keyword: "january 2027 shaadi muhurat",
-  author: "founder",
   published: "2026-12-01",
   updated: "2026-12-01",
   intro:

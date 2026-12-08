@@ -7,25 +7,29 @@ import { absoluteUrl } from "@/lib/site";
 const PUBLIC_PATHS: Record<string, string> = {
   "/": "2026-11-26",
   "/ai-astrologer": "2026-12-04",
-  "/kundli": "2026-12-04",
-  "/matching": "2026-12-07",
-  "/manglik": "2026-12-07",
-  "/moon-sign": "2026-12-04",
-  "/pricing": "2026-12-04",
-  "/blog": "2026-11-27",
-  "/about": "2026-11-16",
-  "/about-methodology": "2026-11-02",
-  "/contact": "2026-11-02",
+  "/kundli": "2026-12-08",
+  "/matching": "2026-12-08",
+  "/manglik": "2026-12-08",
+  "/moon-sign": "2026-12-08",
+  "/pricing": "2026-12-08",
+  "/blog": "2026-12-08",
+  "/sitemap": "2026-12-08",
+  "/about": "2026-12-08",
+  "/about-methodology": "2026-12-08",
+  "/editorial-policy": "2026-12-08",
+  "/contact": "2026-12-08",
   "/privacy": "2026-11-02",
   "/terms": "2026-11-02",
-  "/disclaimer": "2026-11-16",
+  "/disclaimer": "2026-12-08",
 };
 
+/** Pages that list every guide, so they change whenever a post is added or updated. */
+const POST_INDEXES = ["/", "/blog", "/sitemap"];
+
 export default function sitemap(): MetadataRoute.Sitemap {
-  // Home and blog index list the newest guides, so they change whenever a post is added or updated.
   const newestPost = POSTS.reduce((max, p) => (p.updated > max ? p.updated : max), "");
   const lastmod = (path: string, date: string) =>
-    path === "/" || path === "/blog" ? (newestPost > date ? newestPost : date) : date;
+    POST_INDEXES.includes(path) ? (newestPost > date ? newestPost : date) : date;
   return [
     // absoluteUrl("/") === HOME_URL, so the home <loc> matches its canonical exactly.
     ...Object.entries(PUBLIC_PATHS).map(([path, date]) => ({

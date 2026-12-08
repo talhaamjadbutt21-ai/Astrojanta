@@ -13,7 +13,7 @@ export const metadata: Metadata = {
 
 export default function TermsPage() {
   return (
-    <LegalArticle title="Terms of Use" updated="7 October 2026">
+    <LegalArticle title="Terms of Use" updated="7 October 2026" breadcrumb={{ current: "Terms of Use" }}>
       <p>
         These terms govern your use of Astrojanta. By creating an account or using a public tool you agree to them.
         Privacy details are in the <Link href="/privacy">Privacy Policy</Link>.
