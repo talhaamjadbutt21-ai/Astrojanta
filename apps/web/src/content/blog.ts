@@ -8310,7 +8310,235 @@ const february2027ShaadiMuhurat: Post = {
   ],
 };
 
+const kharmas2026: Post = {
+  slug: "kharmas-2026",
+  title: "Kharmas 2026: Kab Se Kab Tak, Kya Na Karein",
+  h1: "Kharmas 2026 (Dhanu Kharmas) – 16 December Se 14 January Tak, Kya Na Karein aur Kya Karein",
+  description:
+    "Kharmas 2026 kab se kab tak: 16 December 2026, 10:29 AM se 14 January 2027, 9:14 PM tak. Kya na karein, kya karein, aur shaadi kab se shuru hogi.",
+  keyword: "kharmas 2026",
+  published: "2026-12-09",
+  updated: "2026-12-09",
+  intro:
+    "Kharmas 2026 (Dhanu Kharmas) Wednesday 16 December 2026 ko subah 10:29 AM se shuru hota hai aur Thursday 14 January 2027 ki raat 09:14 PM par khatam hota hai — yani Surya ke Dhanu rashi mein aane se lekar Makar rashi mein jaane tak (Drik Panchang, New Delhi, IST). Makar Sankranti ka snan-daan agle din Friday 15 January 2027 ko hota hai, aur shaadi ka season bhi usi din se khulta hai. Neeche start aur end ka exact time ek table mein hai, phir seedhe jawab: Kharmas hai kya, is mahine mein kya na karein, kya zaroor karein, shaadi aur griha pravesh kab se shuru honge, aur 2027 ka doosra Kharmas kab padta hai. Aage ki shaadi ki tarikhein [January 2027 shaadi muhurat](/blog/january-2027-shaadi-muhurat) aur [February 2027 shaadi muhurat](/blog/february-2027-shaadi-muhurat) mein hain.",
+  body: [
+    {
+      type: "h2",
+      text: "Short answer: Kharmas 2026 kab se kab tak hai?",
+    },
+    {
+      type: "p",
+      text: "Kharmas 2026 ka samay hai 16 December 2026, subah 10:29 AM se 14 January 2027, raat 09:14 PM tak — lagbhag 29 din 10 ghante. Shuruaat Dhanu Sankranti ke moment par hoti hai (Surya Vrishchik se Dhanu mein jaata hai) aur ant us moment par jab Surya Makar mein pravesh karta hai. Yeh dono time New Delhi, IST ke hain. Sankranti ka moment poore India mein ek hi hota hai — city ke hisaab se punya kaal badalta hai, moment nahi.",
+    },
+    {
+      type: "table",
+      head: ["Kya", "Tarikh", "Samay (New Delhi, IST)"],
+      rows: [
+        ["Kharmas shuru — Dhanu Sankranti, Surya Dhanu mein", "Wednesday, 16 December 2026", "10:29 AM"],
+        ["Dhanu Sankranti punya kaal", "Wednesday, 16 December 2026", "10:29 AM – 04:00 PM"],
+        ["Dhanu Sankranti maha punya kaal", "Wednesday, 16 December 2026", "10:29 AM – 12:13 PM"],
+        ["Kharmas khatam — Surya Makar mein", "Thursday, 14 January 2027", "09:14 PM"],
+        ["Makar Sankranti ka snan-daan (punya kaal)", "Friday, 15 January 2027", "07:15 AM – 05:46 PM"],
+        ["Makar Sankranti maha punya kaal", "Friday, 15 January 2027", "07:15 AM – 09:00 AM"],
+        ["Shaadi ka pehla muhurat (Drik)", "Friday, 15 January 2027", "07:15 AM – 02:13 PM"],
+      ],
+    },
+    {
+      type: "p",
+      text: "Agar aap sirf yahi dhoondh rahe the, to kaam ho gaya. Par ek baat note kar lein: panchang ka din sooryoday se agle sooryoday tak chalta hai, aur Surya Makar mein sooryast ke baad ja raha hai. Isliye kuch list 14 January likhti hain aur kuch 15 January — dono galat nahi hain, bas alag sawaal ka jawab de rahi hain. Yeh farak neeche alag section mein saaf kiya gaya hai.",
+    },
+
+    { type: "h2", text: "Kharmas kya hai? Surya, Guru ki rashi Dhanu mein" },
+    {
+      type: "p",
+      text: "Hindu panchang mein do tarah ke mahine chalte hain: chandra maas (tithi par) aur saur maas (Surya kis rashi mein hai, uspar). Saur maas tab badalta hai jab Surya ek rashi se doosri mein jaata hai — isi badlaav ko Sankranti kehte hain, aur saal mein 12 Sankranti hoti hain. Jab Surya Dhanu ya Meen rashi mein hota hai, us saur maas ko North India mein Kharmas kehte hain. Dhanu aur Meen dono Brihaspati (Guru) ki rashiyan hain, aur Guru hi vivah aur shubh sanskaron ka mukhya karaka maana jaata hai.",
+    },
+    {
+      type: "p",
+      text: "Paramparik soch yeh hai ki jab Surya apne hi guru ki rashi mein mehmaan ban kar baithta hai, to yeh mahina bahar ke naye aarambh se zyada bhakti, adhyayan, daan aur aatm-chintan ke liye theek hai. Isliye muhurta ke granth aur panchang is daur mein vivah jaise sanskaron ka muhurat nahi dete — na isliye ki koi 'shraap' hai, balki isliye ki jin grah-sthitiyon par vivah muhurat banta hai, woh is mahine mein nahi banti.",
+    },
+    {
+      type: "p",
+      text: "Isi mahine ko South India mein bilkul ulte naam se jaana jaata hai: Karnataka aur Andhra-Telangana mein yeh Dhanurmasa hai aur Tamil Nadu mein Margazhi — Vishnu mandiron mein bhor ki puja, Tiruppavai aur Thiruvempavai ka sabse bada mahina. Yani ek hi saur maas uttar mein 'rukne' ka samay hai aur dakshin mein 'jhukne' ka. Ek lok-katha bhi mashhoor hai ki Surya ke rath ke ghode thak gaye the aur unki jagah khar (gadhe) jot diye gaye, isliye rath dheema pad gaya aur mahina 'Kharmas' kehlaya. Yeh katha bhaav samjhaane ke liye hai, ganit ke liye nahi — ganit sirf itna hai ki Surya Dhanu mein hai.",
+    },
+
+    { type: "h2", text: "Kharmas 2026 mein kya na karein" },
+    {
+      type: "p",
+      text: "Zyaadatar North Indian parivaar in kaamon ko Makar Sankranti ke baad ke liye taal dete hain. Yeh woh kaam hain jinke liye panchang se alag se muhurat nikalwaya jaata hai:",
+    },
+    {
+      type: "ul",
+      items: [
+        "Vivah — phere, baraat aur vivah se judi badi rasmein. Panchang is poore daur mein vivah muhurat deta hi nahi, isliye 15 December 2026 ke baad January tak koi list nahi milegi.",
+        "Sagai, tilak aur roka jaise woh programme jinke liye ghar walon ne muhurat nikalwaana hai. Jo parivaar inhe sirf milne-julne ki rasm maante hain, woh aksar kar lete hain — yeh ghar ka faisla hai.",
+        "Griha pravesh aur naye ghar ka bhoomi pujan ya neev rakhna.",
+        "Mundan (pehla baal utarna) aur janeu/upanayan sanskar.",
+        "Naya business, dukaan ya office ka vidhivat udghatan aur uski puja.",
+        "Nayi badi kharidari ki formal puja — jaise naye vaahan ya naye ghar ki grihashanti — jab parivaar use ek sanskar ki tarah karta ho.",
+      ],
+    },
+    {
+      type: "p",
+      text: "Aur yeh saaf samajh lein ki Kharmas zindagi nahi rokta. Rozana ka kaam, naukri join karna, exam aur interview, ilaaj aur operation, safar, padhai, kharidari aur ghar ke zaroori faisle — in par koi rok nahi hai. Antim sanskar, shraddh aur tarpan jab bhi aayein, tab hote hain; inke liye muhurat dekha hi nahi jaata. Agar koi kaam ruk nahi sakta, to kai parivaar use saadgi se, bina bade aayojan ke kar lete hain aur bada programme Sankranti ke baad rakhte hain. Riwaaj ghar-ghar aur ilaake ke hisaab se badalta hai, isliye apne purohit aur ghar ke bade logon se ek baar poochh lena sabse theek rehta hai.",
+    },
+
+    { type: "h2", text: "Kharmas mein kya karein — yeh mahina puja aur daan ka hai" },
+    {
+      type: "p",
+      text: "Kharmas ko sirf 'kya nahi hoga' ki list samajhna aadha sach hai. Parampara mein yeh mahina upasana ke liye sabse achha maana gaya hai, aur Dhanurmasa ki poori vyavastha isi soch par tiki hai:",
+    },
+    {
+      type: "ul",
+      items: [
+        "Surya ko arghya — subah snan ke baad tambe ke lote mein jal, thoda roli aur akshat daal kar Surya ko arghya dena aur 'Om Suryaya Namah' ka jaap. Kharmas mein yeh sabse aam aur sabse saral upay hai.",
+        "Surya aur Vishnu ki upasana — Aditya Hridaya Stotra, Surya Chalisa, Vishnu Sahasranama ya Gita ka path. Dhanurmasa mein Vishnu mandiron ki bhor wali puja isi mahine ki pehchaan hai.",
+        "Daan — til, gud, kambal, khichdi ka saamaan, ann aur garam kapde. Thand ke is mahine mein daan ka matlab bhi practical hai, sirf punya ka nahi.",
+        "Vrat aur niyam — Ekadashi, Purnima aur Sankranti ke din ka vrat, aur poore mahine saatvik bhojan aur sanyam ka niyam.",
+        "Teerth snan aur Sankranti snan — 16 December ko Dhanu Sankranti ke punya kaal mein (10:29 AM se 4:00 PM) aur 15 January ko Makar Sankranti ki subah (07:15 AM se 9:00 AM maha punya kaal) snan-daan ka sabse zyada mahatva maana jaata hai.",
+        "Padhai aur plan banana — jo kaam muhurat maangta hai woh ruk gaya hai, par soch-vichaar, hisaab-kitaab aur agle saal ki planning ke liye yeh khula mahina hai.",
+      ],
+    },
+    {
+      type: "p",
+      text: "Yeh mahina apni kundli samajhne ke liye bhi achha hai. Aap [free kundli](/kundli) bana kar dekh sakte hain ki aapki kundli mein Surya aur Guru kis bhaav mein baithe hain, aur agle saal ka mood [Rashifal 2027](/blog/rashifal-2027) mein rashi ke hisaab se padh sakte hain. Upay karne se pehle apni chart dekhna hamesha behtar hai, kyunki ek hi upay sab ke liye ek jaisa kaam nahi karta.",
+    },
+
+    { type: "h2", text: "Shaadi aur griha pravesh kab se shuru?" },
+    {
+      type: "p",
+      text: "Vivah ka season Makar Sankranti ke baad khulta hai. Drik Panchang ke mutabik 2027 ki pehli shaadi ki tarikh Friday 15 January 2027 hai, jiska muhurat subah 07:15 AM se dopahar 02:13 PM tak hai (Revati nakshatra, Saptami tithi). Uske baad January mein kul 8 tarikh hain — 15, 18, 19, 20, 26, 27, 30 aur 31 January — jin par Drik Panchang (New Delhi) aur GaneshaSpeaks dono sehmat hain. Har din ka time, nakshatra aur tithi [January 2027 shaadi muhurat](/blog/january-2027-shaadi-muhurat) mein table ke saath hai.",
+    },
+    {
+      type: "p",
+      text: "Agar January jaldi lag raha hai, to February 2027 poora khula mahina hai: 13 tarikh, pehle hafte se aakhri din tak, aur 11 February ko Vasant Panchami bhi usi list mein hai. Poori detail [February 2027 shaadi muhurat](/blog/february-2027-shaadi-muhurat) mein hai, aur poore saal ki mahine-dar-mahine list [Vivah Muhurat 2027](/blog/vivah-muhurat-2027) par.",
+    },
+    {
+      type: "p",
+      text: "Griha pravesh ka hisaab thoda alag hai. Drik Panchang griha pravesh ke liye mukhya roop se chandra maas, nakshatra, tithi aur vaar dekhta hai, isliye uski list mein 1 January 2027 ki ek tarikh Kharmas ke andar bhi aa jaati hai. Jo parivaar Kharmas ka niyam maante hain, woh use chhod kar February ki tarikhon ka intezaar karte hain — poori list [Griha Pravesh Muhurat 2027](/blog/griha-pravesh-muhurat-2027) mein hai. Mundan ke liye bhi Surya ka Makar ya uske aage ki shubh rashiyon mein hona dekha jaata hai, isliye uski list bhi Makar Sankranti ke baad hi shuru hoti hai; detail [Mundan Muhurat 2027](/blog/mundan-muhurat-2027) mein hai.",
+    },
+    {
+      type: "p",
+      text: "Ek practical salaah: Kharmas ke yeh chaar hafte date final karne ke liye sabse achha samay hote hain. Hall, pandit aur caterer ki baat is daur mein aaraam se ho jaati hai, aur season khulte hi achhi tarikhein jaldi book ho jaati hain. Date shortlist karne se pehle dono kundli [free kundli matching](/matching) par mila lein, taaki baad mein Nadi, Bhakoot ya Manglik ki baat uthne par booking par dabaav na aaye.",
+    },
+
+    { type: "h2", text: "14 ya 15 January — Kharmas kab khatam hoga?" },
+    {
+      type: "p",
+      text: "Yeh sabse zyada poochha jaane wala sawaal hai, aur jawab seedha hai. Surya Dhanu se Makar mein 14 January 2027 ko raat 09:14 PM par jaata hai — khagolik roop se Kharmas wahi khatam ho jaata hai. Par yeh moment sooryast ke baad padta hai, aur panchang ka niyam hai ki Makar Sankranti ka punya kaal raat mein nahi, agli subah sooryoday se liya jaata hai. Isliye Makar Sankranti ka snan-daan Friday 15 January 2027 ko hoga, jiska punya kaal New Delhi ke liye 07:15 AM se 05:46 PM aur maha punya kaal 07:15 AM se 09:00 AM hai.",
+    },
+    {
+      type: "p",
+      text: "Isi wajah se kuch jagah 'Kharmas 14 January tak' likha milta hai aur kuch jagah '15 January se shubh kaam'. Pehla khagolik ant bata raha hai, doosra woh pehla poora din jo Kharmas se bahar hai. Kisi rasm ki planning kar rahe hain to 15 January 2027 se aage dekhna hi surakshit tarika hai — aur panchang ki vivah list bhi theek wahi kehti hai, kyunki uski pehli tarikh 15 January hai. Drik Panchang 1 se 13 January ko poora 'prohibited solar month' maanta hai aur 14 January ko aanshik roop se usi mein ginta hai.",
+    },
+    {
+      type: "p",
+      text: "Shuruaat mein aisa koi confusion nahi hai. 16 December ko Dhanu Sankranti subah 10:29 AM par hai, yani sooryoday ke kaafi baad aur sooryast se pehle, isliye Kharmas usi din shuru maana jaata hai. December ki aakhri shaadi ki tarikh 14 December hai, aur 16 December se season band ho jaata hai.",
+    },
+
+    { type: "h2", text: "2027 ka doosra Kharmas: Meena Kharmas (15 March – 14 April)" },
+    {
+      type: "p",
+      text: "Kharmas saal mein do baar aata hai, kyunki Guru ki do rashiyan hain. 2026-27 wala Dhanu Kharmas khatam hone ke baad agla daur Meena Kharmas hai: Surya 15 March 2027, Monday ko subah 07:04 AM par Meen rashi mein jaata hai (Meena Sankranti) aur 14 April 2027, Wednesday ko dopahar 03:33 PM par Mesh rashi mein nikalta hai (Mesha Sankranti) — dono Drik Panchang ke New Delhi figures hain. ProKerala, jo Ujjain ke liye aur thode alag ayanamsa se ginti karta hai, yahi moment 06:55 AM aur 03:23 PM batata hai; tarikh dono par same hai.",
+    },
+    {
+      type: "p",
+      text: "Practical matlab yeh hai ki March 2027 mein shaadi ka season mahine ke beech mein band ho jaata hai — aakhri tarikh 14 March hai — aur phir 18 April se dobara khulta hai. Holi isi Meena Kharmas ke andar padti hai, jo tyohaar manane se nahi rokta, sirf muhurat wale sanskaron se rokta hai. Mahine-dar-mahine poori list [Vivah Muhurat 2027](/blog/vivah-muhurat-2027) mein hai.",
+    },
+
+    { type: "h2", text: "Kharmas, Malmas aur Adhik Maas: naam ka confusion" },
+    {
+      type: "p",
+      text: "Kai log Kharmas ko 'Malmas' bhi keh dete hain, aur yahan se galatfehmi shuru hoti hai. Kharmas ek saur maas hai — Surya ka Dhanu ya Meen mein rehna. Adhik Maas (jise bhi kai jagah Malmas kehte hain) ek extra chandra maas hai, jo har teen saal mein lagbhag ek baar aata hai aur chandra-saur calendar ko milaane ke liye joda jaata hai. 2027 mein Adhik Maas nahi hai, isliye agar koi 2027 ki list mein Adhik Maas dikha raha hai, to woh purani jaankari copy kar raha hai.",
+    },
+    {
+      type: "p",
+      text: "Teesra naam Chaturmas hai, jo in dono se alag hai: Devshayani Ekadashi se Dev Uthani Ekadashi tak ka daur, jo 2027 mein 14 July se 10 November tak hai. Chaturmas mein bhi vivah nahi hote, par uski wajah alag hai. Teeno naam alag cheezein hain, aur teeno ka asar alag mahinon par padta hai.",
+    },
+
+    { type: "h2", text: "Kharmas ko lekar 4 aam galatfehmiyan" },
+    {
+      type: "ul",
+      items: [
+        "'Kharmas ashubh mahina hai.' Parampara mein yeh mahina muhurat wale sanskaron ke liye band hai, bhakti ke liye nahi — Dhanurmasa aur Margazhi isi mahine ke sabse bade upasana parv hain.",
+        "'Is mahine koi bhi naya kaam nahi karna chahiye.' Naukri join karna, exam dena, ilaaj karwana, safar aur padhai sab chalti hai. Rok sirf un sanskaron par hai jinke liye muhurat nikalwaya jaata hai.",
+        "'Kharmas poore India mein ek jaisa maana jaata hai.' Nahi. North India mein yeh rukne ka mahina hai, dakshin mein Dhanurmasa bhakti ka sabse khaas mahina hai, aur kai parivaar sirf vivah par rok maante hain, baaki par nahi.",
+        "'Kharmas ka matlab hai mera kaam bigad jaayega.' Muhurat ek paramparik filter hai, guarantee ya shaap nahi. Jo kaam ruk nahi sakta, use saadgi se karna aur bada aayojan baad mein rakhna — yeh hi aam riwaaj hai.",
+      ],
+    },
+
+    { type: "h2", text: "Yeh dates kahan se aayi: sources aur cross-check" },
+    {
+      type: "p",
+      text: "Kharmas ki tarikh ek hi cheez par tiki hai — Sankranti ka moment — isliye humne woh moment ek jagah se uthaane ke bajaye chaar published panchang milaaye. Sab 9 December 2026 ko padhe gaye:",
+    },
+    {
+      type: "ul",
+      items: [
+        "Drik Panchang (drikpanchang.com), Dhanu Sankranti 2026 page, New Delhi — Sankranti moment 10:29 AM, 16 December 2026; punya kaal 10:29 AM se 04:00 PM; maha punya kaal 10:29 AM se 12:13 PM. Yeh hamara primary source hai.",
+        "Drik Panchang, Makar Sankranti 2027 page, New Delhi — Sankranti moment 09:14 PM, 14 January 2027; parv 15 January 2027 (Friday); punya kaal 07:15 AM se 05:46 PM; maha punya kaal 07:15 AM se 09:00 AM.",
+        "ProKerala (prokerala.com) — Dhanu Sankranti 16 December 2026 ka moment 10:21 AM aur Makar Sankranti ka moment 09:06 PM, 14 January 2027, parv 15 January. Inke figures Ujjain ke liye hain aur ayanamsa bhi thoda alag hai.",
+        "AstroSage (panchang.astrosage.com) — Sankranti calendar mein Dhanu Sankranti Wednesday 16 December 2026, aur Makar Sankranti Friday 15 January 2027, Sankranti moment 08:59 PM (20:59) on 14 January, punya kaal 07:15 AM se 12:30 PM (New Delhi).",
+        "GaneshaSpeaks (ganeshaspeaks.com) — Makar Sankranti Friday 15 January 2027, Sankranti moment 09:14 PM 14 January, punya kaal 07:15 AM se 05:46 PM, maha punya kaal 07:15 AM se 09:00 AM.",
+      ],
+    },
+    {
+      type: "p",
+      text: "Jahan sources alag hain, woh chhupaaya nahi gaya hai. Shuruaat par Drik 10:29 AM deta hai aur ProKerala 10:21 AM — lagbhag 8 minute ka farak. Ant par Drik aur GaneshaSpeaks 09:14 PM dete hain, ProKerala 09:06 PM aur AstroSage 08:59 PM — lagbhag 15 minute ka farak. Wajah technical hai: nirayana (sidereal) rashi ki seema ayanamsa par tay hoti hai, aur har panchang ka ayanamsa aur city thodi alag hoti hai. Tarikh par chaaron sehmat hain — 16 December 2026 aur 14 January 2027 — aur 15 January ko parv manane par bhi. Is page ki main table Drik ke New Delhi figures par hai, aur ek panchang chun kar usi par tike rehna sabse surakshit tarika hai.",
+    },
+    {
+      type: "p",
+      text: "Meena Kharmas ke liye bhi do source milaaye gaye: Drik Panchang Meena Sankranti 15 March 2027 ka moment 07:04 AM aur Mesha Sankranti 14 April 2027 ka moment 03:33 PM deta hai (New Delhi), jabki ProKerala wahi do moment 06:55 AM aur 03:23 PM batata hai (Ujjain). Dono tarikh par sehmat hain.",
+    },
+
+    { type: "h2", text: "City aur samay ka dhyaan rakhein" },
+    {
+      type: "ul",
+      items: [
+        "Sankranti ka moment ek khagolik ghatna hai, isliye uska clock time poore India mein ek hi rehta hai — 16 December ko 10:29 AM aur 14 January ko 09:14 PM (Drik, IST).",
+        "Punya kaal sooryoday aur sooryast se juda hota hai, isliye woh har shehar mein alag hota hai. Makar Sankranti ki subah Kolkata mein punya kaal Delhi se pehle khulta hai aur Mumbai ya Ahmedabad mein baad mein.",
+        "Is page ke sab time New Delhi, IST ke hain. Apne shehar ka exact punya kaal apne panchang ya purohit se dekh lein.",
+        "Videsh mein rehte hain to local time zone ke hisaab se din badal sakta hai; wahan ka panchang dekhein, IST ka time seedha mat utha lein.",
+        "Ek panchang ka time aur doosre ki tarikh mila dena sabse aam galti hai. Ek source chunein aur usi par rahein.",
+      ],
+    },
+
+    { type: "h2", text: "Bottom line" },
+    {
+      type: "p",
+      text: "Kharmas 2026 — 16 December 2026, 10:29 AM se 14 January 2027, 09:14 PM tak — ek mahine ka woh daur hai jisme Surya Guru ki rashi Dhanu mein rehta hai. Is daur mein vivah, griha pravesh, mundan aur naye business ka vidhivat shubharambh taal diya jaata hai, jabki puja, path, Surya arghya, daan aur vrat ka mahatva aur badh jaata hai. Shaadi ka season Makar Sankranti ke baad, 15 January 2027 se khulta hai. Agar aapke ghar mein 2027 ki shaadi ki baat chal rahi hai, to yeh mahina taiyaari ka hai: dono ki [kundli milan](/matching) kar lein, apni [free kundli](/kundli) banayein, aur [January](/blog/january-2027-shaadi-muhurat) ya [February 2027](/blog/february-2027-shaadi-muhurat) ki list se 2-3 tarikh shortlist karke apne pandit se lagna shuddhi aur apne shehar ka time confirm karwa lein.",
+    },
+  ],
+  faqs: [
+    {
+      q: "Kharmas 2026 kab se kab tak hai?",
+      a: "16 December 2026 (Wednesday) ko subah 10:29 AM se 14 January 2027 (Thursday) ki raat 09:14 PM tak, Drik Panchang ke New Delhi time ke hisaab se. Shuruaat Dhanu Sankranti par hoti hai aur ant tab hota hai jab Surya Makar rashi mein jaata hai. Lambai lagbhag 29 din 10 ghante hai.",
+    },
+    {
+      q: "Kharmas 14 January ko khatam hota hai ya 15 January ko?",
+      a: "Surya 14 January 2027 ko raat 09:14 PM par Makar mein jaata hai, isliye khagolik roop se Kharmas usi raat khatam ho jaata hai. Yeh moment sooryast ke baad hai, isliye Makar Sankranti ka snan-daan agle din, Friday 15 January 2027 ko hota hai (punya kaal 07:15 AM se 05:46 PM). Kisi rasm ki planning ke liye 15 January se aage dekhna surakshit hai.",
+    },
+    {
+      q: "Kharmas mein shaadi kyun nahi hoti, aur pehli tarikh kaun si hai?",
+      a: "Is daur mein Surya Guru ki rashi Dhanu mein hota hai aur North Indian panchang is saur maas mein vivah muhurat nahi dete. Drik Panchang ke mutabik 2027 ki pehli shaadi ki tarikh Friday 15 January 2027 hai, muhurat 07:15 AM se 02:13 PM. Poori list [January 2027 shaadi muhurat](/blog/january-2027-shaadi-muhurat) mein hai.",
+    },
+    {
+      q: "Kharmas mein griha pravesh, mundan ya naya business shuru kar sakte hain?",
+      a: "Parampara mein yeh teeno Makar Sankranti ke baad ke liye taale jaate hain, kyunki inke liye alag se muhurat nikalwaya jaata hai. Rok sirf aise sanskaron par hai — naukri join karna, exam, ilaaj, safar aur rozana ki kharidari sab chalti hai. Drik Panchang ki griha pravesh list mein 1 January 2027 ki ek tarikh Kharmas ke andar aa jaati hai; jo parivaar Kharmas maante hain woh February ka intezaar karte hain. Detail [Griha Pravesh Muhurat 2027](/blog/griha-pravesh-muhurat-2027) mein hai.",
+    },
+    {
+      q: "Kharmas mein kya karna chahiye?",
+      a: "Surya ko jal se arghya dena, 'Om Suryaya Namah' ka jaap, Aditya Hridaya Stotra ya Vishnu Sahasranama ka path, Gita padhna, til-gud-kambal aur ann ka daan, Ekadashi aur Purnima ka vrat, aur Sankranti ke punya kaal mein snan-daan. Dakshin Bharat mein yahi mahina Dhanurmasa ya Margazhi hai, jo Vishnu upasana ka sabse khaas mahina maana jaata hai.",
+    },
+    {
+      q: "2027 mein agla Kharmas kab hai?",
+      a: "Meena Kharmas, 15 March 2027 (subah 07:04 AM, Meena Sankranti) se 14 April 2027 (dopahar 03:33 PM, Mesha Sankranti) tak — Drik Panchang, New Delhi. ProKerala yahi do moment 06:55 AM aur 03:23 PM deta hai. March ki aakhri shaadi ki tarikh 14 March hai aur season 18 April se dobara khulta hai.",
+    },
+  ],
+};
+
 export const POSTS: Post[] = [
+  kharmas2026,
   february2027ShaadiMuhurat,
   january2027ShaadiMuhurat,
   gunMilanByDateOfBirth,
