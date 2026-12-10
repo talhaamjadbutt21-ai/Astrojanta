@@ -404,171 +404,285 @@ const freeAiKundli: Post = {
 
 const aiKundliReader: Post = {
   slug: "ai-kundli-reader",
-  title: "Kundli Kaise Padhein: Lagna, 12 Bhav, AI Reader",
-  h1: "AI Kundli Reader: How to Read Your Kundali Online Free",
+  title: "Kundli Kaise Padhein: 5 Step aur Ek Example",
+  h1: "Kundli Kaise Padhein – 5 Step Ka Reading Order, Ek Poora Worked Example aur AI Kundli Reader",
   description:
-    "Kundli bani hui hai par samajh nahi aati? Step by step padhna seekhiye: Lagna, 12 bhav, 9 grah aur dasha, plus AI kundli reader se free explanation.",
+    "Kundli ban gayi par samajh nahi aa rahi? Ghar, uska swami, karaka aur dasha ka reading order, ek poore sample chart ka example, aur dignity ki table.",
   keyword: "kundli kaise dekhein",
   published: "2026-10-30",
-  updated: "2026-12-02",
+  updated: "2026-12-10",
   intro:
-    "Kundli kaise padhein: pehle Lagna dekhein, phir 12 bhav ginein, 9 grah unke bhav mein rakhein, apne sawaal wala bhav chunein, aur aakhir mein dasha se timing jodein. Neeche har step simple bhasha mein hai. Kundli nahi bani hai to [free kundli](/kundli) bana lein, ya [AI astrologer](/ai-astrologer) se apni kundli ka matlab poochein.",
+    "Yeh guide ek hi kaam karti hai: aapke saamne jo kundli pehle se bani hui hai, use padhna sikhati hai. Tarika ek chhota reading order hai — pehle sawaal wala bhav, phir us bhav ka swami, phir us vishay ka karaka grah, aur sabse aakhir mein dasha. Neeche yeh order ek table mein hai, phir ek poora worked example jisme ek sample kundli ko shuru se aakhir tak padha gaya hai, aur grah ki taakat (dignity) ki reference table. Chart abhi bani nahi hai to pehle [janam kundli kaise banaye](/blog/free-ai-kundli-online) padhein; woh guide details aur steps par hai, yeh guide padhne par.",
   body: [
-    { type: "h2", text: "Kundli, kundali, kundalini — which one are you looking for?" },
+    { type: "h2", text: "Yeh guide kiske liye hai (aur kiske liye nahi)" },
     {
       type: "p",
-      text: 'Searching for a "kundalini reader AI" usually means one thing: you have a kundli (or want one) and you would like someone — or something — to explain it. This guide shows how to read your kundali step by step, what the Lagna, houses and planets actually mean, and how an [AI kundli reader](/kundli) turns a confusing chart into plain answers in English, Hindi or Hinglish. We will also clear up the common mix-up between kundli (a birth chart) and kundalini (a yoga term). Don\'t have a chart yet? Make one first with our [free AI kundli guide](/blog/free-ai-kundli-online), then come back here to read it.',
+      text: "Astrojanta par kundli se judi teen alag guides hain, aur log aksar galat wali kholkar nirash ho jaate hain. Farak saaf kar lein: [janam kundli kaise banaye](/blog/free-ai-kundli-online) chart banane ke baare mein hai — kaunsi details chahiye, 12 bhav kis vishay ke hain, aur galat chart kyun banti hai. [AI astrologer kya hai](/blog/ai-astrologer-free-hindi) is baare mein hai ki AI chart ko kaise padhta hai aur usse kya poochhein. Aur yeh guide beech ka hissa hai: chart saamne hai, ab usme se jawab kaise nikaalein, apne haath se.",
     },
     {
       type: "p",
-      text: "Kundli and kundali are two spellings of the same word: कुंडली, the Vedic birth chart. It is also called a Janam Kundli, Janam Patri or horoscope. It maps where the Sun, Moon and planets were, and which sign was rising, at the exact time and place you were born.",
+      text: "Isliye yahan 12 bhav ki poori list dobara nahi di gayi — woh upar wali guide mein hai. Yahan sirf woh cheez hai jo zyaadatar beginners ke paas nahi hoti: ek fix reading order, aur ek example jisme woh order ek asli dikhne wale chart par chalaya gaya hai.",
     },
     {
       type: "p",
-      text: "Kundalini (कुण्डलिनी) is something different. In yoga and tantra it describes a dormant spiritual energy said to rest at the base of the spine, which practices like pranayama, meditation and kundalini yoga aim to awaken through the chakras. It is not calculated from your birth details and has nothing to do with houses or planets.",
-    },
-    {
-      type: "p",
-      text: 'Because the words sound alike, many people type "kundalini reader" when they mean a kundli reader. If you want your birth chart read — personality, career, marriage timing, dasha — you are in the right place. If you are looking for kundalini awakening practice, a qualified yoga teacher is the right guide.',
+      text: 'Ek naam ka confusion bhi pehle hi hata dein. Kundli aur kundali ek hi shabd ki do spelling hain — कुंडली, Vedic janam chart, jise Janam Patri ya horoscope bhi kehte hain. Kundalini (कुण्डलिनी) bilkul alag cheez hai: yoga aur tantra mein reedh ki haddi ke mool mein soyi hui shakti, jise pranayama aur dhyaan se jagaane ki baat hoti hai. Woh aapke janam ke time se calculate nahi hoti aur uska bhav ya grah se koi lena-dena nahi. Shabd milte-julte hone ki wajah se bahut log "kundalini reader" type karte hain jab unhe kundli padhwani hoti hai.',
     },
 
-    { type: "h2", text: "What a kundli actually contains" },
+    { type: "h2", text: "Kundli padhne ka order: bhav, swami, karaka, dasha" },
     {
       type: "p",
-      text: "Every kundli is built from three inputs: date of birth, exact time of birth and place of birth. From these, the chart records:",
-    },
-    {
-      type: "ul",
-      items: [
-        "The Lagna (ascendant) — the zodiac sign rising on the eastern horizon at birth. It becomes the 1st house and sets the order of all twelve houses.",
-        "The twelve houses (bhavas) — each one rules a part of life, from self and wealth to marriage, career and spirituality.",
-        "The nine grahas — Sun, Moon, Mars, Mercury, Jupiter, Venus, Saturn, Rahu and Ketu — each placed in a sign and a house.",
-        "Your Rashi (Moon sign) and Nakshatra — the sign and lunar mansion where the Moon sat, which drive the dasha system and much of daily horoscope reading.",
-        "The Vimshottari dasha — a 120-year timeline of planetary periods that shows which planet's themes are active in each phase of life.",
-        "Divisional charts such as the Navamsa (D9), used for marriage and deeper strength of planets.",
-      ],
-    },
-    {
-      type: "p",
-      text: "If you do not have a chart yet, you can make one in seconds with the [free AI kundli](/kundli) tool. Our step-by-step [guide to making a free AI kundli online](/blog/free-ai-kundli-online) covers the inputs and what to double-check.",
-    },
-
-    { type: "h2", text: "How to read your kundli in five steps" },
-    { type: "h3", text: "1. Start with the Lagna" },
-    {
-      type: "p",
-      text: "In the North Indian chart the top-centre diamond is always the 1st house, and the number written in it is the Lagna sign (1 = Aries/Mesha, 2 = Taurus/Vrishabha, and so on). The Lagna describes your body, temperament and the lens through which you meet the world. Its ruling planet, the Lagna lord, is one of the most important planets in the whole chart: where it sits shows where your life energy naturally flows.",
-    },
-    { type: "h3", text: "2. Read the houses counter-clockwise" },
-    {
-      type: "p",
-      text: "From the 1st house, count counter-clockwise through the remaining eleven. A quick reference:",
+      text: "Poori kundli ek saath padhne ki koshish hi sabse badi galti hai. Anubhavi jyotishi ek sawaal lete hain aur usi ke chaar layer padhte hain. Yahi chaar layer neeche hain, aur baaki poori guide inhi par chalti hai:",
     },
     {
       type: "table",
-      head: ["House", "Main themes"],
+      head: ["Layer", "Kya dekhna hai", "Kya pata chalta hai"],
       rows: [
-        ["1st (Lagna)", "Self, body, personality"],
-        ["2nd", "Wealth, family, speech, food"],
-        ["3rd", "Courage, siblings, communication, short travel"],
-        ["4th", "Mother, home, property, inner peace"],
-        ["5th", "Intelligence, children, romance, past merit"],
-        ["6th", "Health issues, debts, enemies, daily work"],
-        ["7th", "Marriage, partnerships, business deals"],
-        ["8th", "Longevity, sudden change, secrets, research"],
-        ["9th", "Luck, father, dharma, higher learning"],
-        ["10th", "Career, status, public reputation"],
-        ["11th", "Income, gains, friends, wishes fulfilled"],
-        ["12th", "Expenses, foreign lands, sleep, moksha"],
+        [
+          "1. Bhav (house)",
+          "Sawaal ka ghar, aur usme baithe grah",
+          "Vishay ka maidan — wahan bheed hai, khaali hai, ya shubh grah hain",
+        ],
+        [
+          "2. Bhav ka swami (lord)",
+          "Us ghar ka malik grah kis rashi aur kis ghar mein baitha hai",
+          "Vishay ki urja kahan ja rahi hai — yeh sabse zyada kaam ki jankari hai",
+        ],
+        [
+          "3. Karaka grah",
+          "Vishay ka natural significator (shaadi ke liye Shukra, career ke liye Surya aur Shani)",
+          "Vishay ki quality aur style",
+        ],
+        [
+          "4. Dasha",
+          "Chal rahi mahadasha aur antardasha ka lord",
+          "Timing — upar ki teen cheezein abhi active hain ya nahi",
+        ],
       ],
     },
-    { type: "h3", text: "3. Place the planets" },
     {
       type: "p",
-      text: "Each graha brings its own nature into the house it occupies. Jupiter expands and protects, Saturn delays and disciplines, Mars energises and can cause conflict, Venus brings comfort and relationships, Mercury sharpens thinking and trade, the Sun gives authority, the Moon shapes the mind and emotions, and Rahu and Ketu create obsession and detachment along their axis. A planet's sign matters too: exalted or in its own sign it works strongly, debilitated it struggles unless other factors help.",
-    },
-    { type: "h3", text: "4. Look at the house that answers your question" },
-    {
-      type: "p",
-      text: "Do not try to read the whole chart at once. For a marriage question, look at the 7th house, its lord and Venus (or Jupiter for women in traditional readings), then check the Navamsa. For career, study the 10th house, its lord, the Sun and Saturn. For money, combine the 2nd and 11th houses. This focused method is exactly how experienced astrologers work.",
-    },
-    { type: "h3", text: "5. Add timing with the dasha" },
-    {
-      type: "p",
-      text: 'A promise in the chart shows up when the right dasha runs. If you are in Venus mahadasha and Venus rules your 7th house, relationship themes are likely to be active. Your current mahadasha and antardasha tell you which parts of the chart are "switched on" right now.',
+      text: "Is order ka ek faayda hai jo turant dikhta hai: aap kabhi bhi ek grah ko akela dekh kar faisla nahi karte. Layer 2 lagbhag hamesha layer 1 ko palat deta hai. Khaali 10th house ka matlab 'career nahi' nahi hota — agar 10th ka swami kisi majboot ghar mein baitha hai, to career line saaf ho sakti hai.",
     },
 
-    { type: "h2", text: "What an AI kundli reader does" },
+    { type: "h2", text: "Step 1: Lagna aur Lagna lord — poori chart ka lens" },
     {
       type: "p",
-      text: "Reading all of this by hand takes years of practice. An AI kundli reader does the cross-referencing for you. On AstroJanta the process has two separate layers:",
+      text: "North Indian chart mein upar beech wala diamond hamesha 1st house hota hai, aur usmein likha number aapki Lagna rashi hai (1 = Mesh, 2 = Vrishabh, aur aage isi kram mein 12 = Meen). Lagna sharir, swabhav aur zindagi ki disha dikhata hai. Us Lagna rashi ka swami grah — Lagna lord — poori chart ka sabse zaroori grah hai: woh jis ghar mein baitha hai, wahan aapki urja sabse zyada lagti hai.",
+    },
+    {
+      type: "p",
+      text: "Do chhoti practical baatein. Pehli: North Indian chart mein ghar apni jagah par tike rehte hain aur rashi ke number ghoomte hain; South Indian chart mein rashi apni jagah par tiki rehti hain aur Lagna ko 'As' ya ek tirchi lakeer se mark kiya jaata hai. Isliye ek hi kundli ki do tasveerein bilkul alag dikh sakti hain — data wahi hota hai. Doosri: North Indian chart mein ghar anti-clockwise ginte hain (1st ke baad neeche-daayein wala 2nd), aur South Indian mein clockwise. Ginti ulti ho jaaye to poora reading ulta ho jaata hai, isliye chart khol kar pehle 7th house dhoondhein aur confirm karein ki woh 1st ke theek saamne hai.",
+    },
+
+    { type: "h2", text: "Step 2: Sawaal ke hisaab se ek hi bhav chunein" },
+    {
+      type: "p",
+      text: "Har sawaal ka apna ghar, apna swami aur apna karaka hota hai. Neeche sabse zyada poochhe jaane wale sawaalon ka router hai — isme se sirf apni line uthayein aur baaki chart ko abhi chhod dein:",
+    },
+    {
+      type: "table",
+      head: ["Sawaal", "Mukhya bhav", "Saath mein dekhein", "Karaka grah"],
+      rows: [
+        ["Naukri aur career", "10th", "6th (daily kaam), 11th (gains)", "Surya, Shani"],
+        [
+          "Shaadi aur jeevansaathi",
+          "7th",
+          "2nd (parivaar), Navamsa (D9)",
+          "Shukra; parampara mein stree kundli ke liye Guru",
+        ],
+        ["Paisa aur bachat", "2nd aur 11th", "9th (bhagya), 12th (kharch)", "Guru, Shukra"],
+        ["Padhai aur exam", "5th", "9th (higher study), 4th (school)", "Budh, Guru"],
+        ["Property aur ghar", "4th", "12th (investment, bahar), 11th", "Mangal, Shukra"],
+        ["Videsh ya shifting", "12th", "9th (lambi yatra), 3rd (chhoti yatra)", "Rahu, Chandra"],
+        ["Sehat ki pravritti", "6th", "1st (sharir), 8th (lambi bimari)", "Surya, Mangal, Shani"],
+        ["Bhai-behan aur himmat", "3rd", "11th", "Mangal"],
+      ],
+    },
+    {
+      type: "p",
+      text: "Ek hi line par tike rehne ka faayda yeh hai ki jawab specific nikalta hai. Jab log shikayat karte hain ki 'kundli padhi par kuch samajh nahi aaya', to lagbhag hamesha wajah yeh hoti hai ki unhone ek saath baarah ghar padhne ki koshish ki thi.",
+    },
+
+    { type: "h2", text: "Step 3: Us bhav ke grah aur unki dignity dekhein" },
+    {
+      type: "p",
+      text: "Ab us ghar mein baithe grah dekhein. Har graha apna swabhav us ghar mein le aata hai: Guru badhata aur bachata hai, Shani der karata aur anushasan deta hai, Mangal urja deta hai aur takraar bhi, Shukra aaram aur rishte, Budh soch aur vyapar, Surya adhikar, Chandra mann, aur Rahu-Ketu apne axis par obsession aur viraag.",
+    },
+    {
+      type: "p",
+      text: "Lekin grah ka naam aadha sach hai. Doosra aadha uski dignity hai — woh kis rashi mein baitha hai. Yeh reference table beginners ke paas aksar nahi hoti, isliye poori de rahe hain:",
+    },
+    {
+      type: "table",
+      head: ["Graha", "Apni rashi (swa-rashi)", "Uchch (exalted)", "Neech (debilitated)"],
+      rows: [
+        ["Surya", "Simha", "Mesh", "Tula"],
+        ["Chandra", "Kark", "Vrishabh", "Vrishchik"],
+        ["Mangal", "Mesh, Vrishchik", "Makar", "Kark"],
+        ["Budh", "Mithun, Kanya", "Kanya", "Meen"],
+        ["Guru", "Dhanu, Meen", "Kark", "Makar"],
+        ["Shukra", "Vrishabh, Tula", "Meen", "Kanya"],
+        ["Shani", "Makar, Kumbh", "Tula", "Mesh"],
+      ],
+    },
+    {
+      type: "p",
+      text: "Rahu aur Ketu ki apni rashi nahi hoti; woh apne sign ke swami aur apne saath baithe grahon jaisa phal dete hain, isliye unhe is table mein nahi rakha gaya (alag-alag paramparayein Rahu ko Vrishabh ya Mithun mein uchch maanti hain, aur ek mat nahi hai).",
+    },
+    {
+      type: "p",
+      text: "Do aur cheezein grah ki taakat badalti hain. Ast (combust): koi grah Surya ke bahut paas ho to uska bal kam maana jaata hai. Vakri (retrograde): chart mein grah ke aage R likha hota hai; yeh koi dosh nahi hai, aur kai classical texts vakri grah ko balwaan maante hain. Dono cheezein aapki Astrojanta kundli ki planet table mein saaf likhi hoti hain.",
+    },
+
+    { type: "h2", text: "Step 4: Drishti (aspects) jodein" },
+    {
+      type: "p",
+      text: "Ghar khaali ho tab bhi woh akela nahi hota — doosre gharon se grah use dekh rahe hote hain. Saadharan niyam yeh hai ki har grah apne ghar se saatvein ghar ko dekhta hai. Teen grah iske alawa bhi dekhte hain: Mangal apne se 4th aur 8th ko, Guru 5th aur 9th ko, aur Shani 3rd aur 10th ko.",
+    },
+    {
+      type: "p",
+      text: "Practically iska matlab yeh hai: khaali 7th house par Guru ki drishti ho to shaadi ka ghar support mein hai; khaali 10th par Shani ki drishti ho to career mein mehnat aur dheemi par pakki tarakki ka pattern padha jaata hai. Drishti dekhe bina khaali ghar ko 'kuch nahi hai' samajh lena beginners ki sabse aam galti hai.",
+    },
+
+    { type: "h2", text: "Step 5: Dasha se timing jodein" },
+    {
+      type: "p",
+      text: "Upar ki chaar cheezein batati hain ki chart mein kya likha hai. Dasha batati hai ki woh kab active hoga. Agar aap Shukra ki mahadasha mein hain aur Shukra aapke 7th house ka swami hai, to rishton wale vishay abhi 'on' hain. Dasha kaise nikalti hai, dasha balance kya hota hai aur antardasha ki length kaise ginte hain — yeh poora hisaab [Vimshottari mahadasha kaise nikalein](/blog/vimshottari-mahadasha) mein hai, aur aapki chal rahi dasha aapki [free kundli](/kundli) ki timeline mein seedhi dikh jaati hai.",
+    },
+
+    { type: "h2", text: "Ek poora example: sample kundli ko shuru se aakhir tak padhna" },
+    {
+      type: "p",
+      text: "Ab in paanch steps ko ek chart par chalaate hain. Neeche ka chart padhai ke liye banaya gaya ek sample hai, kisi asli vyakti ka nahi. Aap apni kundli saamne rakh kar har step par apne grah daal sakte hain.",
+    },
+    {
+      type: "table",
+      head: ["Graha / point", "Rashi", "Bhav (Lagna se)"],
+      rows: [
+        ["Lagna", "Vrishchik", "1"],
+        ["Mangal (Lagna lord)", "Simha", "10"],
+        ["Surya", "Kanya", "11"],
+        ["Chandra (Hasta nakshatra)", "Kanya", "11"],
+        ["Budh", "Tula", "12"],
+        ["Shukra", "Tula (swa-rashi)", "12"],
+        ["Guru", "Mithun", "8"],
+        ["Shani", "Makar (swa-rashi)", "3"],
+        ["Rahu", "Vrishabh", "7"],
+        ["Ketu", "Vrishchik", "1"],
+      ],
+    },
+    { type: "h3", text: "Pehle Lagna" },
+    {
+      type: "p",
+      text: "Lagna Vrishchik hai, to Lagna lord Mangal hua. Vrishchik ke hisaab se ghar is kram mein baithte hain: 1 Vrishchik, 2 Dhanu, 3 Makar, 4 Kumbh, 5 Meen, 6 Mesh, 7 Vrishabh, 8 Mithun, 9 Kark, 10 Simha, 11 Kanya, 12 Tula. Yeh ek baar likh lena poori reading aasaan kar deta hai, kyunki ab har grah ka ghar seedha pata chal jaata hai.",
+    },
+    {
+      type: "p",
+      text: "Mangal — Lagna lord — khud 10th house mein baitha hai, Simha rashi mein, jo uska mitra sign hai. Lagna lord ka 10th mein hona classically ek mazboot yog maana jaata hai: aadmi apni pehchaan kaam se banata hai. Mangal apne ghar se 4th drishti se 1st house ko bhi dekh raha hai, yani career ki urja wapas vyaktitva par bhi lagti hai.",
+    },
+    { type: "h3", text: "Sawaal: career kaisa rahega?" },
+    {
+      type: "p",
+      text: "Router table ke hisaab se 10th house lenge, uska swami, aur karaka Surya aur Shani. Chaar layer:",
     },
     {
       type: "ul",
       items: [
-        "Calculation — an astronomical ephemeris computes exact sidereal planet positions using the Lahiri ayanamsa, then builds your Lagna, houses, Nakshatra, Navamsa and Vimshottari dasha. Nothing here is guessed by AI.",
-        "Interpretation — the [AI astrologer](/ai-astrologer) reads that calculated chart and answers your questions in plain language, pointing to the houses, planets and dasha its answer is based on.",
+        "Bhav: 10th house Simha hai aur usme Mangal baitha hai — ek hi grah, aur woh bhi Lagna lord. Yani career ka maidan khaali nahi hai aur usme vyakti khud khada hai.",
+        "Swami: 10th ka swami Surya hai, aur woh 11th house (Kanya) mein Chandra ke saath hai. Career ka lord gains aur network ke ghar mein — paisa aur pehchaan kaam ke zariye aur logon ke group ke zariye aati hai. Target-based kaam, bade sangathan, ya team lead karna is pattern mein fit baithta hai.",
+        "Karaka: Surya 11th mein hai (theek), aur Shani apni rashi Makar mein 3rd house mein hai. Shani swa-rashi mein hona uske bal ko theek rakhta hai, aur 3rd house mehnat, baar-baar koshish aur communication ka ghar hai. Shani apne ghar se 10th drishti se 12th house ko dekh raha hai, 10th ko nahi — yani is chart mein career par Shani ka seedha dabaav nahi hai.",
+        "Dasha: Chandra Hasta nakshatra mein hai, aur Hasta ka swami Chandra hai, isliye janm Chandra mahadasha mein hua. Maan lijiye janm ke samay Chandra dasha ka balance 3 saal 3 mahine tha (yeh hisaab [mahadasha guide](/blog/vimshottari-mahadasha) mein poora kiya gaya hai). Tab kram aisa banta hai — Chandra 3 saal tak, Mangal 3 se 10, Rahu 10 se 28, Guru 28 se 44, Shani 44 se 63.",
       ],
     },
     {
       type: "p",
-      text: 'This split matters. A general chatbot asked to "read my kundli" may invent planet positions; a proper kundli analysis AI only interprets numbers that were actually calculated. You can ask follow-ups like "Why is my 10th house strong?", "When does my Saturn period end?" or "Mera shaadi ka yog kab hai?" and get answers grounded in your own chart. If you have one specific question rather than a whole chart to go through, our guide to [asking an astrologer one free question](/blog/ask-astrologer-free) shows how to phrase it.',
+      text: "Ab in chaaron ko ek saath padhein. Chart kehti hai: career ki line saaf hai, apni mehnat se banti hai, aur uska phal 11th house se — income, network aur bade group — aata hai. 10 se 28 saal ki Rahu mahadasha (Rahu 7th house mein) aksar padhai ke baad career ki shuruaat, partnership aur bahar ki duniya se judne wala daur padhi jaati hai. 28 saal ke baad Guru ki dasha chalti hai, aur yahin ek zaroori baat aati hai.",
     },
-
-    { type: "h2", text: "How to read your kundli online free with AstroJanta" },
-    {
-      type: "ul",
-      items: [
-        "Open the [free kundli](/kundli) page and enter your date, time and place of birth. Guests get 1 free Kundli per day with no sign-up.",
-        "Review the basics: Lagna, Rashi, Nakshatra, the D1 and D9 charts, the planet table, Manglik and Sade Sati status, and your dasha timeline.",
-        "Create a free account to unlock the [AI astrologer chat](/ai-astrologer) and save your chart.",
-        "Ask one clear question at a time — career, marriage, money, health tendencies, or the effect of your current dasha.",
-        "Use the answers as a guide for reflection, not as a fixed fate. For major decisions, combine them with practical advice.",
-      ],
-    },
-
-    { type: "h2", text: "Common mistakes when reading a kundli" },
-    {
-      type: "ul",
-      items: [
-        "Using a wrong birth time. The Lagna changes about every two hours, so a small error can move every planet into a different house.",
-        "Mixing Western and Vedic signs. Your Vedic Rashi is often one sign behind your Western sun sign because of the ayanamsa.",
-        'Judging a planet in isolation. A "bad" planet can be well supported by its sign, aspects and the dasha it runs in.',
-        "Fearing single yogas. Manglik dosha or Sade Sati are common and have many cancellations; read the whole picture.",
-        "Ignoring timing. Without the dasha, you know what the chart promises but not when.",
-      ],
-    },
-
-    { type: "h2", text: "Kundli reading in Hindi (kundli kaise padhe)" },
+    { type: "h3", text: "Woh jagah jahan log reading galat kar dete hain" },
     {
       type: "p",
-      text: "Sabse pehle Lagna dekhiye — chart ke upar beech wale khaane mein jo number likha hai, wahi aapka Lagna hai. Phir apne sawal ke hisaab se ghar chuniye: shaadi ke liye saatvan (7th), naukri ke liye dasvan (10th), paise ke liye doosra aur gyarahvan (2nd, 11th). Us ghar mein baithe grah aur uske swami grah ko dekhiye, aur aakhir mein apni chal rahi mahadasha check kijiye. AstroJanta ka AI astrologer yahi sab Hindi ya Hinglish mein samjha deta hai.",
+      text: "Zyaadatar log 'Guru ki mahadasha' sunte hi maan lete hain ki sunehra daur aa gaya. Is chart mein Guru 8th house mein hai. Guru yahan 2nd aur 5th ka swami hai, to vishay paise aur creativity se jude rahenge, par 8th house ka rang alag hai: research, bima aur loan, doosron ka paisa, achanak badlav. Yani 28 se 44 ka daur is chart mein 'automatic luck' nahi, balki gehraai aur karvat wala daur padha jaayega. Yahi wajah hai ki dasha ka naam kabhi akela nahi padha jaata — pehle dekhein ki woh grah kis ghar mein, kis rashi mein aur kaunse gharon ka swami hai.",
+    },
+    {
+      type: "p",
+      text: "Isi chart mein ek doosra sawaal lein — shaadi. 7th house Vrishabh hai aur usme Rahu baitha hai; 7th ka swami Shukra apni rashi Tula mein hai, par 12th house mein. Padhne ka tarika yahi rehta hai: 7th mein Rahu rishte mein kuch alag ya apne daayre se bahar ka connection suggest karta hai, Shukra swa-rashi mein hona uski quality achhi rakhta hai, aur 12th mein hona door, videsh ya ekaant se jude theme deta hai. Kis daur mein — yeh dasha batayegi. Is poore vishay par alag se padhna ho to [kundli se shaadi ki umar](/blog/kundli-se-shaadi-ki-umar) mein 7th house, Navamsa aur dasha ko saath padhne ka method hai.",
+    },
+    {
+      type: "p",
+      text: "Dhyaan dein ki upar ke poore example mein kahin bhi ek fix bhavishyavani nahi ki gayi. Chart pravritti aur daur dikhati hai; event aapke faislon, mehnat aur haalaat se banta hai.",
+    },
+
+    { type: "h2", text: "Padhte waqt hone wali 6 galtiyan" },
+    {
+      type: "ul",
+      items: [
+        "Ghar ulte ginna. North Indian chart mein anti-clockwise, South Indian mein clockwise. Confirm karne ka sabse aasaan tarika: 7th house hamesha 1st ke theek saamne hota hai.",
+        "Bhav ka swami chhod dena. Beginners grah dekh lete hain aur lord bhool jaate hain, jabki lord hi sabse zyada batata hai.",
+        "Khaali ghar ko 'kuch nahi' maan lena. Drishti aur lord ke bina khaali ghar ka faisla nahi hota.",
+        "Dasha ka naam sun kar nateeja nikaal lena — 'Shani matlab bura, Guru matlab achha'. Upar ke example mein Guru 8th mein tha.",
+        "Vedic aur Western rashi mila dena. Ayanamsa ki wajah se aapki Vedic rashi aksar Western sun sign se ek sign peeche hoti hai; detail [rashi kaise pata kare](/blog/rashi-kaise-pata-kare) mein hai.",
+        "Ek yog se dar jaana. Manglik ya Sade Sati jaise flags bahut aam hain aur unke apne cancellation rules hain — [Manglik dosha](/blog/manglik-dosha-meaning) aur [Shani Sade Sati](/blog/shani-sade-sati-2026) guides mein poora sandarbh hai.",
+      ],
+    },
+
+    { type: "h2", text: "AI kundli reader is order ko kaise chalaata hai" },
+    {
+      type: "p",
+      text: "Haath se yeh chaar layer har sawaal par chalana seekhne mein samay lagta hai. Astrojanta ka AI kundli reader yahi cross-referencing aapke liye karta hai, aur uska kaam do saaf hisson mein banta hai: ephemeris se chart ka ganit (Lagna, bhav, nakshatra, Navamsa, dasha) — jisme AI ka koi haath nahi — aur phir [AI astrologer](/ai-astrologer) us calculated chart ko padh kar jawab deta hai, yeh bataate hue ki woh kaunsa ghar, lord ya dasha dekh raha hai.",
+    },
+    {
+      type: "p",
+      text: 'Sabse achhe jawab tab aate hain jab aap sawaal isi reading order mein poochhein, jaise: "Mere 10th house ka swami kahan hai aur woh kis ghar ka bhi swami hai?" ya "Meri chal rahi antardasha ka lord mere 7th se kaise juda hai?" Ek hi specific sawaal poochhna ho to [ek free sawaal kaise poochhein](/blog/ask-astrologer-free) mein phrasing ke examples hain, aur AI kitna sahi hota hai yeh [AI astrologer guide](/blog/ai-astrologer-free-hindi) mein imaandari se likha hai.',
+    },
+
+    { type: "h2", text: "Hindi mein chhota summary (kundli kaise padhe)" },
+    {
+      type: "p",
+      text: "Chaar layer yaad rakhiye. Pehla: apne sawaal ka ghar chuniye — shaadi ke liye saatvan, naukri ke liye dasvan, paise ke liye doosra aur gyarahvan. Doosra: us ghar ke swami grah ko dhoondhiye aur dekhiye woh kis ghar mein baitha hai; yahi sabse badi jankari deta hai. Teesra: us vishay ka karaka grah dekhiye aur uski rashi se taakat samajhiye. Chautha: apni chal rahi mahadasha aur antardasha dekhiye, kyunki wahi batati hai ki yeh baat abhi chalu hai ya nahi. Isi kram mein chaliye, ek baar mein ek sawaal.",
+    },
+
+    { type: "h2", text: "Bottom line" },
+    {
+      type: "p",
+      text: "Kundli padhna yaad karne ka kaam nahi, kram ka kaam hai: bhav, uska swami, karaka, phir dasha — ek sawaal par ek baar. Upar ke sample chart mein isi kram se career ki line, uska phal dene wala ghar, aur Guru ki dasha ka asli rang nikal aaya, bina kisi bhavishyavani ke. Apni chart par chalaane ke liye [free kundli](/kundli) banayein, dasha ka hisaab [mahadasha guide](/blog/vimshottari-mahadasha) se samjhein, aur jahan atkein wahan [AI astrologer](/ai-astrologer) se usi reading order mein sawaal poochhein.",
     },
   ],
   faqs: [
     {
-      q: "Is a kundalini reader the same as a kundli reader?",
-      a: "No. Kundli (or kundali) is a Vedic birth chart calculated from your birth date, time and place. Kundalini is a yoga concept about spiritual energy and is not read from a chart. Most people searching for a kundalini reader AI actually want their kundli read.",
+      q: "Kundli padhne ki shuruaat kahan se karein?",
+      a: "Apne sawaal se, poori chart se nahi. Pehle sawaal ka ghar chunein (shaadi ke liye 7th, career ke liye 10th), phir us ghar ka swami kahan baitha hai yeh dekhein, phir vishay ka karaka grah, aur sabse aakhir mein chal rahi mahadasha aur antardasha. Ek baar mein ek sawaal.",
     },
     {
-      q: "Can AI read my kundli accurately?",
-      a: "AI can interpret a chart well if the chart itself is calculated correctly. AstroJanta computes planet positions with an astronomical ephemeris and the Lahiri ayanamsa, and the AI only explains that data, so accuracy depends mainly on your birth time being correct.",
+      q: "Bhav zyada zaroori hai ya bhav ka swami?",
+      a: "Dono, par swami aksar zyada batata hai. Khaali ghar ka matlab 'kuch nahi' nahi hota — agar us ghar ka swami kisi mazboot ghar mein baitha hai ya us par Guru ki drishti hai, to woh vishay chalta hai. Isliye grah dekhne ke baad lord dhoondhna kabhi na chhodein.",
     },
     {
-      q: "How can I read my kundli online for free?",
-      a: "Enter your birth details on the free kundli page to get your Lagna, houses, planets, Navamsa and dasha. Guests get 1 free Kundli per day; a free account adds the AI astrologer chat so you can ask questions about the chart.",
+      q: "North Indian aur South Indian kundli mein kya fark hai?",
+      a: "Sirf dikhne ka. North Indian chart mein ghar apni jagah tike rehte hain aur rashi ke number ghoomte hain, aur ginti anti-clockwise hoti hai. South Indian chart mein rashi apni jagah tiki rehti hain, Lagna ko mark kiya jaata hai, aur ginti clockwise hoti hai. Data dono mein ek hi hota hai.",
     },
     {
-      q: "Which house should I check for marriage and career?",
-      a: "The 7th house, its lord and Venus are the main factors for marriage, supported by the Navamsa (D9). The 10th house, its lord, the Sun and Saturn describe career. Always check the current dasha for timing.",
+      q: "Khaali ghar ko kaise padhein?",
+      a: "Teen cheezein dekhein: us ghar par kis rashi hai, us rashi ka swami kahan baitha hai, aur us ghar par kaunsi drishti pad rahi hai. Har grah apne se 7th ghar ko dekhta hai; Mangal 4th aur 8th ko bhi, Guru 5th aur 9th ko, Shani 3rd aur 10th ko.",
     },
     {
-      q: "Can the AI kundli reader answer in Hindi?",
-      a: "Yes. You can ask questions in Hindi, Hinglish or English and the AI astrologer replies in the same language, using Hindi sign names where helpful.",
+      q: "Grah uchch ya neech hone ka matlab kya hota hai?",
+      a: "Uchch (exalted) rashi mein grah apna phal khul kar deta hai, neech (debilitated) mein use sahara chahiye hota hai. Surya Mesh mein uchch aur Tula mein neech, Chandra Vrishabh mein uchch aur Vrishchik mein neech, Mangal Makar mein uchch aur Kark mein neech, Budh Kanya mein uchch aur Meen mein neech, Guru Kark mein uchch aur Makar mein neech, Shukra Meen mein uchch aur Kanya mein neech, Shani Tula mein uchch aur Mesh mein neech. Neech hona akela faisla nahi hai; ghar, lord aur dasha saath padhein.",
     },
     {
-      q: "What if I don't know my exact birth time?",
-      a: "Your Moon sign, Nakshatra and planetary signs are usually still correct, but the Lagna and house placements may be off. Treat house-based readings as uncertain until you find a reliable birth time.",
+      q: "Chart mein grah ke aage R likha ho to kya matlab hai?",
+      a: "R ka matlab hai ki janm ke samay woh grah vakri (retrograde) tha. Yeh bahut aam hai aur koi dosh nahi. Kai classical texts vakri grah ko balwaan maante hain; uska phal uske ghar, rashi aur jin gharon ka woh swami hai, usi se padha jaata hai.",
+    },
+    {
+      q: "Ek ghar mein teen-chaar grah ek saath hon to kaise padhein?",
+      a: "Pehle dekhein ki woh grah aapas mein mitra hain ya shatru, aur unme se kaunsa us rashi mein sabse behtar dignity mein hai. Phir dekhein ki unme se kitne shubh gharon ke swami hain. Bheed wala ghar us vishay ko zindagi mein bada bana deta hai — zaroori nahi ki achha ya bura; bas vyast.",
+    },
+    {
+      q: "Kundalini reader aur kundli reader ek hi cheez hai?",
+      a: "Nahi. Kundli (ya kundali) aapki janam tarikh, samay aur jagah se bani Vedic chart hai. Kundalini yoga ka ek alag vishay hai — reedh ke mool mein soyi hui shakti — aur woh chart se padhi nahi jaati. Jo log 'kundalini reader AI' search karte hain, unme se zyadatar ko asal mein kundli padhwani hoti hai.",
+    },
+    {
+      q: "Janm samay pata na ho to kitna padha ja sakta hai?",
+      a: "Chandra rashi, nakshatra aur grahon ki rashi aam taur par theek rahti hain, par Lagna aur ghar badal jaate hain. Yani is guide ka layer 3 (karaka ki dignity) kaam karega, par layer 1 aur 2 (bhav aur bhav ka swami) bharosemand nahi honge. Pehle janm samay confirm karein, phir ghar wali reading karein.",
     },
   ],
 };
@@ -889,6 +1003,10 @@ const kundliMilanOnlineFree: Post = {
       type: "p",
       text: "Milan theek lage aur shaadi ki tareekh chunni ho, to [vivah muhurat 2027](/blog/vivah-muhurat-2027) mein mahine-wise shubh tarikhein hain, aur [January 2027 shaadi muhurat](/blog/january-2027-shaadi-muhurat) mein January ki 8 tarikhein (jin par Drik Panchang aur GaneshaSpeaks dono sehmat hain) alag se di gayi hain.",
     },
+    {
+      type: "p",
+      text: "Aur agar abhi rishta hi nahi aaya hai, to milan ka sawaal baad ka hai — pehle ka sawaal yeh hai ki aapki apni kundli mein shaadi ka daur kab khulta hai. Uske liye 7th house, Shukra-Guru, Navamsa aur dasha ko ek worksheet par rakhkar window nikaali jaati hai; poora tarika [kundli se shaadi ki umar](/blog/kundli-se-shaadi-ki-umar) mein hai.",
+    },
   ],
   faqs: [
     {
@@ -1166,6 +1284,10 @@ const manglikDoshaMeaning: Post = {
     {
       type: "p",
       text: "Here is the honest version. The chart does not change: Mars stays in the same house and sign for life, and no classical rule says a dosha expires on a birthday. What many astrologers do accept is that the same temperament is handled better by a person of 30 than by one of 21 — more self-knowledge, more patience, more willingness to apologise. Some families are also simply more relaxed about matching after that age. So treat 28 as a softening factor to weigh alongside the cancellation rules, not as an automatic cancellation and certainly not as a reason to delay or hurry a marriage. You will also hear 18, 21 and 36 quoted for the same belief, which tells you how firm the number really is.",
+    },
+    {
+      type: "p",
+      text: 'If the real question behind "does it end at 28?" is "when will the marriage happen?", that is a timing question and Mars is not where it is answered. Timing comes from the 7th house and its lord, Venus and Jupiter, the Navamsa and the running dasha, read together as a window rather than an age. The worksheet for that is in [kundli se shaadi ki umar](/blog/kundli-se-shaadi-ki-umar).',
     },
 
     { type: "h2", text: "Astrojanta ka Manglik calculator kya check karta hai (honestly)" },
@@ -1964,6 +2086,10 @@ const shaniSadeSati2026: Post = {
       type: "p",
       text: 'Sade Sati depends only on your natal Moon sign, but how it feels depends on your whole chart. On Astrojanta you can: (1) create your [free Vedic kundli](/kundli) with date, time and place of birth; (2) see your Moon sign, nakshatra, Saturn\'s natal position and your running Vimshottari dasha; and (3) ask the [AI astrologer](/ai-astrologer) in Hindi or English, for example "Meri Sade Sati kab khatam hogi?" or "Shani dasha aur Sade Sati ek saath chal rahi hai, kya karun?". If you are planning marriage during Sade Sati, also check [kundli milan](/matching) and your [Manglik status](/manglik) — Sade Sati alone is not a reason to delay a shaadi.',
     },
+    {
+      type: "p",
+      text: "Saturn's own house and sign in your birth chart decide how heavy a Sade Sati feels, so it is worth reading that part of the chart yourself. The house-then-lord-then-karaka order is set out in [kundli kaise padhein](/blog/ai-kundli-reader), and if your Sade Sati worries are really about when a marriage will happen, [kundli se shaadi ki umar](/blog/kundli-se-shaadi-ki-umar) explains how timing is read from the 7th house and the dasha rather than from a transit.",
+    },
 
     { type: "h2", text: "Common Sade Sati myths" },
     {
@@ -1972,7 +2098,7 @@ const shaniSadeSati2026: Post = {
         "Myth: Sade Sati always brings bad luck. Fact: many people get promotions, marriage or property during Sade Sati; it brings responsibility, not only loss.",
         "Myth: your naam rashi decides Sade Sati. Fact: it is your Chandra rashi from the birth chart.",
         "Myth: you must do an expensive Shani puja. Fact: classical remedies are simple — discipline, mantra, daan and service.",
-        "Myth: Sade Sati and Shani mahadasha are the same. Fact: Sade Sati is a transit; the mahadasha is a 19-year Vimshottari period in your own chart.",
+        "Myth: Sade Sati and Shani mahadasha are the same. Fact: Sade Sati is a transit; the mahadasha is a 19-year Vimshottari period in your own chart. How that period is calculated, and how to find whether you are even in it, is in [Vimshottari mahadasha kaise nikalein](/blog/vimshottari-mahadasha).",
       ],
     },
     {
@@ -2067,6 +2193,10 @@ const rashifal2027: Post = {
     {
       type: "p",
       text: "In short, 2027 rewards patience and planning. The first half (Jupiter exalted) is better for starting things — shaadi, admission, a new job — and the second half (Saturn in Mesh, then retrograde) is better for finishing, consolidating and paying off debts. For a Hinglish rashi-by-rashi read with month-wise highlights, see our [saal 2027 ka poora overview](/blog/saal-2027-kaisa-rahega). Grahan ke samay aur sutak ke liye [Grahan 2027](/blog/grahan-2027) dekhein, aur shubh kaam ke liye [Mundan Muhurat 2027](/blog/mundan-muhurat-2027) bhi.",
+    },
+    {
+      type: "p",
+      text: "Ek baat yaad rakhiye jo rashifal padhte waqt aksar chhoot jaati hai: ek hi gochar do logon par alag asar daalta hai, kyunki unki chal rahi dasha alag hoti hai. Apni dasha khud nikaalni ho to [mahadasha kaise nikalein](/blog/vimshottari-mahadasha) mein poora hisaab hai, aur us dasha ke lord ko apni chart mein kaise padhein yeh [kundli kaise padhein](/blog/ai-kundli-reader) mein ek worked example ke saath diya gaya hai.",
     },
 
     { type: "h2", text: "Gochar 2027 dates in IST (Shani, Guru, Rahu–Ketu, Mangal)" },
@@ -2515,6 +2645,10 @@ const kaalSarpDosh: Post = {
       type: "p",
       text: 'A word on any "kaal sarp dosh calculator" online: the check itself is simple and mechanical, so any accurate chart will give the same result. What a calculator cannot do is judge severity. That depends on the Lagna, the strength of the Lagna lord, aspects from benefics like Jupiter, the running dasha, and much more. Be careful of tools or people who announce the dosh and immediately ask for an expensive puja.',
     },
+    {
+      type: "p",
+      text: "Those severity factors are exactly what you can check yourself, and they are easier to read in a fixed order: the house, then its lord, then the karaka, then the dasha. That order, with a worked example on a sample chart, is in [kundli kaise padhein](/blog/ai-kundli-reader).",
+    },
 
     { type: "h2", text: "Types of Kaal Sarp Dosh (12 prakar)" },
     {
@@ -2630,7 +2764,7 @@ const kaalSarpDosh: Post = {
     { type: "h2", text: "Does Kaal Sarp Dosh last for life?" },
     {
       type: "p",
-      text: "The pattern in your birth chart does not change, but astrologers who use it generally agree that its influence is not constant. It is said to be felt most during Rahu or Ketu mahadasha or antardasha, and during major Rahu–Ketu transits over natal planets. Several traditions also say its effects ease after a certain age — commonly cited as around 42 to 48 — although this varies between schools. Knowing your current dasha is therefore more useful than worrying about the yog in general. Your [free kundli](/kundli) shows your full Vimshottari dasha timeline, and you can find your Chandra rashi with the [Moon sign finder](/moon-sign).",
+      text: "The pattern in your birth chart does not change, but astrologers who use it generally agree that its influence is not constant. It is said to be felt most during Rahu or Ketu mahadasha or antardasha, and during major Rahu–Ketu transits over natal planets. Several traditions also say its effects ease after a certain age — commonly cited as around 42 to 48 — although this varies between schools. Knowing your current dasha is therefore more useful than worrying about the yog in general. Your [free kundli](/kundli) shows your full Vimshottari dasha timeline, and you can find your Chandra rashi with the [Moon sign finder](/moon-sign). If you want to work out when your Rahu or Ketu period actually starts and ends, [Vimshottari mahadasha kaise nikalein](/blog/vimshottari-mahadasha) walks through the dasha balance and the antardasha arithmetic step by step.",
     },
 
     { type: "h2", text: "The bottom line" },
@@ -2969,19 +3103,19 @@ const nadiDosha: Post = {
 
 const vimshottariMahadasha: Post = {
   slug: "vimshottari-mahadasha",
-  title: "Apni Mahadasha Kaise Dekhein: 9 Grah, 120 Saal",
-  h1: "Vimshottari Mahadasha – Mahadasha, Antardasha Kya Hai, 9 Grahon ke Saal, Order and How to Check Your Current Dasha",
+  title: "Mahadasha Kaise Nikalein: Dasha Balance Steps",
+  h1: "Vimshottari Mahadasha Kaise Nikalein – Dasha Balance, Antardasha Ki Length aur Apni Chal Rahi Dasha, Ek Worked Example Ke Saath",
   description:
-    "Apni mahadasha kaise dekhein: 9 grahon ke saal aur kram, dasha balance, aur kundli se abhi kaunsi dasha chal rahi hai. Shani aur Rahu ka matlab bhi seedha.",
+    "Apni mahadasha khud nikaalein: Chandra nakshatra se dasha balance, antardasha length ka formula, aur poora timeline banane ka worked example.",
   keyword: "mahadasha",
   published: "2026-11-08",
-  updated: "2026-12-02",
+  updated: "2026-12-10",
   intro:
-    "Mahadasha kisi ek graha ka lamba daur hota hai, aur Vimshottari system mein 9 grahon ke daur milkar 120 saal banate hain. Aapki abhi kaunsi mahadasha chal rahi hai, yeh janam ke samay Chandra ke nakshatra se tay hota hai. [Free kundli mein apni dasha dekhein](/kundli); neeche order, har graha ke saal aur antardasha ka tareeka samjhaya hai.",
+    "Yeh guide ek sawaal ka jawab hai: aapki apni mahadasha nikalti kaise hai. Vimshottari system mein 9 grahon ke daur milkar 120 saal banate hain, aur aapka pehla daur janam ke samay Chandra ke nakshatra se tay hota hai — par poora nahi milta, kyunki uska kuch hissa janam se pehle hi kat chuka hota hai. Neeche yahi hisaab step by step hai: dasha balance ka formula, antardasha ki length ka formula, ek poora worked example jisme janam se aaj tak ka timeline banaya gaya hai, aur yeh ki alag-alag apps alag dates kyun dikhate hain. [Free kundli](/kundli) yeh sab apne aap nikaal deti hai, par khud ginna aa jaaye to aap kisi bhi chart ko check kar sakte hain.",
   body: [
     {
       type: "p",
-      text: '"Meri Shani ki mahadasha chal rahi hai — kya sab kharab hoga?" "Rahu ki dasha kab khatam hogi?" Questions like these come up in almost every Indian family that looks at a kundli. Mahadasha is one of the most used — and most misunderstood — ideas in Vedic astrology. In this guide we explain, in plain language, what mahadasha, antardasha and pratyantardasha mean, how the 120-year Vimshottari system works, the standard order and length of each planet\'s period, how to find your own current dasha from your Moon nakshatra, and how to think calmly about the periods people worry about most: Shani, Rahu, Guru and Shukra. No fear, no gemstone upsell — just how the system works and how to read it sensibly.',
+      text: '"Meri Shani ki mahadasha chal rahi hai — kya sab kharab hoga?" "Rahu ki dasha kab khatam hogi?" Questions like these come up in almost every Indian family that looks at a kundli. Most guides answer the second half of that — what each planet\'s period means — and skip the part people actually get stuck on, which is the arithmetic. This guide does the arithmetic first: where the numbers come from, how the balance at birth is worked out, how long each antardasha runs, and how to build your own ladder of dates from your Moon nakshatra. The meaning of each period comes after that, in one table rather than nine sections, because the planet\'s condition in your chart matters far more than its name.',
     },
     {
       type: "p",
@@ -3038,38 +3172,133 @@ const vimshottariMahadasha: Post = {
       type: "p",
       text: "Because the full cycle is 120 years, nobody lives through all nine mahadashas from the start. Most people experience five to seven of them in a lifetime, and which ones depends entirely on where the sequence started at birth.",
     },
-    { type: "h3", text: "Antardasha ki length kaise nikalte hain" },
+    { type: "h2", text: "Step 1: Dasha balance — janam ke samay kitni dasha bachi thi" },
     {
       type: "p",
-      text: "Antardasha length follows one simple formula: (mahadasha years × antardasha lord's years) ÷ 120. For example, inside Saturn's 19-year mahadasha, the Saturn–Saturn antardasha lasts 19 × 19 ÷ 120 ≈ 3 years, while Saturn–Sun lasts 19 × 6 ÷ 120 ≈ 11.4 months. Inside Venus mahadasha, Venus–Venus is 20 × 20 ÷ 120 ≈ 3 years 4 months. That is why some antardashas feel long and others pass quickly.",
-    },
-    { type: "h2", text: "Dasha balance: birth ke samay kaunsi dasha chal rahi thi" },
-    {
-      type: "p",
-      text: 'Your first mahadasha is the lord of your Moon nakshatra — but you do not get its full length. Each nakshatra covers 13°20′ of the zodiac. If the Moon had already travelled through part of the nakshatra at birth, that same fraction of the first mahadasha is treated as already used up before you were born. What is left is called the dasha balance (dasha shesh), and it is usually printed on traditional janam patris as something like "Balance of Venus dasha: 12 years 4 months 9 days".',
+      text: 'Your first mahadasha is the lord of your Moon nakshatra — but you do not get its full length. Each nakshatra covers exactly 13°20′ of the zodiac, which is 800 minutes of arc. If the Moon had already travelled through part of that nakshatra at birth, the same fraction of the first mahadasha counts as used up before you were born. What is left is the dasha balance (dasha shesh), printed on traditional janam patris as something like "Balance of Venus dasha: 12 years 4 months 9 days".',
     },
     {
       type: "p",
-      text: "Example: suppose the Moon was in Rohini, ruled by the Moon, and had covered three-quarters of the nakshatra at birth. The Moon mahadasha is 10 years, so three-quarters (7.5 years) is counted as already passed and only about 2.5 years remain after birth. After that, Mars mahadasha (7 years) begins, then Rahu (18), then Jupiter (16), and so on in order.",
+      text: "The whole calculation is one line. Take how far the Moon still has to travel inside its nakshatra, divide that by the full 13°20′, and multiply by the lord's mahadasha years:",
     },
-    {
-      type: "p",
-      text: "This is also why the Moon's exact position matters. The Moon moves roughly 13° a day, so a two-hour error in birth time moves it about 1° — which can shift dasha dates by several months. For Ketu or Sun periods the effect is smaller in absolute terms; for Venus it is larger. If your birth time is approximate, treat dasha start and end dates as approximate too.",
-    },
-    { type: "h2", text: "Meri abhi kaunsi mahadasha chal rahi hai? (current mahadasha kaise dekhein)" },
     {
       type: "ul",
       items: [
-        "Step 1: Get your birth chart with an accurate date, time and place of birth. You can make a free one on Astrojanta's [kundli page](/kundli).",
-        "Step 2: Note your janma nakshatra (the Moon's nakshatra) and its lord. This tells you which mahadasha you were born in.",
-        "Step 3: Look at the dasha balance at birth, then add the following mahadashas in the fixed order using the years in the table above.",
-        "Step 4: Find which mahadasha today's date falls in, and inside it, which antardasha.",
-        "Step 5: Now read the dasha lord in your chart — its house, sign, dignity, the houses it rules, conjunctions and aspects. That is where the actual meaning comes from.",
+        "Dasha balance = (bachi hui doori inside the nakshatra ÷ 13°20′) × mahadasha years of that nakshatra's lord.",
+        "Convert degrees to minutes first — 13°20′ is 800 minutes — because the division becomes much easier.",
+        "The answer is in decimal years. Multiply the decimal part by 12 to get months, and the remainder by 30 to get days (the traditional rounding).",
+      ],
+    },
+    { type: "h3", text: "A fully worked dasha balance" },
+    {
+      type: "p",
+      text: "Suppose the Moon sits 9°00′ into Hasta — that is, 9 degrees into a nakshatra that is 13°20′ long. Hasta's lord is the Moon, whose mahadasha is 10 years. Work it through:",
+    },
+    {
+      type: "ul",
+      items: [
+        "Nakshatra length = 13°20′ = 800 minutes. Moon has covered 9°00′ = 540 minutes.",
+        "Remaining = 800 − 540 = 260 minutes.",
+        "Fraction remaining = 260 ÷ 800 = 0.325.",
+        "Dasha balance = 0.325 × 10 years = 3.25 years, i.e. 3 years 3 months.",
+        "So this person is born inside Chandra mahadasha with 3 years 3 months left. After that the fixed order takes over: Mangal 7 years, then Rahu 18, then Guru 16, then Shani 19, and so on.",
       ],
     },
     {
       type: "p",
-      text: "Doing steps 3 and 4 by hand is possible but tedious, and easy to get wrong by a year. Any good kundli software does it automatically, which brings us to what our own tool shows. Dasha mil jaaye to chart ko [kundli kaise padhein](/blog/ai-kundli-reader) guide se step by step samjhein.",
+      text: "Notice that the balance is a fraction of that planet's own period, not a fixed number of years. The same 0.325 fraction would leave 6.5 years of a Venus dasha (20 × 0.325) but only 1.95 years of a Sun dasha (6 × 0.325). That is why two people born on the same day, hours apart, can have dasha ladders that look nothing alike.",
+    },
+    {
+      type: "p",
+      text: "This is also why the Moon's exact position matters so much. The Moon moves roughly 13° a day — about one full nakshatra — so a two-hour error in birth time moves it about 1°, which is 7.5% of a nakshatra. On a 20-year Venus dasha that is a shift of roughly 18 months in every date that follows. If your birth time is approximate, treat every dasha start and end date as approximate too.",
+    },
+    { type: "h2", text: "Step 2: Antardasha ki length nikaalna" },
+    {
+      type: "p",
+      text: "Antardasha length follows one formula: (mahadasha years × antardasha lord's years) ÷ 120. Inside Saturn's 19-year mahadasha, Saturn–Saturn lasts 19 × 19 ÷ 120 ≈ 3 years, while Saturn–Sun lasts 19 × 6 ÷ 120 ≈ 11.4 months. Inside Venus mahadasha, Venus–Venus is 20 × 20 ÷ 120 ≈ 3 years 4 months.",
+    },
+    {
+      type: "p",
+      text: "Rather than make you run that sum nine times, here is the whole grid. Read down the column of the mahadasha you are in; each cell is how long that antardasha lasts, rounded to years and months. The nine cells in a column always add up to the full mahadasha.",
+    },
+    {
+      type: "table",
+      head: [
+        "Antardasha lord",
+        "In Ketu (7y)",
+        "In Shukra (20y)",
+        "In Surya (6y)",
+        "In Chandra (10y)",
+        "In Mangal (7y)",
+      ],
+      rows: [
+        ["Ketu (7)", "0y 4m 27d", "1y 2m", "0y 4m 6d", "0y 7m", "0y 4m 27d"],
+        ["Shukra (20)", "1y 2m", "3y 4m", "1y 0m", "1y 8m", "1y 2m"],
+        ["Surya (6)", "0y 4m 6d", "1y 0m", "0y 3m 18d", "0y 6m", "0y 4m 6d"],
+        ["Chandra (10)", "0y 7m", "1y 8m", "0y 6m", "0y 10m", "0y 7m"],
+        ["Mangal (7)", "0y 4m 27d", "1y 2m", "0y 4m 6d", "0y 7m", "0y 4m 27d"],
+        ["Rahu (18)", "1y 0m 18d", "3y 0m", "0y 10m 24d", "1y 6m", "1y 0m 18d"],
+        ["Guru (16)", "0y 11m 6d", "2y 8m", "0y 9m 18d", "1y 4m", "0y 11m 6d"],
+        ["Shani (19)", "1y 1m 9d", "3y 2m", "0y 11m 12d", "1y 7m", "1y 1m 9d"],
+        ["Budh (17)", "0y 11m 27d", "2y 10m", "0y 10m 6d", "1y 5m", "0y 11m 27d"],
+      ],
+    },
+    {
+      type: "table",
+      head: ["Antardasha lord", "In Rahu (18y)", "In Guru (16y)", "In Shani (19y)", "In Budh (17y)"],
+      rows: [
+        ["Ketu (7)", "1y 0m 18d", "0y 11m 6d", "1y 1m 9d", "0y 11m 27d"],
+        ["Shukra (20)", "3y 0m", "2y 8m", "3y 2m", "2y 10m"],
+        ["Surya (6)", "0y 10m 24d", "0y 9m 18d", "0y 11m 12d", "0y 10m 6d"],
+        ["Chandra (10)", "1y 6m", "1y 4m", "1y 7m", "1y 5m"],
+        ["Mangal (7)", "1y 0m 18d", "0y 11m 6d", "1y 1m 9d", "0y 11m 27d"],
+        ["Rahu (18)", "2y 8m 12d", "2y 4m 24d", "2y 10m 6d", "2y 6m 18d"],
+        ["Guru (16)", "2y 4m 24d", "2y 1m 18d", "2y 6m 12d", "2y 3m 6d"],
+        ["Shani (19)", "2y 10m 6d", "2y 6m 12d", "3y 0m 3d", "2y 8m 9d"],
+        ["Budh (17)", "2y 6m 18d", "2y 3m 6d", "2y 8m 9d", "2y 4m 27d"],
+      ],
+    },
+    {
+      type: "p",
+      text: "Two things fall out of this grid immediately. First, the antardasha order inside a mahadasha always starts with the mahadasha lord itself and then follows the same Ketu → Shukra → Surya → Chandra → Mangal → Rahu → Guru → Shani → Budh cycle, wrapping round — so Saturn mahadasha runs Shani–Shani, Shani–Budh, Shani–Ketu, Shani–Shukra, and so on. Second, the longest single sub-period anyone can have is Shukra–Shukra at 3 years 4 months, and the shortest is Surya–Surya at about 3 months 18 days.",
+    },
+    { type: "h2", text: "Step 3: Apna poora timeline banana (ek worked example)" },
+    {
+      type: "p",
+      text: "Ab dono formule ek saath. Maan lijiye ek vyakti ka janm 12 March 1996 ko hua, aur Chandra Hasta nakshatra mein 9°00′ aage tha — wahi example jo upar liya tha. Balance nikla 3 saal 3 mahine ka Chandra dasha. (Yeh wahi sample chart hai jo [kundli kaise padhein](/blog/ai-kundli-reader) ke example mein istemal hua hai, taaki aap dono guides ko saath padh sakein.)",
+    },
+    {
+      type: "table",
+      head: ["Mahadasha", "Length", "Shuru", "Khatam", "Umar"],
+      rows: [
+        ["Chandra (balance)", "3y 3m", "12 Mar 1996 (janm)", "12 Jun 1999", "0 – 3"],
+        ["Mangal", "7y", "12 Jun 1999", "12 Jun 2006", "3 – 10"],
+        ["Rahu", "18y", "12 Jun 2006", "12 Jun 2024", "10 – 28"],
+        ["Guru", "16y", "12 Jun 2024", "12 Jun 2040", "28 – 44"],
+        ["Shani", "19y", "12 Jun 2040", "12 Jun 2059", "44 – 63"],
+        ["Budh", "17y", "12 Jun 2059", "12 Jun 2076", "63 – 80"],
+      ],
+    },
+    {
+      type: "p",
+      text: "Aaj ki tarikh is timeline par rakhiye aur chal rahi mahadasha mil jaati hai — is example mein December 2026 Guru mahadasha ke andar aata hai. Ab antardasha ke liye upar wali grid ka 'In Guru (16y)' column uthaiye. Guru mahadasha Guru–Guru se shuru hoti hai (2 saal 1 mahina 18 din, yani 12 June 2024 se lagbhag 30 July 2026), phir Guru–Shani (2y 6m 12d, lagbhag 30 July 2026 se 11 February 2029). Yani December 2026 mein yeh vyakti Guru mahadasha mein Shani ki antardasha chala raha hai — aam bolchaal mein \"Guru mein Shani\".",
+    },
+    {
+      type: "p",
+      text: "Yahi poora tarika hai. Teen cheezein chahiye: Chandra ka nakshatra aur usme uski exact position, 9 grahon ke saal, aur jod. Baaki sab sirf addition hai. Aur ek baar timeline ban jaaye, to agla kaam reading ka hai — dasha lord apni chart mein kis ghar mein, kis rashi mein aur kaunse gharon ka swami hai. Woh padhne ka order [kundli kaise padhein](/blog/ai-kundli-reader) mein diya gaya hai.",
+    },
+    {
+      type: "p",
+      text: "Ek technical note is example ke baare mein: haath se ginti karte waqt paramparik 360-din ka saal (12 mahine × 30 din) liya jaata hai, jo upar ki grid mein bhi istemaal hua hai. Software aam taur par asli solar year (365.2425 din) leta hai, isliye uski dates in se kuch hafte aage-peeche ho sakti hain. Dono galat nahi hain, bas convention alag hai — aur isi wajah se kabhi-kabhi do apps alag tarikh dikhate hain.",
+    },
+    { type: "h2", text: "Agar aap ginti nahi karna chahte" },
+    {
+      type: "p",
+      text: "Haath se poora timeline banana possible hai, par thakaane wala hai aur ek saal ki galti aasaani se ho jaati hai. Jo cheez haath se karna sabse zyada kaam ki hai, woh balance hai — kyunki wahi batata hai ki aapka ladder kahan se shuru hua. Baaki addition koi bhi acchi kundli software kar deti hai, aur usi jod ko verify karne ke liye upar ki grid rakhi gayi hai.",
+    },
+    {
+      type: "p",
+      text: "Timeline mil jaaye to asli kaam shuru hota hai: chal rahe mahadasha aur antardasha ke lord ko apni chart mein padhna — kis ghar mein, kis rashi mein, kaunse gharon ka swami, kiske saath aur kiski drishti mein. Woh reading order ek worked example ke saath [kundli kaise padhein](/blog/ai-kundli-reader) mein hai.",
     },
     { type: "h2", text: "Astrojanta ki kundli mein dasha kya dikhata hai (Honest note on our tool)" },
     {
@@ -3104,49 +3333,79 @@ const vimshottariMahadasha: Post = {
       type: "p",
       text: "Many astrologers also note that the start of a new mahadasha (the dasha sandhi, or junction) can feel like a shift in priorities. That is a reasonable way to see it — chapters change — but it is not a danger zone to fear.",
     },
-    { type: "h2", text: "Shani ki Mahadasha (Saturn Mahadasha, 19 years)" },
+    { type: "h2", text: "Har mahadasha ka aam mizaaj: ek table" },
     {
       type: "p",
-      text: "Shani mahadasha is probably the most feared period in Indian homes, and mostly unfairly. Saturn is the planet of time, discipline, hard work, responsibility, service and patience. In a chart where Saturn is well placed — for example in its own signs Capricorn and Aquarius, exalted in Libra, or ruling good houses for your Lagna (Saturn is often considered especially helpful for Taurus and Libra ascendants) — Saturn mahadasha can bring steady career growth, property, authority and long-lasting results that come from sustained effort. When Saturn is weak or afflicted, the same period may ask for more patience, slower progress and extra responsibility. Either way, its lessons tend to reward consistency.",
-    },
-    { type: "h3", text: "Shani Mahadasha vs Sade Sati: same nahi hai" },
-    {
-      type: "p",
-      text: "People often mix these up. Shani mahadasha is a dasha — a 19-year timing period that comes from your Moon nakshatra and dasha sequence; some people never get it in their lifetime, others get it in childhood. Sade Sati is a transit — the roughly seven-and-a-half years when Saturn moves through the sign before your Moon sign, your Moon sign and the sign after it. Everyone goes through Sade Sati about every 30 years, regardless of dasha. You can be in Sade Sati without Shani mahadasha, in Shani mahadasha without Sade Sati, or occasionally both. We explain Sade Sati phases and the 2026 picture for each rashi in our [Shani Sade Sati 2026 guide](/blog/shani-sade-sati-2026).",
-    },
-    { type: "h2", text: "Rahu ki Mahadasha (18 years)" },
-    {
-      type: "p",
-      text: "Rahu is a shadow point — the Moon's north node — not a physical planet, and it gives results largely according to the sign it sits in, the lord of that sign and the planets it is connected with. Rahu is associated with ambition, foreign lands, technology, unconventional paths, sudden change and strong desire. That is why many people see big career moves, relocation abroad, new fields or rapid rises during Rahu periods. When it is afflicted, the same energy can show as restlessness, confusion or chasing too many things at once.",
+      text: "People usually want the nine planets described one by one. The honest version fits in a table, because a general signification is only a starting point — the same Saturn period looks completely different in two charts. Read the row, then go straight back to the planet's house, sign, dignity and lordships in your own kundli.",
     },
     {
-      type: "p",
-      text: "A balanced way to approach Rahu mahadasha is to use its ambition with clear priorities: check big financial decisions twice, avoid shortcuts, and keep routines that ground you. Ketu mahadasha (7 years), Rahu's counterpart, is often described as more inward — detachment, research, spirituality, letting go of what no longer fits. Rahu and Ketu are also the axis behind [Kaal Sarp Dosh](/blog/kaal-sarp-dosh); having that yoga does not make a Rahu or Ketu dasha automatically difficult.",
-    },
-    { type: "h2", text: "Guru ki Mahadasha (Jupiter Mahadasha, 16 years)" },
-    {
-      type: "p",
-      text: "Jupiter is the planet of wisdom, teachers, dharma, children, wealth and expansion, and its mahadasha is usually expected to be positive — growth in learning, marriage or family, respect and opportunities. Often it is. But Jupiter's results also depend on its condition: debilitated in Capricorn, combust, or ruling difficult houses for your Lagna, it may bring over-expansion, overconfidence or delayed promises. So even for Guru mahadasha, it is wiser to read the chart than to assume a golden period.",
-    },
-    { type: "h2", text: "Shukra ki Mahadasha (Venus Mahadasha, 20 years)" },
-    {
-      type: "p",
-      text: "Venus has the longest mahadasha — 20 years. It relates to relationships, marriage, comforts, vehicles, art, beauty and enjoyment. A well-placed Venus period often coincides with marriage, a better lifestyle, creative work or business in luxury and design fields. Where Venus is weak or afflicted, the theme may come up as over-spending or relationship lessons. Because it lasts two decades, its antardashas vary a lot, and reading the antardasha lord is especially useful here. Dasha alone ek exact shaadi-wali umar nahi likhti; 7th house, Navamsa aur gochar ke saath timing kaise padhein, [kundli se shaadi ki umar](/blog/kundli-se-shaadi-ki-umar) mein hai.",
-    },
-    { type: "h2", text: "Baaki mahadashas: Surya, Chandra, Mangal, Budh, Ketu" },
-    {
-      type: "ul",
-      items: [
-        "Surya (Sun), 6 years: authority, government, father, self-confidence and career visibility.",
-        "Chandra (Moon), 10 years: mind, emotions, mother, home, public and travel; often a sensitive, relationship-focused period.",
-        "Mangal (Mars), 7 years: energy, courage, property, siblings, sports and technical work; good for initiative, with a need to manage anger and haste.",
-        "Budh (Mercury), 17 years: education, communication, trade, writing, accounts and skills; often busy and mentally active. Budh ke vakri daur ke liye [Budh vakri 2026](/blog/mercury-retrograde-2026) guide dekhein.",
-        "Ketu, 7 years: detachment, spirituality, research and sudden shifts; a good time for depth and inner work.",
+      type: "table",
+      head: ["Mahadasha", "Saal", "Aam themes", "Jo galat samjha jaata hai"],
+      rows: [
+        [
+          "Ketu",
+          "7",
+          "Viraag, research, adhyatm, achanak badlav, andar ki taraf dhyaan",
+          "'Ketu matlab nuksaan' — kai log is daur mein gehra kaam aur sadhana karte hain",
+        ],
+        [
+          "Shukra",
+          "20",
+          "Rishte, shaadi, aaram, gaadi, kala, design aur luxury ka kaam",
+          "Sabse lamba daur hone ki wajah se 'bees saal achhe' maan lena; antardasha hi asli farak karti hai",
+        ],
+        [
+          "Surya",
+          "6",
+          "Adhikar, sarkari kaam, pita, aatmvishwas, career ki visibility",
+          "Chhota daur hone ki wajah se ignore kar dena, jabki yeh aksar turning point hota hai",
+        ],
+        [
+          "Chandra",
+          "10",
+          "Mann, bhavnaayein, maa, ghar, janta se juda kaam, yatra",
+          "Emotional daur ko 'kamzori' samajh lena",
+        ],
+        [
+          "Mangal",
+          "7",
+          "Urja, himmat, property, bhai-behan, technical aur sports line",
+          "Har jhagde ka ilzaam Mangal par daal dena",
+        ],
+        [
+          "Rahu",
+          "18",
+          "Mahatvakanksha, videsh, technology, naye aur anokhe raaste, tez badlav",
+          "'Rahu matlab dhokha' — Rahu apne sign ke swami aur saath baithe grah jaisa phal deta hai",
+        ],
+        [
+          "Guru",
+          "16",
+          "Gyaan, guru, dharma, santaan, dhan, vistaar",
+          "'Guru ki dasha matlab sunehra daur' — Guru neech, ast ya mushkil gharon ka swami bhi ho sakta hai",
+        ],
+        [
+          "Shani",
+          "19",
+          "Samay, anushasan, mehnat, zimmedari, seva, dheemi par pakki tarakki",
+          "Ise Sade Sati samajh lena, aur har Shani daur ko bura maan lena",
+        ],
+        [
+          "Budh",
+          "17",
+          "Padhai, communication, vyapar, lekhan, hisaab-kitaab, skills",
+          "Vyast daur ko 'kuch khaas nahi hua' samajh lena",
+        ],
       ],
     },
+    { type: "h3", text: "Shani mahadasha aur Sade Sati ek cheez nahi hai" },
     {
       type: "p",
-      text: "These short notes are general significations. They are starting points for understanding, not predictions for anyone's life.",
+      text: "Yeh ek galatfehmi alag se likhne layak hai, kyunki ghar mein sabse zyada yahi hoti hai. Shani mahadasha ek dasha hai — 19 saal ka daur jo aapke Chandra nakshatra se nikle sequence se aata hai; kai logon ko woh zindagi bhar milti hi nahi, kuch ko bachpan mein mil jaati hai. Sade Sati ek gochar hai — lagbhag saadhe saat saal jab Shani aapki Chandra rashi se pehli, usi, aur agli rashi se guzarta hai, aur woh har kisi par lagbhag har 30 saal mein aata hai. Dono ek saath ho sakte hain, alag-alag ho sakte hain, ya ek bhi na ho. Sade Sati ke teen charan aur rashi-wise picture [Shani Sade Sati 2026](/blog/shani-sade-sati-2026) mein hai aur 2027 ka hisaab [Sade Sati 2027](/blog/sade-sati-2027) mein; yahan sirf dasha ka ganit hai.",
+    },
+    {
+      type: "p",
+      text: "Isi tarah Rahu aur Ketu ki dasha ko [Kaal Sarp Dosh](/blog/kaal-sarp-dosh) se jod dena bhi aam hai — woh yog hone se Rahu ya Ketu ka daur apne aap mushkil nahi ho jaata. Budh ke daur mein Budh vakri gochar aane par kya badalta hai, yeh [Budh vakri 2026](/blog/mercury-retrograde-2026) mein hai. Aur Shukra ki 20-saal lambi dasha mein shaadi kab ho sakti hai — yeh sirf dasha se nahi, 7th house, Navamsa aur gochar ko saath padhkar nikaalte hain; woh poora method [kundli se shaadi ki umar](/blog/kundli-se-shaadi-ki-umar) mein hai.",
     },
     { type: "h2", text: "Other dasha systems: Yogini, Ashtottari and more" },
     {
@@ -3166,7 +3425,7 @@ const vimshottariMahadasha: Post = {
     { type: "h2", text: "Bottom line" },
     {
       type: "p",
-      text: "Vimshottari mahadasha divides life into nine planetary chapters across a 120-year cycle, starting from the lord of your Moon nakshatra with a balance that depends on the Moon's exact position. Each mahadasha has nine antardashas, and the effects come from the planet's condition in your own chart — not from its name. Shani mahadasha is not Sade Sati, Rahu is not automatically bad and Guru is not automatically lucky. Start by seeing your own timeline on the [free kundli page](/kundli), then read the dasha lords in context, or ask the [AI astrologer](/ai-astrologer) to walk you through it.",
+      text: "Working out your own Vimshottari timeline needs only three things: the Moon's nakshatra and its exact position in it, the nine fixed mahadasha lengths, and two small formulas — balance = (remaining arc ÷ 13°20′) × the lord's years, and antardasha = (maha × antar) ÷ 120. Everything after that is addition. Once the ladder is built, the meaning comes from the dasha lord's house, sign, dignity and lordships in your own chart, not from its name: Shani mahadasha is not Sade Sati, Rahu is not automatically bad and Guru is not automatically lucky. Check your own timeline on the [free kundli page](/kundli), read the dasha lord with the order in [kundli kaise padhein](/blog/ai-kundli-reader), or ask the [AI astrologer](/ai-astrologer) to walk you through it.",
     },
   ],
   faqs: [
@@ -3175,8 +3434,20 @@ const vimshottariMahadasha: Post = {
       a: "Mahadasha is the main planetary time period in Vedic astrology. In the Vimshottari system, each of the nine grahas rules a fixed number of years, and during its mahadasha that planet's condition in your chart becomes the main theme for that time.",
     },
     {
+      q: "Dasha balance kaise nikalte hain?",
+      a: "Balance = (how far the Moon still has to travel inside its nakshatra ÷ 13°20′) × the nakshatra lord's mahadasha years. Convert to minutes first, since 13°20′ is 800 minutes. Example: a Moon 9°00′ into Hasta means 540 minutes used and 260 left, so 260 ÷ 800 = 0.325, and 0.325 × 10 years of Moon dasha = 3 years 3 months remaining at birth.",
+    },
+    {
+      q: "Antardasha ki length ka formula kya hai?",
+      a: "(Mahadasha years × antardasha lord's years) ÷ 120. So Saturn–Saturn is 19 × 19 ÷ 120 ≈ 3 years, and Jupiter–Saturn is 16 × 19 ÷ 120 ≈ 2 years 6 months 12 days. The nine antardashas always add up to the full mahadasha, and the first one belongs to the mahadasha lord itself.",
+    },
+    {
       q: "Mahadasha aur antardasha mein kya fark hai?",
       a: "Mahadasha is the long main period; antardasha is a sub-period inside it. Every mahadasha has nine antardashas, starting with its own lord and following the same fixed order. Astrologers read both together.",
+    },
+    {
+      q: "Sabse lambi aur sabse chhoti antardasha kaunsi hoti hai?",
+      a: "The longest possible sub-period is Venus–Venus at 3 years 4 months (20 × 20 ÷ 120). The shortest is Sun–Sun at about 3 months 18 days (6 × 6 ÷ 120). That is why some sub-periods feel like a whole chapter and others pass unnoticed.",
     },
     {
       q: "How many years is each mahadasha?",
@@ -4363,7 +4634,7 @@ const vivahMuhurat2027: Post = {
     { type: "h3", text: "March 2027 — 7 dates" },
     {
       type: "p",
-      text: "The season closes mid-month. Meena Sankranti falls at 07:04 AM on 15 March and Kharmas runs from there to mid-April. The 14 March window ends at 06:31 AM on 15 March, just before that boundary.",
+      text: "The season closes mid-month. Meena Sankranti falls at 07:04 AM on 15 March and Kharmas runs from there to mid-April. The 14 March window ends at 06:31 AM on 15 March, just before that boundary. Window lengths, the festival clashes and the full reject list for the month are in [March 2027 shaadi muhurat](/blog/march-2027-shaadi-muhurat).",
     },
     {
       type: "table",
@@ -7055,21 +7326,22 @@ const grahaMaitri: Post = {
 
 const kundliSeShaadiKiUmar: Post = {
   slug: "kundli-se-shaadi-ki-umar",
-  title: "Kundli Se Shaadi Ki Umar Kaise Dekhein?",
-  h1: "Kundli Se Shaadi Ki Umar – 7th House, Vivah Yog, Dasha aur Gochar Se Timing Kaise Dekhein",
+  title: "Kundli Se Shaadi Ki Umar: Window Kaise Nikale",
+  h1: "Kundli Se Shaadi Ki Umar – Ek Number Nahi, Timing Window: Worked Example Ke Saath Nikalna Seekhein",
   description:
-    "Kundli se shaadi ki umar kaise dekhein? 7th house, Shukra-Guru, Navamsa, mahadasha aur gochar se vivah yog samjhiye — bina guarantee, seedhe steps ke saath.",
+    "Shaadi ki umar ek number nahi, ek window hoti hai. 7th house, Shukra-Guru, Navamsa aur dasha se apni window nikalne ka worksheet aur poora example.",
   keyword: "kundli se shaadi ki umar",
   published: "2026-11-28",
-  updated: "2026-11-28",
+  updated: "2026-12-10",
   intro:
-    'Rishta baat chalti hai to ghar mein sabse pehla sawaal aksar yahi hota hai — kundli se batao, shaadi kitni umar mein hogi? Jyotish is sawaal ka ek fixed number nahi deta, jaise "27 saal 4 mahine". Jo milta hai, woh vivah yog aur timing windows hain: 7th house, Shukra aur Guru, Navamsa (D9), chal rahi mahadasha-antardasha, aur gochar. Is guide mein yahi cheezein step by step hain — kya check karein, kaunse myths hain, aur birth time galat ho to result kyun shift ho sakta hai. Apni chart dekhne ke liye free [janam kundli by date of birth](/kundli) banayein, phir [AI astrologer](/ai-astrologer) se Hindi ya Hinglish mein poochhein.',
+    'Ghar mein sawaal ek number ke roop mein aata hai — "kundli se batao, shaadi kitni umar mein hogi?" Jyotish us roop mein jawab deta hi nahi. Jo nikalta hai woh ek window hoti hai: saal ya do saal ka ek daur jisme chart ke shaadi wale hisse active hote hain. Is guide ka kaam yahi hai — apni kundli se woh window khud nikalna. Neeche ek worksheet hai jisme paanch cheezein ek jagah likhni hoti hain, phir unhe milakar window banane ka tarika, aur aakhir mein ek poora worked example jisme ek sample chart se do window nikaali gayi hain. Apni chart dekhne ke liye free [janam kundli by date of birth](/kundli) banayein, phir [AI astrologer](/ai-astrologer) se Hindi ya Hinglish mein poochhein.',
   body: [
     { type: "h2", text: "Seedha jawab: kundli se shaadi ki umar kaise dekhein?" },
     {
       type: "ul",
       items: [
-        "Kundli ek exact shaadi-wali umar nahi likhti. Woh vivah yog (chart mein potential) aur vivah kaal (dasha aur gochar ki windows) dikhati hai.",
+        "Kundli ek exact shaadi-wali umar nahi likhti. Woh vivah yog (chart mein potential) aur vivah kaal (dasha aur gochar ki windows) dikhati hai — yani saal-do-saal ka ek daur, ek birthday nahi.",
+        "Window nikaalne ka tarika seedha hai: paanch cheezein ek kaagaz par likhein (neeche worksheet hai), phir unme se jitni ek hi daur par point karein, woh daur hi aapki window hai.",
         "Pehle Lagna se 7th house (Kalatra bhava) aur 7th lord dekhein — ghar mein kaun se grah hain, 7th lord kahan baitha hai, kitna strong hai. Chandra Lagna se bhi yahi check useful hai.",
         "Shukra (Venus) shaadi aur relationship ka general karaka hai, khas taur par purush kundli mein. Guru (Jupiter) parampara mein stree kundli ke pati/husband ka karaka maana jaata hai.",
         "Navamsa (D9) shaadi ke liye zaroori chart hai. D1 ke saath D9 ka 7th house, Shukra aur Guru milakar padhe jaate hain.",
@@ -7137,7 +7409,7 @@ const kundliSeShaadiKiUmar: Post = {
     },
     {
       type: "p",
-      text: 'Mangal 1st, 2nd, 4th, 7th, 8th ya 12th mein ho to log use [Manglik dosha](/blog/manglik-dosha-meaning) kehte hain. Woh check timing se alag hai, 36 gun mein shamil nahi hota, aur uske apne parihar rules hain. "28 saal ke baad Manglik khatam" wala belief usi guide mein saaf discuss hai — use yahan umar-prediction ka formula mat banaein.',
+      text: 'Agar Mangal 7th mein mila to ghar mein Manglik ki baat uthegi. Us check ka poora hisaab — kaunse ghar, Lagna se ya Chandra se, parihar ke rules, aur "28 saal ke baad khatam" wala belief — [Manglik dosha](/blog/manglik-dosha-meaning) mein hai, aur usi ko yahan dohraane ka koi faayda nahi. Is guide ke liye sirf itna yaad rakhein: Manglik ek status hai, timing formula nahi. Woh na window kholta hai, na band karta hai; window dasha aur gochar se banti hai.',
     },
 
     { type: "h2", text: "Step 2: Shukra aur Guru, the marriage karakas" },
@@ -7163,7 +7435,7 @@ const kundliSeShaadiKiUmar: Post = {
     { type: "h2", text: "Step 4: Dasha se timing window kaise nikalte hain" },
     {
       type: "p",
-      text: 'Vivah yog "hai" aur vivah "ab ho sakta hai" mein fark [Vimshottari mahadasha](/blog/vimshottari-mahadasha) se padha jaata hai. Yeh 120-saal ka sequence Moon ki janm nakshatra se chalta hai. Har mahadasha ke andar antardashas hote hain, aur shaadi jaise event ke liye log dono ko saath dekhte hain. Sirf yeh dekhna kaafi nahi ki "Guru ki 16-saal ki mahadasha chal rahi hai, isliye is saal shaadi pakki hai."',
+      text: 'Vivah yog "hai" aur vivah "ab ho sakta hai" mein fark dasha se padha jaata hai. Aapki mahadasha-antardasha ki tarikhein [free kundli](/kundli) ki timeline par seedhi dikh jaati hain, aur agar aap khud ginna chahte hain — dasha balance, antardasha ki length, poora timeline — to woh poora hisaab [Vimshottari mahadasha kaise nikalein](/blog/vimshottari-mahadasha) mein hai. Yahan sirf yeh samajhna hai ki kaunsi dasha shaadi ke liye maayne rakhti hai. Sirf yeh dekhna kaafi nahi ki "Guru ki 16-saal ki mahadasha chal rahi hai, isliye is saal shaadi pakki hai" — 16 saal mein se kaunsa hissa, yeh antardasha batati hai.',
     },
     {
       type: "p",
@@ -7198,6 +7470,97 @@ const kundliSeShaadiKiUmar: Post = {
       ],
     },
 
+    { type: "h2", text: "Worksheet: paanch line likhein, window nikal aayegi" },
+    {
+      type: "p",
+      text: "Ab paanchon steps ko ek kaagaz par le aate hain. Yeh woh tarika hai jisse ek number maangne ke bajaye aap khud ek daur nikaal paate hain. Apni kundli khol kar neeche ki har line bhariye — paanch minute ka kaam hai:",
+    },
+    {
+      type: "table",
+      head: ["Line", "Kya likhna hai", "Aapka jawab"],
+      rows: [
+        ["A", "7th lord kaunsa grah hai, aur woh kis bhav mein baitha hai", "jaise: Shukra, 12th bhav"],
+        [
+          "B",
+          "7th house mein kaun se grah baithe hain (ya koi nahi), aur us par kiski drishti hai",
+          "jaise: Rahu; Guru ki drishti",
+        ],
+        ["C", "Shukra aur Guru ki dignity — swa-rashi, uchch, neech, ast?", "jaise: Shukra swa-rashi, Guru theek"],
+        ["D", "D9 ka 7th lord kaunsa grah hai", "jaise: Mangal"],
+        [
+          "E",
+          "Agle 10 saal mein kaunsi mahadasha-antardasha chal rahi hain (dasha timeline se)",
+          "jaise: Guru mahadasha, usme Shukra ki antardasha 2029–2032",
+        ],
+      ],
+    },
+    {
+      type: "p",
+      text: "Ab milaan ka ek hi niyam hai. Line E ki jo bhi antardasha A, B, C ya D mein likhe hue kisi grah se match kare, woh daur ek candidate window hai. Jitne zyada match, utni strong window. Ek bhi match na mile to us daur mein shaadi ka dabaav kam rehta hai — iska matlab 'nahi hogi' nahi, matlab 'yeh woh daur nahi hai'.",
+    },
+    {
+      type: "p",
+      text: "Do chhoti baatein jo is milaan ko behtar banati hain. Pehli: mahadasha aur antardasha dono ka match sabse mazboot signal maana jaata hai (jaise Shukra mahadasha mein Guru ki antardasha, jab dono shaadi se jude hon). Doosri: window par aakhri mohar gochar lagata hai — us daur mein Guru ka 7th house, 7th lord ya Shukra par se guzarna window ko tight kar deta hai.",
+    },
+
+    { type: "h2", text: "Ek poora example: do window kaise nikalti hain" },
+    {
+      type: "p",
+      text: "Neeche padhai ke liye banaya gaya ek sample chart hai, kisi asli vyakti ka nahi. Lagna Vrishchik hai, to ghar is kram mein chalte hain: 1 Vrishchik, 2 Dhanu, 3 Makar, 4 Kumbh, 5 Meen, 6 Mesh, 7 Vrishabh, 8 Mithun, 9 Kark, 10 Simha, 11 Kanya, 12 Tula.",
+    },
+    {
+      type: "table",
+      head: ["Worksheet line", "Is chart mein"],
+      rows: [
+        [
+          "A — 7th lord aur uska bhav",
+          "7th house Vrishabh hai, to 7th lord Shukra. Shukra apni rashi Tula mein, 12th bhav mein.",
+        ],
+        [
+          "B — 7th mein grah aur drishti",
+          "Rahu 7th mein (Vrishabh). Guru 8th (Mithun) se apni 5th drishti se 12th ko dekh raha hai, 7th ko nahi.",
+        ],
+        [
+          "C — Shukra aur Guru ki dignity",
+          "Shukra swa-rashi mein (achhi dignity) par 12th bhav mein. Guru Mithun mein, 8th bhav mein — neech nahi, par ghar bhaari.",
+        ],
+        [
+          "D — D9 ka 7th lord",
+          "Is example ke liye maan lijiye D9 ka 7th lord Shukra hi hai, aur D9 mein woh theek haalat mein hai.",
+        ],
+        [
+          "E — aane wale daur",
+          "Dasha timeline (wahi jo [mahadasha guide](/blog/vimshottari-mahadasha) ke example mein bani thi, janm 12 March 1996): Rahu 2006–2024, Guru 2024–2040. Guru ke andar Guru–Guru 2024 se July 2026, Guru–Shani July 2026 se February 2029, Guru–Budh 2029 se May 2031, Guru–Ketu 2031 se April 2032, Guru–Shukra April 2032 se December 2034.",
+        ],
+      ],
+    },
+    { type: "h3", text: "Milaan: kaunsa daur point kar raha hai" },
+    {
+      type: "ul",
+      items: [
+        "Guru–Shukra (April 2032 se December 2034, umar 36 se 38) — antardasha ka lord Shukra hai, jo line A (7th lord) aur line D (D9 ka 7th lord) dono par aa raha hai, aur line C mein uski dignity bhi achhi hai. Teen match. Yeh is chart ki sabse mazboot window hai.",
+        "Guru–Shani (July 2026 se February 2029, umar 30 se 33) — Shani kisi line par nahi hai, aur mahadasha lord Guru 8th mein hai. Koi seedha match nahi, to yeh window kamzor hai. Aam taur par is tarah ke daur mein baat chalti hai par tay hone mein der lagti hai.",
+        "Rahu–Shukra (December 2017 se December 2020, umar 21 se 24) — Rahu line B par hai (7th house mein baitha hai) aur antardasha ka lord Shukra line A aur D par. Do match, isliye yeh pehli sambhav window thi, umar ke hisaab se jaldi.",
+      ],
+    },
+    {
+      type: "p",
+      text: "To is sample chart ka jawab 'shaadi 27 saal mein hogi' nahi hai. Jawab yeh hai: do mazboot window hain — ek ikkis se chaubees ki umar mein (Rahu–Shukra) aur ek chhattees se athattees ki umar mein (Guru–Shukra) — aur beech ka Guru–Shani wala daur kamzor hai. Dono mazboot window mein Shukra common hai, kyunki is chart mein shaadi ka poora bojh Shukra par hai. Shukra 12th mein hone se rishta door, videsh, ya apne daayre se bahar se judne ka theme bhi aata hai, aur 7th mein Rahu usi baat ko dohra raha hai.",
+    },
+    {
+      type: "p",
+      text: "Gochar is window ko tight karta hai, lock nahi. Agar Guru–Shukra ke daur mein Guru ka gochar 7th house (Vrishabh) ya Shukra ke upar se guzar raha ho, to usi daur ke andar ek chhota, zyada sambhav hissa nikal aata hai. Yahi woh jagah hai jahan ek anubhavi jyotishi mahine tak le jaate hain — aur yahi woh jagah hai jahan guarantee dena band ho jaata hai.",
+    },
+    { type: "h3", text: "Is example se teen seekh" },
+    {
+      type: "ul",
+      items: [
+        "Ek chart mein ek se zyada window ho sakti hai. Pehli window chook jaana 'yog khatam' nahi hota.",
+        "Ek hi grah baar-baar aaye (yahan Shukra) to wahi chart ka asli marriage significator hai, chahe kitaab kuch bhi general rule de.",
+        "Bhaari dikhne wale placements — 7th mein Rahu, Shukra 12th mein — window ko rang dete hain (kaisa rishta, kahan se), use mitate nahi.",
+      ],
+    },
+
     { type: "h2", text: "Delay alag hai, denial alag hai" },
     {
       type: "p",
@@ -7227,23 +7590,35 @@ const kundliSeShaadiKiUmar: Post = {
       type: "ul",
       items: [
         "Sahi date, time aur place ke saath free [Janam Kundli](/kundli) banayein. Lagna, 12 bhav, Shukra-Guru, Navamsa aur current Vimshottari dasha note karein.",
-        "Upar wali table ke order mein 7th house, karakas, D9 aur chal rahi dasha likh lein. Confusion ho to [kundli kaise padhein](/blog/ai-kundli-reader) guide kaam aati hai.",
+        "Upar wali worksheet ki paanch line (A se E) bhar lein. Chart padhne ka order — bhav, uska swami, karaka, phir dasha — [kundli kaise padhein](/blog/ai-kundli-reader) mein ek worked example ke saath hai, aur dasha ki tarikhein khud ginni hon to [mahadasha kaise nikalein](/blog/vimshottari-mahadasha) mein.",
         'Free account se [AI astrologer](/ai-astrologer) ko specific sawaal dein, jaise: "Lagna se 7th lord kahan hai, aur meri chal rahi dasha usse kaise judti hai?" ya "Navamsa mein Shukra kaisa hai?" Pakki tarikh mat maangiye; explanation maangiye.',
         "Agar koi rishta chal raha hai, timing ke saath [kundli matching](/matching) bhi karein. Gun milan compatibility hai; yeh article aapki khud ki window ki baat karti hai.",
-        "Jab koi daur supportive lage, tab date shortlist ke liye [Vivah Muhurat 2027](/blog/vivah-muhurat-2027) dekh sakte hain — pehle yog aur milan, phir muhurat.",
+        "Jab koi daur supportive lage, tab date shortlist ke liye [Vivah Muhurat 2027](/blog/vivah-muhurat-2027) dekh sakte hain, ya mahine-dar-mahine [February 2027](/blog/february-2027-shaadi-muhurat) aur [March 2027](/blog/march-2027-shaadi-muhurat) ki tarikhein — pehle yog aur milan, phir muhurat.",
       ],
     },
 
     { type: "h2", text: "Bottom line" },
     {
       type: "p",
-      text: "Kundli se shaadi ki umar nikalna ek formula nahi, ek reading hai: 7th house aur 7th lord, Shukra-Guru, Navamsa, Vimshottari dasha, aur gochar. Yeh layers milkar windows dete hain, ek guaranteed birthday nahi. Sahi janm samay se free [kundli](/kundli) banayein, dasha ko [mahadasha guide](/blog/vimshottari-mahadasha) se samjhein, aur [AI astrologer](/ai-astrologer) se chart-based sawaal poochhein. Rishta ho to milan alag se check karein, aur kisi bhi number ko akele par faisla na karein.",
+      text: "Kundli se shaadi ki umar ek number nahi deti, ek window deti hai — aur woh window aap khud nikaal sakte hain. Paanch line likhiye (7th lord aur uska bhav, 7th ke grah aur drishti, Shukra-Guru ki dignity, D9 ka 7th lord, aur aane wale dasha-antardasha), phir dekhiye kaunsa daur un line mein likhe grahon se match karta hai. Jitne zyada match, utni mazboot window; gochar use tight karta hai, lock nahi. Sahi janm samay se free [kundli](/kundli) banayein, dasha ka hisaab [mahadasha guide](/blog/vimshottari-mahadasha) se karein, aur [AI astrologer](/ai-astrologer) se chart-based sawaal poochhein. Rishta ho to milan alag se check karein, aur kisi bhi number ke bharose faisla na karein.",
     },
   ],
   faqs: [
     {
       q: "Kundli se shaadi ki umar kaise pata chalti hai?",
       a: "7th house aur 7th lord, Shukra aur Guru, Navamsa, chal rahi Vimshottari dasha, aur gochar ko saath padhkar. Inse ek ya zyada timing windows nikalte hain, ek fixed umar nahi. Free kundli par yeh sab dikhta hai; AI astrologer se aap unhein plain language mein poochh sakte hain.",
+    },
+    {
+      q: "Timing window nikaalne ka asaan tarika kya hai?",
+      a: "Paanch cheezein ek jagah likhein: (A) 7th lord kaunsa grah hai aur kis bhav mein, (B) 7th house mein kaun se grah hain aur kiski drishti hai, (C) Shukra aur Guru ki dignity, (D) Navamsa ka 7th lord, aur (E) agle das saal ki mahadasha-antardasha. Ab jo bhi antardasha A, B, C ya D mein likhe grah se match kare, woh ek candidate window hai. Jitne zyada match, utni mazboot window.",
+    },
+    {
+      q: "Ek kundli mein ek se zyada shaadi ki window ho sakti hai?",
+      a: "Haan, aur aam taur par hoti hai. Ek hi grah — maan lijiye Shukra — agar 7th lord bhi ho aur Navamsa ka 7th lord bhi, to uski har mahadasha aur antardasha ek candidate daur ban jaati hai. Pehli window chook jaana 'yog khatam' nahi hota; agli window usi grah ke agle daur mein aati hai.",
+    },
+    {
+      q: "Agar kisi daur mein ek bhi match na mile to kya matlab hai?",
+      a: "Uska matlab sirf itna hai ki woh daur shaadi ke liye khaas nahi hai — 'shaadi nahi hogi' nahi. Aise daur mein aksar baat chalti hai par tay hone mein der lagti hai. Agla daur dekhein jisme 7th lord, Shukra, Guru ya D9 ka 7th lord antardasha mein aata ho.",
     },
     {
       q: "Kya kundli exact shaadi ki umar bata sakti hai?",
@@ -7933,7 +8308,7 @@ const january2027ShaadiMuhurat: Post = {
     },
     {
       type: "p",
-      text: "Gun milan ek paramparik filter hai, shaadi ki guarantee nahi. Muhurat bhi waisa hi hai: ek achha samay chunne ka tareeka, aage ki zindagi ka faisla nahi. Dono ko apni jagah par rakhein aur aakhri baat pandit aur parivaar ki baatcheet se tay karein.",
+      text: "Gun milan ek paramparik filter hai, shaadi ki guarantee nahi. Muhurat bhi waisa hi hai: ek achha samay chunne ka tareeka, aage ki zindagi ka faisla nahi. Dono ko apni jagah par rakhein aur aakhri baat pandit aur parivaar ki baatcheet se tay karein. Aur agar sawaal abhi tarikh ka nahi balki 'daur' ka hai — ki shaadi ka samay aa bhi gaya hai ya nahi — to woh apni kundli se nikalta hai, panchang se nahi; tarika [kundli se shaadi ki umar](/blog/kundli-se-shaadi-ki-umar) mein hai.",
     },
     {
       type: "h2",
@@ -7959,7 +8334,7 @@ const january2027ShaadiMuhurat: Post = {
     },
     {
       type: "p",
-      text: "Agla mahina: har February tarikh ka muhurat time, nakshatra, tithi aur window ki lambai [February 2027 shaadi muhurat](/blog/february-2027-shaadi-muhurat) mein hai.",
+      text: "Agla mahina: har February tarikh ka muhurat time, nakshatra, tithi aur window ki lambai [February 2027 shaadi muhurat](/blog/february-2027-shaadi-muhurat) mein hai. Uske baad season tezi se band hota hai — [March 2027 shaadi muhurat](/blog/march-2027-shaadi-muhurat) mein sirf 7 tarikh hain aur aakhri 14 March hai, kyunki 15 March se Meena Kharmas lag jaata hai.",
     },
     {
       type: "h2",
@@ -8226,7 +8601,7 @@ const february2027ShaadiMuhurat: Post = {
     },
     {
       type: "p",
-      text: "Har vyakti ki apni 7th house, Shukra aur dasha bhi dekhne layak hoti hai. Dono ki [free kundli](/kundli) banayein aur jo sawaal reh jaayein — jaise Manglik parihar lag raha hai ya nahi — woh Hindi, Hinglish ya English mein [AI astrologer](/ai-astrologer) se poochh lein. Jawab chart par based hota hai, guaranteed prediction nahi.",
+      text: "Har vyakti ki apni 7th house, Shukra aur dasha bhi dekhne layak hoti hai — aur jin gharon mein rishta abhi tay nahi hua, unke liye yahi pehla kaam hai: [kundli se shaadi ki umar](/blog/kundli-se-shaadi-ki-umar) mein ek worksheet se apni timing window nikalne ka tarika diya gaya hai. Dono ki [free kundli](/kundli) banayein aur jo sawaal reh jaayein — jaise Manglik parihar lag raha hai ya nahi — woh Hindi, Hinglish ya English mein [AI astrologer](/ai-astrologer) se poochh lein. Jawab chart par based hota hai, guaranteed prediction nahi.",
     },
     {
       type: "p",
@@ -8268,6 +8643,10 @@ const february2027ShaadiMuhurat: Post = {
     {
       type: "p",
       text: "Agar February ki koi tarikh fit nahi baith rahi, to March 2027 mein 7 tarikh hain, par season mahine ke beech mein band ho jaata hai: Meena Sankranti 15 March ko hai aur uske baad Kharmas mid-April tak chalta hai. March ki aakhri date 14 March hai. Uske baad season 18 April se dobara khulta hai, aur May (18 dates) saal ka sabse khula mahina hai. Mahine-dar-mahine poori list [Vivah Muhurat 2027](/blog/vivah-muhurat-2027) mein hai.",
+    },
+    {
+      type: "p",
+      text: "Agla mahina: saaton March tarikh ka muhurat time, nakshatra, tithi aur window ki lambai, aur Kharmas 15 March se kyun lagta hai — sab [March 2027 shaadi muhurat](/blog/march-2027-shaadi-muhurat) mein hai.",
     },
     {
       type: "h2",
@@ -8401,7 +8780,7 @@ const kharmas2026: Post = {
     },
     {
       type: "p",
-      text: "Yeh mahina apni kundli samajhne ke liye bhi achha hai. Aap [free kundli](/kundli) bana kar dekh sakte hain ki aapki kundli mein Surya aur Guru kis bhaav mein baithe hain, aur agle saal ka mood [Rashifal 2027](/blog/rashifal-2027) mein rashi ke hisaab se padh sakte hain. Upay karne se pehle apni chart dekhna hamesha behtar hai, kyunki ek hi upay sab ke liye ek jaisa kaam nahi karta.",
+      text: "Yeh mahina apni kundli samajhne ke liye bhi achha hai. Aap [free kundli](/kundli) bana kar dekh sakte hain ki aapki kundli mein Surya aur Guru kis bhaav mein baithe hain, aur agle saal ka mood [Rashifal 2027](/blog/rashifal-2027) mein rashi ke hisaab se padh sakte hain. Jin logon ke paas is mahine fursat hai, unke liye do kaam ki guides hain: [kundli kaise padhein](/blog/ai-kundli-reader), jisme ek sample chart ko shuru se aakhir tak padha gaya hai, aur [mahadasha kaise nikalein](/blog/vimshottari-mahadasha), jisme apni dasha ki tarikhein khud ginna sikhaya gaya hai. Upay karne se pehle apni chart dekhna hamesha behtar hai, kyunki ek hi upay sab ke liye ek jaisa kaam nahi karta.",
     },
 
     { type: "h2", text: "Shaadi aur griha pravesh kab se shuru?" },
@@ -8419,7 +8798,7 @@ const kharmas2026: Post = {
     },
     {
       type: "p",
-      text: "Ek practical salaah: Kharmas ke yeh chaar hafte date final karne ke liye sabse achha samay hote hain. Hall, pandit aur caterer ki baat is daur mein aaraam se ho jaati hai, aur season khulte hi achhi tarikhein jaldi book ho jaati hain. Date shortlist karne se pehle dono kundli [free kundli matching](/matching) par mila lein, taaki baad mein Nadi, Bhakoot ya Manglik ki baat uthne par booking par dabaav na aaye.",
+      text: "Ek practical salaah: Kharmas ke yeh chaar hafte date final karne ke liye sabse achha samay hote hain. Hall, pandit aur caterer ki baat is daur mein aaraam se ho jaati hai, aur season khulte hi achhi tarikhein jaldi book ho jaati hain. Date shortlist karne se pehle dono kundli [free kundli matching](/matching) par mila lein, taaki baad mein Nadi, Bhakoot ya Manglik ki baat uthne par booking par dabaav na aaye. Aur jin gharon mein abhi rishta dhoondha ja raha hai, unke liye yeh daur apni kundli samajhne ka hai — [kundli se shaadi ki umar](/blog/kundli-se-shaadi-ki-umar) mein 7th house aur dasha se timing window nikalne ka tarika hai.",
     },
 
     { type: "h2", text: "14 ya 15 January — Kharmas kab khatam hoga?" },
@@ -8532,12 +8911,320 @@ const kharmas2026: Post = {
     },
     {
       q: "2027 mein agla Kharmas kab hai?",
-      a: "Meena Kharmas, 15 March 2027 (subah 07:04 AM, Meena Sankranti) se 14 April 2027 (dopahar 03:33 PM, Mesha Sankranti) tak — Drik Panchang, New Delhi. ProKerala yahi do moment 06:55 AM aur 03:23 PM deta hai. March ki aakhri shaadi ki tarikh 14 March hai aur season 18 April se dobara khulta hai.",
+      a: "Meena Kharmas, 15 March 2027 (subah 07:04 AM, Meena Sankranti) se 14 April 2027 (dopahar 03:33 PM, Mesha Sankranti) tak — Drik Panchang, New Delhi. ProKerala yahi do moment 06:55 AM aur 03:23 PM deta hai. March ki aakhri shaadi ki tarikh 14 March hai aur season 18 April se dobara khulta hai; poori list [March 2027 shaadi muhurat](/blog/march-2027-shaadi-muhurat) mein hai.",
+    },
+  ],
+};
+
+const march2027ShaadiMuhurat: Post = {
+  slug: "march-2027-shaadi-muhurat",
+  title: "March 2027 Shaadi Muhurat: 7 Shubh Tarikh",
+  h1: "March 2027 Shaadi Muhurat – 7 Shubh Tarikh, Time aur Nakshatra (Season 14 March Ko Band)",
+  description:
+    "March 2027 mein shaadi ki sirf 7 shubh tarikh, 1 se 14 March tak: har din ka muhurat time, nakshatra aur tithi. 15 March se Kharmas kyun lag jaata hai.",
+  keyword: "march 2027 shaadi muhurat",
+  published: "2026-12-10",
+  updated: "2026-12-10",
+  intro:
+    "March 2027 mein shaadi ki 7 shubh tarikh hain: 1, 2, 3, 4, 9, 10 aur 14 March. Saari tarikhein mahine ke pehle aadhe hisse mein hain, kyunki 15 March ko Meena Sankranti ke saath Kharmas shuru ho jaata hai aur season 14 April tak band rehta hai. Yani 14 March (Sunday) is season ki aakhri shaadi ki tarikh hai — uske baad agla muhurat 18 April ko aata hai. Neeche har tarikh ka muhurat time (New Delhi, IST), nakshatra aur tithi ek table mein hai, saath mein kaunsi window kitni lambi hai, Maha Shivaratri aur Holi ka asar, aur 7 mein se apne parivaar ke liye sahi date kaise chunein. Pichhle mahine ki list [February 2027 shaadi muhurat](/blog/february-2027-shaadi-muhurat) mein hai aur poore saal ki [Vivah Muhurat 2027](/blog/vivah-muhurat-2027) par.",
+  body: [
+    {
+      type: "h2",
+      text: "Short answer: March 2027 mein shaadi ki kitni shubh tarikh hain?",
+    },
+    {
+      type: "p",
+      text: "March 2027 mein shaadi ki 7 shubh tarikh hain, aur in saat par Drik Panchang (New Delhi) aur GaneshaSpeaks dono sehmat hain: 1, 2, 3, 4, 9, 10 aur 14 March. Dono list par ek bhi tarikh aisi nahi hai jo sirf ek panchang de raha ho — March ki list February ke mukable saaf hai. 15 March se 14 April tak Meena Kharmas chalta hai, isliye mahine ka doosra aadha hissa poora band hai. Sabse lambi window 10 March ki hai (lagbhag 22 ghante 36 minute), sabse chhoti 3 March ki (lagbhag 5 ghante 38 minute). Final time apne pandit se confirm karein.",
+    },
+    {
+      type: "h2",
+      text: "March 2027 vivah muhurat: poori table (New Delhi, IST)",
+    },
+    {
+      type: "p",
+      text: "Neeche har tarikh ek panchang din hai. Muhurat window, nakshatra aur tithi Drik Panchang ke New Delhi figures hain, jo 10 December 2026 ko live page se dobara check kiye gaye. Aakhri column mein GaneshaSpeaks ka time hai, taaki aap dekh sakein ki dono list kitni paas hain. Tarikh, nakshatra aur tithi teeno par dono sehmat hain; sirf clock time mein kuch minute ka farak hai, jo sooryoday ke anumaan se aata hai.",
+    },
+    {
+      type: "table",
+      head: ["Tarikh", "Din", "Muhurat (Drik, New Delhi)", "Nakshatra", "Tithi", "GaneshaSpeaks time"],
+      rows: [
+        ["1 Mar", "Monday", "11:12 PM to 06:46 AM (2 Mar)", "Mula", "Navami, Dashami", "11:14 PM to 06:58 AM (2 Mar)"],
+        ["2 Mar", "Tuesday", "06:46 AM to 03:24 PM", "Mula", "Dashami", "07:03 AM to 03:21 PM"],
+        [
+          "3 Mar",
+          "Wednesday",
+          "01:06 AM to 06:44 AM (4 Mar)",
+          "Uttara Ashadha",
+          "Ekadashi",
+          "01:08 AM to 06:56 AM (4 Mar)",
+        ],
+        [
+          "4 Mar",
+          "Thursday",
+          "06:44 AM to 01:35 AM (5 Mar)",
+          "Uttara Ashadha",
+          "Dwadashi",
+          "07:01 AM to 01:32 AM (5 Mar)",
+        ],
+        [
+          "9 Mar",
+          "Tuesday",
+          "09:58 AM to 06:37 AM (10 Mar)",
+          "Uttara Bhadrapada",
+          "Pratipada, Dwitiya",
+          "10:00 AM to 06:51 AM (10 Mar)",
+        ],
+        [
+          "10 Mar",
+          "Wednesday",
+          "06:37 AM to 05:13 AM (11 Mar)",
+          "Uttara Bhadrapada, Revati",
+          "Dwitiya, Tritiya",
+          "06:56 AM to 05:10 AM (11 Mar)",
+        ],
+        ["14 Mar", "Sunday", "05:10 PM to 06:31 AM (15 Mar)", "Rohini", "Saptami", "05:12 PM to 06:46 AM (15 Mar)"],
+      ],
+    },
+    {
+      type: "p",
+      text: "Bracket wali tarikh ka matlab: panchang ka din sooryoday se agle sooryoday tak chalta hai. Isliye 3 March ka muhurat clock par 4 March ki bhor 01:06 AM se 06:44 AM tak hai, par panchang mein woh 3 March ke khaate mein likha jaata hai. Yahi baat 1 March ki raat wali window par bhi lagti hai. Card chhapwaate waqt aur hall book karte waqt yeh farak saaf rakhein, warna parivaar galat raat ko taiyaar ho sakta hai.",
+    },
+    {
+      type: "h2",
+      text: "Har tarikh ko practically kaise padhein",
+    },
+    {
+      type: "p",
+      text: "Sirf tarikh dekhkar booking mat kijiye. Window kitni lambi hai aur din ka kaunsa hissa hai, yeh dekhna utna hi zaroori hai, kyunki pheron aur kanyadaan ke liye pandit ko poora samay chahiye. Neeche har din ki window ki lambai Drik ke New Delhi time se nikaali gayi hai:",
+    },
+    {
+      type: "ul",
+      items: [
+        "1 March (Monday) — lagbhag 7 ghante 34 minute, raat 11:12 se 2 March ki subah 06:46 tak. Mula nakshatra mein, raat ke pheron wali shaadi ke liye. Baraat shaam ko hogi par muhurat raat 11 baje ke baad khulta hai, isliye programme ka time pehle se baant lein.",
+        "2 March (Tuesday) — lagbhag 8 ghante 38 minute, subah 06:46 se dopahar 03:24 tak. Din ki shaadi ke liye seedha option; shaam ki baraat is window mein nahi aayegi.",
+        "3 March (Wednesday) — March ki sabse chhoti window, lagbhag 5 ghante 38 minute, par woh 4 March ki bhor 01:06 se 06:44 tak hai. Bhor ke pheron wali shaadi ke liye, aur mehmaanon ko yeh pehle se batana zaroori hai.",
+        "4 March (Thursday) — lagbhag 18 ghante 51 minute, subah 06:44 se 5 March ki raat 01:35 tak. Mahine ki doosri sabse lambi window; din ki shaadi ho ya raat ke phere, dono aaraam se fit ho jaate hain. Isi din Vijaya Ekadashi bhi hai.",
+        "9 March (Tuesday) — lagbhag 20 ghante 39 minute, subah 09:58 se 10 March ki subah 06:37 tak. Uttara Bhadrapada nakshatra mein, poore din aur raat ke liye khuli window.",
+        "10 March (Wednesday) — March ki sabse lambi window, lagbhag 22 ghante 36 minute, subah 06:37 se 11 March ki bhor 05:13 tak. Jin gharon mein rasmein lambi chalti hain, unke liye mahine ki sabse aaraam wali date.",
+        "14 March (Sunday) — lagbhag 13 ghante 21 minute, shaam 05:10 se 15 March ki subah 06:31 tak. Rohini nakshatra mein, aur season ki aakhri tarikh. Shaam ki baraat aur raat ke pheron ka classic pattern isi din fit baithta hai.",
+      ],
+    },
+    {
+      type: "p",
+      text: "Ek baat March ki list ki saaf pehchaan hai: saat mein se sirf ek tarikh weekend par hai — Sunday 14 March — aur wahi season ki aakhri tarikh bhi hai. Baaki chhah dates Monday se Thursday tak padti hain. Isliye jin parivaaron mein door se mehmaan aane hain, unke liye 14 March sabse aasaan din hai, aur usi wajah se us din hall, pandit aur caterer sabse pehle book ho jaate hain. Agar 14 March nahi mil raha, to doosra aaraam wala jod 9 aur 10 March ka hai: lagataar do lambi window, jisme mehndi-haldi aur phere do dinon mein baante ja sakte hain.",
+    },
+    {
+      type: "h2",
+      text: "15 March se shaadi kyun band? Meena Sankranti aur Kharmas",
+    },
+    {
+      type: "p",
+      text: "March 2027 ki list 14 tarikh par rukne ki wajah ek hi hai: Surya ka rashi badalna. Drik Panchang ke mutabik Meena Sankranti Monday 15 March 2027 ko subah 07:04 AM par hai, jab Surya Kumbh se Meen rashi mein jaata hai. Meen Brihaspati (Guru) ki rashi hai, aur jab Surya Guru ki rashi mein hota hai to us saur maas ko North India mein Kharmas kehte hain. Is daur mein panchang vivah muhurat dete hi nahi.",
+    },
+    {
+      type: "p",
+      text: "Isi wajah se Drik 16 se 31 March tak har din par 'Prohibited Solar month' likhta hai, aur 15 March par 'Day partially overlaps with Prohibited Solar month' — kyunki us din sooryoday (06:31 AM) ke sirf 33 minute baad Sankranti ka moment aa jaata hai. Meena Sankranti ka punya kaal New Delhi ke liye 07:04 AM se 01:27 PM hai aur maha punya kaal 07:04 AM se 09:04 AM. Yeh Kharmas 14 April 2027 ko dopahar 03:33 PM par khatam hota hai, jab Surya Mesh rashi mein jaata hai, aur season 18 April se dobara khulta hai.",
+    },
+    {
+      type: "p",
+      text: "Dhyaan dein ki 14 March ki muhurat window 15 March ki subah 06:31 baje — yani theek sooryoday par — khatam hoti hai, Sankranti ke moment se 33 minute pehle. Yeh sanyog nahi hai: panchang us window ko wahin kaat deta hai jahan shubh saur maas khatam ho raha hai. Saal ka doosra Kharmas kya hota hai, kya karein aur kya na karein, yeh [Kharmas 2026](/blog/kharmas-2026) guide mein detail se samjhaya gaya hai — wahi niyam Meena Kharmas par bhi lagte hain.",
+    },
+    {
+      type: "h2",
+      text: "Beech ki tarikh kyun chhooti? (5 se 13 March)",
+    },
+    {
+      type: "p",
+      text: "Kharmas se pehle bhi har din muhurat nahi hota. Vivah muhurat ke liye nakshatra, tithi, yoga aur karana sab ek saath theek hone chahiye; ek bhi check fail ho to woh din list se bahar. Drik Panchang har rejected din ke saath wajah deta hai, aur March 2027 mein wajah lagbhag poori tarah ek hi hai — shubh nakshatra ka na milna:",
+    },
+    {
+      type: "table",
+      head: ["Tarikh", "Drik Panchang ki wajah"],
+      rows: [
+        ["5, 6, 7, 8 Mar", "Shubh nakshatra uplabdh nahi"],
+        ["11, 12, 13 Mar", "Shubh nakshatra uplabdh nahi"],
+        ["15 Mar", "Din ka ek hissa prohibited saur maas (Meena Kharmas) mein chala jaata hai"],
+        ["16 se 31 Mar", "Prohibited solar month — poora Meena Kharmas"],
+      ],
+    },
+    {
+      type: "p",
+      text: "Dhyaan dene wali baat yeh hai ki January aur February mein kai din 'ashubh yoga' ya 'ashubh karana' ki wajah se kate the. March mein aisa ek bhi din nahi hai — Drik har chhoote hue din par ek hi line likhta hai: shubh nakshatra uplabdh nahi. 5 se 8 March tak Chandrama Shravana, Dhanishtha, Shatabhisha aur Purva Bhadrapada se guzarta hai, aur 11 se 13 March tak Ashwini, Bharani aur Krittika se. 11 March ki subah Revati 11:19 AM tak rehti zaroor hai, par us nakshatra ka muhurat 10 March wale panchang din ke saath hi bhor 05:13 par khatam ho jaata hai. Isliye March ki saat dates do saaf jhundon mein aati hain: 1 se 4 March, phir 9 aur 10 March, aur aakhir mein akeli 14 March.",
+    },
+    {
+      type: "h2",
+      text: "March 2027 ke tyohaar: Maha Shivaratri, Holi aur Holashtak",
+    },
+    {
+      type: "p",
+      text: "March mein teen cheezein aisi hain jinke baare mein parivaar aksar poochhte hain, aur teeno ka is list par alag-alag asar hai.",
+    },
+    {
+      type: "ul",
+      items: [
+        "Maha Shivaratri — Saturday 6 March 2027 (Phalguna, Krishna Chaturdashi). Yeh mahine ka sabse bada vrat hai, par vivah muhurat ki list mein 6 March nahi hai, kyunki us din shubh nakshatra uplabdh nahi hai. Kai parivaar isi din sagai ya pooja rakhte hain; shaadi ke liye yeh din panchang nahi deta.",
+        "Somavati Amavasya — Monday 8 March 2027. Amavasya par vivah nahi hota, isliye yeh date bhi list mein nahi hai. Pitra-tarpan aur snan-daan ke liye yeh din khaas maana jaata hai.",
+        "Holika Dahan aur Holi — Chhoti Holi aur Holika Dahan Sunday 21 March 2027 ko hain, aur Holi Monday 22 March ko. Dono Kharmas ke andar padte hain, isliye vivah ka sawaal hi nahi uthta. Tyohaar manane par Kharmas ki koi rok nahi hai — rok sirf un sanskaron par hai jinke liye muhurat nikalwaya jaata hai.",
+        "Holashtak — Holi se pehle ke aath din. Parampara mein yeh Phalguna Shukla Ashtami se Purnima tak maana jaata hai, aur 2027 mein Ashtami tithi 15 March ko subah 10:50 AM se shuru hoti hai. Yani Holashtak aur Meena Kharmas lagbhag ek hi din se shuru ho rahe hain, aur 14 March ki muhurat window (jo 15 March ki subah 06:31 par khatam hoti hai) dono se pehle poori ho jaati hai.",
+      ],
+    },
+    {
+      type: "p",
+      text: "Holashtak ki shuruaat ko lekar panchang aapas mein thode alag hain — kuch list use 14 March se hi gin leti hain. Agar aapke ghar mein Holashtak ka niyam sakhti se maana jaata hai, to 14 March ki date apne purohit se ek baar confirm kar lein. Drik Panchang us din muhurat de raha hai, aur GaneshaSpeaks bhi.",
+    },
+    {
+      type: "p",
+      text: "Ek rahat ki baat: March 2027 mein koi grahan nahi hai. 2027 ke paanch grahan February, July aur August mein padte hain, isliye sutak ka sawaal is mahine ki kisi bhi tarikh par nahi uthta. Poori list [Grahan 2027](/blog/grahan-2027) mein hai.",
+    },
+    {
+      type: "h2",
+      text: "Yeh list kaise bani: sources aur cross-check",
+    },
+    {
+      type: "p",
+      text: "Zyaadatar wedding-date pages ek panchang copy karke use final bana dete hain. Humne teen list khol kar milaayi, aur table mein sirf woh dates rakhi hain jin par pehli do sehmat hain:",
+    },
+    {
+      type: "ul",
+      items: [
+        "Drik Panchang (drikpanchang.com) ka '2027 Hindu Marriage Dates with Muhurat' page, New Delhi ke liye — yeh hamara primary source hai. Yeh March 2027 mein saaf likhta hai ki '7 Shubh days available for marriage in March', aur har rejected din ki wajah bhi deta hai. 10 December 2026 ko dobara padha gaya.",
+        "GaneshaSpeaks (ganeshaspeaks.com) ka Marriage Muhurat 2027 page — cross-check. Wahan bhi wahi 7 tarikh hain, wahi nakshatra aur wahi tithi; clock time rounding aur sooryoday ke anumaan ki wajah se kuch minute aage-peeche hai. Inki list mein bhi 15 March se 17 April tak ek bhi date nahi hai. 10 December 2026 ko padha gaya.",
+        "ProKerala (prokerala.com) ka Marriage Muhurat 2027 page, New Delhi par set karke — teesri list. ProKerala lagna-based tarike se kam aur chhoti windows deta hai: March ke liye sirf chaar — 2 March 02:07 AM se 06:49 AM, 4 March 01:05 AM se 5 March 01:35 AM, 10 March 06:40 AM se 11 March 11:19 AM, aur 14 March 12:32 PM se 15 March 06:55 AM.",
+        "Meena Sankranti ka moment do jagah se milaaya gaya: Drik Panchang ka Meena Sankranti 2027 page 15 March, 07:04 AM deta hai (punya kaal 07:04 AM se 01:27 PM, New Delhi), aur ProKerala wahi moment 06:55 AM batata hai. Tarikh par dono sehmat hain.",
+      ],
+    },
+    {
+      type: "p",
+      text: "Do baaton par dhyaan dein. Pehli: Drik aur GaneshaSpeaks ke beech March mein koi vivaad nahi hai — February mein 24 February jaisi ek date thi jo sirf ek list par thi aur isliye hamari table se bahar rakhi gayi thi, par March mein aisi koi date nahi hai. Saaton tarikh dono par hain, isliye is mahine ki table se koi date hataayi nahi gayi. Doosri: ProKerala apni windows clock date ke hisaab se likhta hai, panchang din ke hisaab se nahi. Uski pehli window (2 March ki bhor) asal mein Drik ki 1 March wali listing ke andar aati hai, aur doosri window Drik ki 3 aur 4 March wali dono windows ko ek saath cover kar leti hai. Panchang-din mein badlein to ProKerala ki chaar windows 1, 3, 4, 10 aur 14 March par baithti hain; 2 aur 9 March uski list mein nahi hain, aur 10 March wali window woh Drik se lagbhag chhah ghante aage tak le jaata hai.",
+    },
+    {
+      type: "p",
+      text: "Aakhir mein ek convention note, kyunki isse list badal jaati hai: yeh ek North Indian, Purnimant list hai aur sirf panchang shuddhi karti hai — lagna shuddhi nahi. Tamil, Bengali, Marathi aur Mithila panchang apne niyam lagaate hain aur unki March list alag ho sakti hai. Panchang publisher apne page update bhi karte hain, isliye booking se pehle source dobara dekh lena samajhdari hai.",
+    },
+    {
+      type: "h2",
+      text: "7 mein se sahi tarikh kaise chunein",
+    },
+    {
+      type: "p",
+      text: "Muhurat sirf yeh batata hai ki aasmaan kab anukool maana jaata hai. Yeh nahi batata ki ladka-ladki ka milan kaisa hai. Isliye zyaadatar parivaar yeh kram follow karte hain:",
+    },
+    {
+      type: "ul",
+      items: [
+        "Pehle kundli milan karein. Dono ki janam tarikh, samay aur jagah [free kundli matching](/matching) tool mein daalein aur 36 gun ke saath har koot dekhein. Step-by-step tarika [gun milan by date of birth](/blog/gun-milan-by-date-of-birth) mein hai.",
+        "Manglik alag se dekhein. Yeh 36 gun ka hissa nahi hai; dono ke liye [Manglik check](/manglik) alag se karein.",
+        "Rasmon ke hisaab se window chunein. Din ki shaadi ke liye 2 March; raat aur bhor ke pheron ke liye 1, 3 ya 14 March; dono ke liye lambi window 4, 9 aur 10 March.",
+        "Sabse chhoti window (3 March, lagbhag 5 ghante 38 minute, woh bhi bhor mein) tabhi lein jab pandit ne pehle se bata diya ho ki us samay mein kaunsi rasm hogi.",
+        "Mehmaanon ka safar bhi jodein. Sirf 14 March weekend par hai; baaki chhah dates weekday par hain, isliye door se aane walon ko chhutti ka intezaam pehle se batana padega.",
+        "Apne shehar ka time nikalwayein. Yeh sab time New Delhi ke hain; doosre shehar mein shuru aur khatam hone ka time badal sakta hai.",
+        "2-3 tarikh shortlist karke family pandit ke paas le jaayein. Woh dono kundli dekhkar lagna shuddhi karenge aur ek tarikh final karenge. Uske baad hi hall aur caterer book karein.",
+      ],
+    },
+    {
+      type: "h2",
+      text: "Pehle milan, phir muhurat",
+    },
+    {
+      type: "p",
+      text: "Kai parivaar ulta kar dete hain: pehle hall book, phir kundli. Agar baad mein Nadi ya Bhakoot mein zero nikle, ya Manglik ki baat uthe, to booking aur rishta dono par dabaav aa jaata hai. Kundli milan sirf kuch minute ka kaam hai, isliye date pakki karne se pehle [kundli matching](/matching) kar lein. Score kam aaye to ghabraayein nahi; [kitne gun milne chahiye](/blog/kitne-gun-milne-chahiye) mein score ke bands aur parihar samjhaaye gaye hain.",
+    },
+    {
+      type: "p",
+      text: "Agar abhi rishta pakka nahi hua hai aur sawaal yeh hai ki shaadi ka daur kab aayega, to woh muhurat se alag cheez hai. Apni kundli mein 7th house, Shukra-Guru, Navamsa aur chal rahi dasha ko saath padhne ka tarika [kundli se shaadi ki umar](/blog/kundli-se-shaadi-ki-umar) mein step by step diya gaya hai. Muhurat tab kaam aata hai jab date chunni ho; woh guide tab kaam aati hai jab yeh samajhna ho ki date dhoondhne ka samay aa bhi gaya hai ya nahi.",
+    },
+    {
+      type: "h2",
+      text: "Kya avoid karein",
+    },
+    {
+      type: "ul",
+      items: [
+        "Ek list se tarikh aur doosri se time mila dena. Isse galat window ban jaati hai. Ek panchang chunein aur usi par tike rahein — is page ki main table Drik ke New Delhi time par hai.",
+        "Bhor wali dates (1 aur 3 March) ko agle calendar din ki date samajh kar card chhapwa dena. Panchang din sooryoday se sooryoday tak hota hai.",
+        "15 March ya uske baad ki koi tarikh pakad lena yeh soch kar ki 'mahine ke aakhir mein bhi to din hoga'. Meena Kharmas 14 April tak chalta hai; agli shaadi ki tarikh 18 April hai.",
+        "Sabse chhoti window (3 March) par poori vidhi fit karne ki koshish karna.",
+        "New Delhi ka time apne shehar mein seedha utha lena, khaas kar jab window bhor mein ho.",
+        "Pandit se baat karne se pehle hall, caterer aur band ka advance de dena. Lagna shuddhi ke baad tarikh badal sakti hai.",
+      ],
+    },
+    {
+      type: "h2",
+      text: "City aur time zone ka dhyaan rakhein",
+    },
+    {
+      type: "ul",
+      items: [
+        "Is page ke sab time New Delhi aur IST mein hain. Sooryoday poorab-paschim ke hisaab se badalta hai, isliye Kolkata, Ahmedabad, Mumbai ya Chennai mein window thodi aage-peeche ho sakti hai.",
+        "Tarikh aksar poore North India mein same rehti hai, par clock time city ke hisaab se nikalwana chahiye.",
+        "Meena Sankranti ka moment (15 March, 07:04 AM) poore India mein ek hi rehta hai, kyunki woh ek khagolik ghatna hai. Punya kaal sooryoday se juda hota hai, isliye woh shehar ke hisaab se badalta hai.",
+        "Videsh mein shaadi ho to local time zone ke hisaab se muhurat pandit se dobara nikalwayein; IST time seedha mat utha lein.",
+        "Ek personal kundli match zaroor karwayein. Panchang sab ke liye ek jaisa hai; aapki kundli nahi.",
+      ],
+    },
+    {
+      type: "h2",
+      text: "March ke baad: April aur May 2027",
+    },
+    {
+      type: "p",
+      text: "Meena Kharmas 14 April 2027 ko dopahar 03:33 PM par khatam hota hai, par us din aur uske agle do din par panchang ko shubh nakshatra, yoga ya karana nahi milta. Isliye season ki agli tarikh Sunday 18 April hai, jiska Drik muhurat subah 06:05 se raat 09:58 tak hai (Uttara Phalguni nakshatra). April mein kul 9 tarikh hain, aur May 2027 saal ka sabse khula mahina hai jisme 18 tarikh hain. Mahine-dar-mahine poori list [Vivah Muhurat 2027](/blog/vivah-muhurat-2027) mein hai.",
+    },
+    {
+      type: "p",
+      text: "Practical salaah: Kharmas ke yeh chaar hafte (15 March se 14 April) date final karne ke liye sabse achha samay hote hain. Hall, pandit aur caterer ki baat is daur mein aaraam se ho jaati hai, aur season khulte hi achhi tarikhein jaldi book ho jaati hain.",
+    },
+    {
+      type: "h2",
+      text: "Bottom line",
+    },
+    {
+      type: "p",
+      text: "March 2027 mein shaadi ki 7 confirmed tarikh hain — 1, 2, 3, 4, 9, 10 aur 14 March — jin par Drik Panchang (New Delhi) aur GaneshaSpeaks dono sehmat hain. Saari tarikhein mahine ke pehle aadhe hisse mein hain, kyunki 15 March ko subah 07:04 par Meena Sankranti ke saath Kharmas shuru ho jaata hai aur 14 April tak chalta hai. Sabse lambi window 10 March ki hai, sabse chhoti 3 March ki, aur Sunday 14 March ikloti weekend date hone ke saath season ki aakhri tarikh bhi hai. Pehle [kundli milan](/matching) karein, phir 2-3 tarikh shortlist karke apne pandit se apne shehar ka time aur lagna shuddhi confirm karwayein.",
+    },
+  ],
+  faqs: [
+    {
+      q: "March 2027 mein shaadi ki kitni shubh tarikh hain?",
+      a: "7 tarikh, jin par Drik Panchang (New Delhi) aur GaneshaSpeaks dono sehmat hain: 1, 2, 3, 4, 9, 10 aur 14 March. March mein koi aisi tarikh nahi hai jo sirf ek panchang par ho, isliye dono list bilkul ek jaisi hain.",
+    },
+    {
+      q: "March 2027 mein shaadi ki aakhri tarikh kaunsi hai?",
+      a: "Sunday 14 March 2027, jiska muhurat shaam 05:10 PM se 15 March ki subah 06:31 AM tak hai (Drik, New Delhi), Rohini nakshatra aur Saptami tithi mein. Uske baad Meena Kharmas lag jaata hai aur agla vivah muhurat 18 April 2027 ko aata hai.",
+    },
+    {
+      q: "15 March 2027 ke baad shaadi kyun nahi ho sakti?",
+      a: "15 March ko subah 07:04 AM par Meena Sankranti hoti hai aur Surya Guru ki rashi Meen mein chala jaata hai. Is saur maas ko Kharmas kehte hain aur North Indian panchang is daur mein vivah muhurat nahi dete. Kharmas 14 April 2027 ko dopahar 03:33 PM par khatam hota hai.",
+    },
+    {
+      q: "March 2027 mein weekend par shaadi ki tarikh kaunsi hai?",
+      a: "Sirf ek — Sunday 14 March, jiska muhurat 05:10 PM se 15 March ki subah 06:31 AM tak hai. Baaki chhah tarikhein Monday se Thursday ke beech padti hain, isliye door se aane wale mehmaanon ke liye 14 March sabse aasaan din hai aur us par demand bhi sabse zyada rehti hai.",
+    },
+    {
+      q: "March 2027 ki sabse lambi aur sabse chhoti muhurat window kaunsi hai?",
+      a: "Sabse lambi 10 March ki hai — lagbhag 22 ghante 36 minute, subah 06:37 se 11 March ki bhor 05:13 tak. Sabse chhoti 3 March ki hai — lagbhag 5 ghante 38 minute, aur woh bhi 4 March ki bhor 01:06 se 06:44 tak.",
+    },
+    {
+      q: "Maha Shivaratri ya Holi par shaadi ho sakti hai?",
+      a: "Nahi. Maha Shivaratri 6 March 2027 ko hai aur us din Drik Panchang ko shubh nakshatra nahi milta. Holika Dahan 21 March aur Holi 22 March ko hain, jo Meena Kharmas ke andar aate hain. Tyohaar manane par koi rok nahi hai; rok sirf vivah jaise sanskaron par hai.",
+    },
+    {
+      q: "Holashtak ka 14 March ki date par kya asar hai?",
+      a: "Holashtak Phalguna Shukla Ashtami se Purnima tak maana jaata hai, aur 2027 mein Ashtami 15 March ko subah 10:50 AM se shuru hoti hai. 14 March ki muhurat window 15 March ki subah 06:31 par hi khatam ho jaati hai. Kuch panchang Holashtak 14 March se hi gin lete hain, isliye jin gharon mein yeh niyam sakhti se maana jaata hai, woh apne purohit se confirm kar lein.",
+    },
+    {
+      q: "Kya yeh time mere shehar ke liye bhi same hai?",
+      a: "Nahi. Yeh time New Delhi, IST ke hain. Sooryoday shehar ke hisaab se badalta hai, isliye doosre shehar mein window thodi aage-peeche hogi. Apne shehar ka exact time aur dono ki kundli ke hisaab se lagna shuddhi pandit se karwayein.",
+    },
+    {
+      q: "Muhurat se pehle kundli milan zaroori hai?",
+      a: "Zyaadatar parivaar pehle kundli milan karte hain, phir muhurat shortlist karte hain, aur aakhir mein pandit se lagna shuddhi karwaate hain. Milan aap [free kundli matching](/matching) tool par kuch minute mein kar sakte hain, aur Manglik check [alag se](/manglik) hota hai.",
     },
   ],
 };
 
 export const POSTS: Post[] = [
+  march2027ShaadiMuhurat,
   kharmas2026,
   february2027ShaadiMuhurat,
   january2027ShaadiMuhurat,

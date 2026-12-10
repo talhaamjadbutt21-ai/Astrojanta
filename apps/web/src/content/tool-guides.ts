@@ -59,12 +59,14 @@ export const kundliGuide: ToolGuide = {
         "Rashi (Moon sign): the sign the Moon occupied at birth. Vedic astrology gives the Moon sign more weight than the Sun sign, and it is used for daily horoscopes, Sade Sati and Kundli matching. Your birth Nakshatra — one of 27 lunar mansions — refines this further.",
         "Grahas (planets): Vedic astrology uses nine grahas — Sun, Moon, Mars, Mercury, Jupiter, Venus, Saturn and the lunar nodes Rahu and Ketu. Their sign, house, and the houses they rule describe how each life area plays out.",
         "Divisional charts: the D1 (Rashi chart) is the main chart. The D9 Navamsa chart divides each sign into nine parts and is traditionally read for marriage, spouse and the inner strength of planets.",
+        "Once your chart is on screen, read it in a fixed order rather than all at once: the house your question belongs to, that house's lord, the karaka planet, and then the dasha. [Kundli kaise padhein](/blog/ai-kundli-reader) runs that order end to end on a sample chart.",
       ],
     },
     {
       title: "Dasha: the timing system",
       paragraphs: [
         "Vimshottari dasha is a 120-year cycle of planetary periods. Your starting dasha is set by the Nakshatra of your Moon at birth, and each mahadasha (major period) is split into antardashas (sub-periods). Astrologers read the dasha running at any time together with transits to judge when events are likely. Your Kundli lists the dasha sequence with dates so you can see which period you are in now.",
+        "If you want to check those dates yourself — or work out a period that falls years ahead — [mahadasha kaise nikalein](/blog/vimshottari-mahadasha) shows the dasha balance formula, the antardasha length grid and a full worked timeline.",
       ],
     },
     {
@@ -207,6 +209,7 @@ export const matchingGuide: ToolGuide = {
       paragraphs: [
         "Nadi dosha occurs when both people have the same Nadi, giving 0 out of 8 points in that koota. Bhakoot dosha occurs when the Moon signs are in certain positions from each other (2/12, 6/8 or 5/9), giving 0 out of 7. Classical texts list exceptions (parihara) that can cancel these doshas, for example when the Moon-sign lords are the same or friends, or in some cases when the Nakshatras differ. Your matching report flags these doshas so you can discuss them in context.",
         "Kundli matching is one input among many. Compatibility, communication and shared values still matter most; treat the score as guidance rather than a verdict.",
+        "Matching compares two charts. If the question is about one person — whether the marriage window is even open yet — that is read from the 7th house, Venus and Jupiter, the Navamsa and the dasha instead: see [kundli se shaadi ki umar](/blog/kundli-se-shaadi-ki-umar).",
         "Pehle milan, phir shaadi ki tareekh: gun milan ke baad muhurat dekhna ho to [vivah muhurat 2027](/blog/vivah-muhurat-2027) mein cited panchang ke hisaab se shubh tarikhein hain.",
       ],
     },
