@@ -4363,7 +4363,7 @@ const vivahMuhurat2027: Post = {
     { type: "h3", text: "March 2027 — 7 dates" },
     {
       type: "p",
-      text: "The season closes mid-month. Meena Sankranti falls at 07:04 AM on 15 March and Kharmas runs from there to mid-April. The 14 March window ends at 06:31 AM on 15 March, just before that boundary.",
+      text: "The season closes mid-month. Meena Sankranti falls at 07:04 AM on 15 March and Kharmas runs from there to mid-April. The 14 March window ends at 06:31 AM on 15 March, just before that boundary. Window lengths, the festival clashes and the full reject list for the month are in [March 2027 shaadi muhurat](/blog/march-2027-shaadi-muhurat).",
     },
     {
       type: "table",
@@ -7959,7 +7959,7 @@ const january2027ShaadiMuhurat: Post = {
     },
     {
       type: "p",
-      text: "Agla mahina: har February tarikh ka muhurat time, nakshatra, tithi aur window ki lambai [February 2027 shaadi muhurat](/blog/february-2027-shaadi-muhurat) mein hai.",
+      text: "Agla mahina: har February tarikh ka muhurat time, nakshatra, tithi aur window ki lambai [February 2027 shaadi muhurat](/blog/february-2027-shaadi-muhurat) mein hai. Uske baad season tezi se band hota hai — [March 2027 shaadi muhurat](/blog/march-2027-shaadi-muhurat) mein sirf 7 tarikh hain aur aakhri 14 March hai, kyunki 15 March se Meena Kharmas lag jaata hai.",
     },
     {
       type: "h2",
@@ -8270,6 +8270,10 @@ const february2027ShaadiMuhurat: Post = {
       text: "Agar February ki koi tarikh fit nahi baith rahi, to March 2027 mein 7 tarikh hain, par season mahine ke beech mein band ho jaata hai: Meena Sankranti 15 March ko hai aur uske baad Kharmas mid-April tak chalta hai. March ki aakhri date 14 March hai. Uske baad season 18 April se dobara khulta hai, aur May (18 dates) saal ka sabse khula mahina hai. Mahine-dar-mahine poori list [Vivah Muhurat 2027](/blog/vivah-muhurat-2027) mein hai.",
     },
     {
+      type: "p",
+      text: "Agla mahina: saaton March tarikh ka muhurat time, nakshatra, tithi aur window ki lambai, aur Kharmas 15 March se kyun lagta hai — sab [March 2027 shaadi muhurat](/blog/march-2027-shaadi-muhurat) mein hai.",
+    },
+    {
       type: "h2",
       text: "Bottom line",
     },
@@ -8532,12 +8536,320 @@ const kharmas2026: Post = {
     },
     {
       q: "2027 mein agla Kharmas kab hai?",
-      a: "Meena Kharmas, 15 March 2027 (subah 07:04 AM, Meena Sankranti) se 14 April 2027 (dopahar 03:33 PM, Mesha Sankranti) tak — Drik Panchang, New Delhi. ProKerala yahi do moment 06:55 AM aur 03:23 PM deta hai. March ki aakhri shaadi ki tarikh 14 March hai aur season 18 April se dobara khulta hai.",
+      a: "Meena Kharmas, 15 March 2027 (subah 07:04 AM, Meena Sankranti) se 14 April 2027 (dopahar 03:33 PM, Mesha Sankranti) tak — Drik Panchang, New Delhi. ProKerala yahi do moment 06:55 AM aur 03:23 PM deta hai. March ki aakhri shaadi ki tarikh 14 March hai aur season 18 April se dobara khulta hai; poori list [March 2027 shaadi muhurat](/blog/march-2027-shaadi-muhurat) mein hai.",
+    },
+  ],
+};
+
+const march2027ShaadiMuhurat: Post = {
+  slug: "march-2027-shaadi-muhurat",
+  title: "March 2027 Shaadi Muhurat: 7 Shubh Tarikh",
+  h1: "March 2027 Shaadi Muhurat – 7 Shubh Tarikh, Time aur Nakshatra (Season 14 March Ko Band)",
+  description:
+    "March 2027 mein shaadi ki sirf 7 shubh tarikh, 1 se 14 March tak: har din ka muhurat time, nakshatra aur tithi. 15 March se Kharmas kyun lag jaata hai.",
+  keyword: "march 2027 shaadi muhurat",
+  published: "2026-12-10",
+  updated: "2026-12-10",
+  intro:
+    "March 2027 mein shaadi ki 7 shubh tarikh hain: 1, 2, 3, 4, 9, 10 aur 14 March. Saari tarikhein mahine ke pehle aadhe hisse mein hain, kyunki 15 March ko Meena Sankranti ke saath Kharmas shuru ho jaata hai aur season 14 April tak band rehta hai. Yani 14 March (Sunday) is season ki aakhri shaadi ki tarikh hai — uske baad agla muhurat 18 April ko aata hai. Neeche har tarikh ka muhurat time (New Delhi, IST), nakshatra aur tithi ek table mein hai, saath mein kaunsi window kitni lambi hai, Maha Shivaratri aur Holi ka asar, aur 7 mein se apne parivaar ke liye sahi date kaise chunein. Pichhle mahine ki list [February 2027 shaadi muhurat](/blog/february-2027-shaadi-muhurat) mein hai aur poore saal ki [Vivah Muhurat 2027](/blog/vivah-muhurat-2027) par.",
+  body: [
+    {
+      type: "h2",
+      text: "Short answer: March 2027 mein shaadi ki kitni shubh tarikh hain?",
+    },
+    {
+      type: "p",
+      text: "March 2027 mein shaadi ki 7 shubh tarikh hain, aur in saat par Drik Panchang (New Delhi) aur GaneshaSpeaks dono sehmat hain: 1, 2, 3, 4, 9, 10 aur 14 March. Dono list par ek bhi tarikh aisi nahi hai jo sirf ek panchang de raha ho — March ki list February ke mukable saaf hai. 15 March se 14 April tak Meena Kharmas chalta hai, isliye mahine ka doosra aadha hissa poora band hai. Sabse lambi window 10 March ki hai (lagbhag 22 ghante 36 minute), sabse chhoti 3 March ki (lagbhag 5 ghante 38 minute). Final time apne pandit se confirm karein.",
+    },
+    {
+      type: "h2",
+      text: "March 2027 vivah muhurat: poori table (New Delhi, IST)",
+    },
+    {
+      type: "p",
+      text: "Neeche har tarikh ek panchang din hai. Muhurat window, nakshatra aur tithi Drik Panchang ke New Delhi figures hain, jo 10 December 2026 ko live page se dobara check kiye gaye. Aakhri column mein GaneshaSpeaks ka time hai, taaki aap dekh sakein ki dono list kitni paas hain. Tarikh, nakshatra aur tithi teeno par dono sehmat hain; sirf clock time mein kuch minute ka farak hai, jo sooryoday ke anumaan se aata hai.",
+    },
+    {
+      type: "table",
+      head: ["Tarikh", "Din", "Muhurat (Drik, New Delhi)", "Nakshatra", "Tithi", "GaneshaSpeaks time"],
+      rows: [
+        ["1 Mar", "Monday", "11:12 PM to 06:46 AM (2 Mar)", "Mula", "Navami, Dashami", "11:14 PM to 06:58 AM (2 Mar)"],
+        ["2 Mar", "Tuesday", "06:46 AM to 03:24 PM", "Mula", "Dashami", "07:03 AM to 03:21 PM"],
+        [
+          "3 Mar",
+          "Wednesday",
+          "01:06 AM to 06:44 AM (4 Mar)",
+          "Uttara Ashadha",
+          "Ekadashi",
+          "01:08 AM to 06:56 AM (4 Mar)",
+        ],
+        [
+          "4 Mar",
+          "Thursday",
+          "06:44 AM to 01:35 AM (5 Mar)",
+          "Uttara Ashadha",
+          "Dwadashi",
+          "07:01 AM to 01:32 AM (5 Mar)",
+        ],
+        [
+          "9 Mar",
+          "Tuesday",
+          "09:58 AM to 06:37 AM (10 Mar)",
+          "Uttara Bhadrapada",
+          "Pratipada, Dwitiya",
+          "10:00 AM to 06:51 AM (10 Mar)",
+        ],
+        [
+          "10 Mar",
+          "Wednesday",
+          "06:37 AM to 05:13 AM (11 Mar)",
+          "Uttara Bhadrapada, Revati",
+          "Dwitiya, Tritiya",
+          "06:56 AM to 05:10 AM (11 Mar)",
+        ],
+        ["14 Mar", "Sunday", "05:10 PM to 06:31 AM (15 Mar)", "Rohini", "Saptami", "05:12 PM to 06:46 AM (15 Mar)"],
+      ],
+    },
+    {
+      type: "p",
+      text: "Bracket wali tarikh ka matlab: panchang ka din sooryoday se agle sooryoday tak chalta hai. Isliye 3 March ka muhurat clock par 4 March ki bhor 01:06 AM se 06:44 AM tak hai, par panchang mein woh 3 March ke khaate mein likha jaata hai. Yahi baat 1 March ki raat wali window par bhi lagti hai. Card chhapwaate waqt aur hall book karte waqt yeh farak saaf rakhein, warna parivaar galat raat ko taiyaar ho sakta hai.",
+    },
+    {
+      type: "h2",
+      text: "Har tarikh ko practically kaise padhein",
+    },
+    {
+      type: "p",
+      text: "Sirf tarikh dekhkar booking mat kijiye. Window kitni lambi hai aur din ka kaunsa hissa hai, yeh dekhna utna hi zaroori hai, kyunki pheron aur kanyadaan ke liye pandit ko poora samay chahiye. Neeche har din ki window ki lambai Drik ke New Delhi time se nikaali gayi hai:",
+    },
+    {
+      type: "ul",
+      items: [
+        "1 March (Monday) — lagbhag 7 ghante 34 minute, raat 11:12 se 2 March ki subah 06:46 tak. Mula nakshatra mein, raat ke pheron wali shaadi ke liye. Baraat shaam ko hogi par muhurat raat 11 baje ke baad khulta hai, isliye programme ka time pehle se baant lein.",
+        "2 March (Tuesday) — lagbhag 8 ghante 38 minute, subah 06:46 se dopahar 03:24 tak. Din ki shaadi ke liye seedha option; shaam ki baraat is window mein nahi aayegi.",
+        "3 March (Wednesday) — March ki sabse chhoti window, lagbhag 5 ghante 38 minute, par woh 4 March ki bhor 01:06 se 06:44 tak hai. Bhor ke pheron wali shaadi ke liye, aur mehmaanon ko yeh pehle se batana zaroori hai.",
+        "4 March (Thursday) — lagbhag 18 ghante 51 minute, subah 06:44 se 5 March ki raat 01:35 tak. Mahine ki doosri sabse lambi window; din ki shaadi ho ya raat ke phere, dono aaraam se fit ho jaate hain. Isi din Vijaya Ekadashi bhi hai.",
+        "9 March (Tuesday) — lagbhag 20 ghante 39 minute, subah 09:58 se 10 March ki subah 06:37 tak. Uttara Bhadrapada nakshatra mein, poore din aur raat ke liye khuli window.",
+        "10 March (Wednesday) — March ki sabse lambi window, lagbhag 22 ghante 36 minute, subah 06:37 se 11 March ki bhor 05:13 tak. Jin gharon mein rasmein lambi chalti hain, unke liye mahine ki sabse aaraam wali date.",
+        "14 March (Sunday) — lagbhag 13 ghante 21 minute, shaam 05:10 se 15 March ki subah 06:31 tak. Rohini nakshatra mein, aur season ki aakhri tarikh. Shaam ki baraat aur raat ke pheron ka classic pattern isi din fit baithta hai.",
+      ],
+    },
+    {
+      type: "p",
+      text: "Ek baat March ki list ki saaf pehchaan hai: saat mein se sirf ek tarikh weekend par hai — Sunday 14 March — aur wahi season ki aakhri tarikh bhi hai. Baaki chhah dates Monday se Thursday tak padti hain. Isliye jin parivaaron mein door se mehmaan aane hain, unke liye 14 March sabse aasaan din hai, aur usi wajah se us din hall, pandit aur caterer sabse pehle book ho jaate hain. Agar 14 March nahi mil raha, to doosra aaraam wala jod 9 aur 10 March ka hai: lagataar do lambi window, jisme mehndi-haldi aur phere do dinon mein baante ja sakte hain.",
+    },
+    {
+      type: "h2",
+      text: "15 March se shaadi kyun band? Meena Sankranti aur Kharmas",
+    },
+    {
+      type: "p",
+      text: "March 2027 ki list 14 tarikh par rukne ki wajah ek hi hai: Surya ka rashi badalna. Drik Panchang ke mutabik Meena Sankranti Monday 15 March 2027 ko subah 07:04 AM par hai, jab Surya Kumbh se Meen rashi mein jaata hai. Meen Brihaspati (Guru) ki rashi hai, aur jab Surya Guru ki rashi mein hota hai to us saur maas ko North India mein Kharmas kehte hain. Is daur mein panchang vivah muhurat dete hi nahi.",
+    },
+    {
+      type: "p",
+      text: "Isi wajah se Drik 16 se 31 March tak har din par 'Prohibited Solar month' likhta hai, aur 15 March par 'Day partially overlaps with Prohibited Solar month' — kyunki us din sooryoday (06:31 AM) ke sirf 33 minute baad Sankranti ka moment aa jaata hai. Meena Sankranti ka punya kaal New Delhi ke liye 07:04 AM se 01:27 PM hai aur maha punya kaal 07:04 AM se 09:04 AM. Yeh Kharmas 14 April 2027 ko dopahar 03:33 PM par khatam hota hai, jab Surya Mesh rashi mein jaata hai, aur season 18 April se dobara khulta hai.",
+    },
+    {
+      type: "p",
+      text: "Dhyaan dein ki 14 March ki muhurat window 15 March ki subah 06:31 baje — yani theek sooryoday par — khatam hoti hai, Sankranti ke moment se 33 minute pehle. Yeh sanyog nahi hai: panchang us window ko wahin kaat deta hai jahan shubh saur maas khatam ho raha hai. Saal ka doosra Kharmas kya hota hai, kya karein aur kya na karein, yeh [Kharmas 2026](/blog/kharmas-2026) guide mein detail se samjhaya gaya hai — wahi niyam Meena Kharmas par bhi lagte hain.",
+    },
+    {
+      type: "h2",
+      text: "Beech ki tarikh kyun chhooti? (5 se 13 March)",
+    },
+    {
+      type: "p",
+      text: "Kharmas se pehle bhi har din muhurat nahi hota. Vivah muhurat ke liye nakshatra, tithi, yoga aur karana sab ek saath theek hone chahiye; ek bhi check fail ho to woh din list se bahar. Drik Panchang har rejected din ke saath wajah deta hai, aur March 2027 mein wajah lagbhag poori tarah ek hi hai — shubh nakshatra ka na milna:",
+    },
+    {
+      type: "table",
+      head: ["Tarikh", "Drik Panchang ki wajah"],
+      rows: [
+        ["5, 6, 7, 8 Mar", "Shubh nakshatra uplabdh nahi"],
+        ["11, 12, 13 Mar", "Shubh nakshatra uplabdh nahi"],
+        ["15 Mar", "Din ka ek hissa prohibited saur maas (Meena Kharmas) mein chala jaata hai"],
+        ["16 se 31 Mar", "Prohibited solar month — poora Meena Kharmas"],
+      ],
+    },
+    {
+      type: "p",
+      text: "Dhyaan dene wali baat yeh hai ki January aur February mein kai din 'ashubh yoga' ya 'ashubh karana' ki wajah se kate the. March mein aisa ek bhi din nahi hai — Drik har chhoote hue din par ek hi line likhta hai: shubh nakshatra uplabdh nahi. 5 se 8 March tak Chandrama Shravana, Dhanishtha, Shatabhisha aur Purva Bhadrapada se guzarta hai, aur 11 se 13 March tak Ashwini, Bharani aur Krittika se. 11 March ki subah Revati 11:19 AM tak rehti zaroor hai, par us nakshatra ka muhurat 10 March wale panchang din ke saath hi bhor 05:13 par khatam ho jaata hai. Isliye March ki saat dates do saaf jhundon mein aati hain: 1 se 4 March, phir 9 aur 10 March, aur aakhir mein akeli 14 March.",
+    },
+    {
+      type: "h2",
+      text: "March 2027 ke tyohaar: Maha Shivaratri, Holi aur Holashtak",
+    },
+    {
+      type: "p",
+      text: "March mein teen cheezein aisi hain jinke baare mein parivaar aksar poochhte hain, aur teeno ka is list par alag-alag asar hai.",
+    },
+    {
+      type: "ul",
+      items: [
+        "Maha Shivaratri — Saturday 6 March 2027 (Phalguna, Krishna Chaturdashi). Yeh mahine ka sabse bada vrat hai, par vivah muhurat ki list mein 6 March nahi hai, kyunki us din shubh nakshatra uplabdh nahi hai. Kai parivaar isi din sagai ya pooja rakhte hain; shaadi ke liye yeh din panchang nahi deta.",
+        "Somavati Amavasya — Monday 8 March 2027. Amavasya par vivah nahi hota, isliye yeh date bhi list mein nahi hai. Pitra-tarpan aur snan-daan ke liye yeh din khaas maana jaata hai.",
+        "Holika Dahan aur Holi — Chhoti Holi aur Holika Dahan Sunday 21 March 2027 ko hain, aur Holi Monday 22 March ko. Dono Kharmas ke andar padte hain, isliye vivah ka sawaal hi nahi uthta. Tyohaar manane par Kharmas ki koi rok nahi hai — rok sirf un sanskaron par hai jinke liye muhurat nikalwaya jaata hai.",
+        "Holashtak — Holi se pehle ke aath din. Parampara mein yeh Phalguna Shukla Ashtami se Purnima tak maana jaata hai, aur 2027 mein Ashtami tithi 15 March ko subah 10:50 AM se shuru hoti hai. Yani Holashtak aur Meena Kharmas lagbhag ek hi din se shuru ho rahe hain, aur 14 March ki muhurat window (jo 15 March ki subah 06:31 par khatam hoti hai) dono se pehle poori ho jaati hai.",
+      ],
+    },
+    {
+      type: "p",
+      text: "Holashtak ki shuruaat ko lekar panchang aapas mein thode alag hain — kuch list use 14 March se hi gin leti hain. Agar aapke ghar mein Holashtak ka niyam sakhti se maana jaata hai, to 14 March ki date apne purohit se ek baar confirm kar lein. Drik Panchang us din muhurat de raha hai, aur GaneshaSpeaks bhi.",
+    },
+    {
+      type: "p",
+      text: "Ek rahat ki baat: March 2027 mein koi grahan nahi hai. 2027 ke paanch grahan February, July aur August mein padte hain, isliye sutak ka sawaal is mahine ki kisi bhi tarikh par nahi uthta. Poori list [Grahan 2027](/blog/grahan-2027) mein hai.",
+    },
+    {
+      type: "h2",
+      text: "Yeh list kaise bani: sources aur cross-check",
+    },
+    {
+      type: "p",
+      text: "Zyaadatar wedding-date pages ek panchang copy karke use final bana dete hain. Humne teen list khol kar milaayi, aur table mein sirf woh dates rakhi hain jin par pehli do sehmat hain:",
+    },
+    {
+      type: "ul",
+      items: [
+        "Drik Panchang (drikpanchang.com) ka '2027 Hindu Marriage Dates with Muhurat' page, New Delhi ke liye — yeh hamara primary source hai. Yeh March 2027 mein saaf likhta hai ki '7 Shubh days available for marriage in March', aur har rejected din ki wajah bhi deta hai. 10 December 2026 ko dobara padha gaya.",
+        "GaneshaSpeaks (ganeshaspeaks.com) ka Marriage Muhurat 2027 page — cross-check. Wahan bhi wahi 7 tarikh hain, wahi nakshatra aur wahi tithi; clock time rounding aur sooryoday ke anumaan ki wajah se kuch minute aage-peeche hai. Inki list mein bhi 15 March se 17 April tak ek bhi date nahi hai. 10 December 2026 ko padha gaya.",
+        "ProKerala (prokerala.com) ka Marriage Muhurat 2027 page, New Delhi par set karke — teesri list. ProKerala lagna-based tarike se kam aur chhoti windows deta hai: March ke liye sirf chaar — 2 March 02:07 AM se 06:49 AM, 4 March 01:05 AM se 5 March 01:35 AM, 10 March 06:40 AM se 11 March 11:19 AM, aur 14 March 12:32 PM se 15 March 06:55 AM.",
+        "Meena Sankranti ka moment do jagah se milaaya gaya: Drik Panchang ka Meena Sankranti 2027 page 15 March, 07:04 AM deta hai (punya kaal 07:04 AM se 01:27 PM, New Delhi), aur ProKerala wahi moment 06:55 AM batata hai. Tarikh par dono sehmat hain.",
+      ],
+    },
+    {
+      type: "p",
+      text: "Do baaton par dhyaan dein. Pehli: Drik aur GaneshaSpeaks ke beech March mein koi vivaad nahi hai — February mein 24 February jaisi ek date thi jo sirf ek list par thi aur isliye hamari table se bahar rakhi gayi thi, par March mein aisi koi date nahi hai. Saaton tarikh dono par hain, isliye is mahine ki table se koi date hataayi nahi gayi. Doosri: ProKerala apni windows clock date ke hisaab se likhta hai, panchang din ke hisaab se nahi. Uski pehli window (2 March ki bhor) asal mein Drik ki 1 March wali listing ke andar aati hai, aur doosri window Drik ki 3 aur 4 March wali dono windows ko ek saath cover kar leti hai. Panchang-din mein badlein to ProKerala ki chaar windows 1, 3, 4, 10 aur 14 March par baithti hain; 2 aur 9 March uski list mein nahi hain, aur 10 March wali window woh Drik se lagbhag chhah ghante aage tak le jaata hai.",
+    },
+    {
+      type: "p",
+      text: "Aakhir mein ek convention note, kyunki isse list badal jaati hai: yeh ek North Indian, Purnimant list hai aur sirf panchang shuddhi karti hai — lagna shuddhi nahi. Tamil, Bengali, Marathi aur Mithila panchang apne niyam lagaate hain aur unki March list alag ho sakti hai. Panchang publisher apne page update bhi karte hain, isliye booking se pehle source dobara dekh lena samajhdari hai.",
+    },
+    {
+      type: "h2",
+      text: "7 mein se sahi tarikh kaise chunein",
+    },
+    {
+      type: "p",
+      text: "Muhurat sirf yeh batata hai ki aasmaan kab anukool maana jaata hai. Yeh nahi batata ki ladka-ladki ka milan kaisa hai. Isliye zyaadatar parivaar yeh kram follow karte hain:",
+    },
+    {
+      type: "ul",
+      items: [
+        "Pehle kundli milan karein. Dono ki janam tarikh, samay aur jagah [free kundli matching](/matching) tool mein daalein aur 36 gun ke saath har koot dekhein. Step-by-step tarika [gun milan by date of birth](/blog/gun-milan-by-date-of-birth) mein hai.",
+        "Manglik alag se dekhein. Yeh 36 gun ka hissa nahi hai; dono ke liye [Manglik check](/manglik) alag se karein.",
+        "Rasmon ke hisaab se window chunein. Din ki shaadi ke liye 2 March; raat aur bhor ke pheron ke liye 1, 3 ya 14 March; dono ke liye lambi window 4, 9 aur 10 March.",
+        "Sabse chhoti window (3 March, lagbhag 5 ghante 38 minute, woh bhi bhor mein) tabhi lein jab pandit ne pehle se bata diya ho ki us samay mein kaunsi rasm hogi.",
+        "Mehmaanon ka safar bhi jodein. Sirf 14 March weekend par hai; baaki chhah dates weekday par hain, isliye door se aane walon ko chhutti ka intezaam pehle se batana padega.",
+        "Apne shehar ka time nikalwayein. Yeh sab time New Delhi ke hain; doosre shehar mein shuru aur khatam hone ka time badal sakta hai.",
+        "2-3 tarikh shortlist karke family pandit ke paas le jaayein. Woh dono kundli dekhkar lagna shuddhi karenge aur ek tarikh final karenge. Uske baad hi hall aur caterer book karein.",
+      ],
+    },
+    {
+      type: "h2",
+      text: "Pehle milan, phir muhurat",
+    },
+    {
+      type: "p",
+      text: "Kai parivaar ulta kar dete hain: pehle hall book, phir kundli. Agar baad mein Nadi ya Bhakoot mein zero nikle, ya Manglik ki baat uthe, to booking aur rishta dono par dabaav aa jaata hai. Kundli milan sirf kuch minute ka kaam hai, isliye date pakki karne se pehle [kundli matching](/matching) kar lein. Score kam aaye to ghabraayein nahi; [kitne gun milne chahiye](/blog/kitne-gun-milne-chahiye) mein score ke bands aur parihar samjhaaye gaye hain.",
+    },
+    {
+      type: "p",
+      text: "Agar abhi rishta pakka nahi hua hai aur sawaal yeh hai ki shaadi ka daur kab aayega, to woh muhurat se alag cheez hai. Apni kundli mein 7th house, Shukra-Guru, Navamsa aur chal rahi dasha ko saath padhne ka tarika [kundli se shaadi ki umar](/blog/kundli-se-shaadi-ki-umar) mein step by step diya gaya hai. Muhurat tab kaam aata hai jab date chunni ho; woh guide tab kaam aati hai jab yeh samajhna ho ki date dhoondhne ka samay aa bhi gaya hai ya nahi.",
+    },
+    {
+      type: "h2",
+      text: "Kya avoid karein",
+    },
+    {
+      type: "ul",
+      items: [
+        "Ek list se tarikh aur doosri se time mila dena. Isse galat window ban jaati hai. Ek panchang chunein aur usi par tike rahein — is page ki main table Drik ke New Delhi time par hai.",
+        "Bhor wali dates (1 aur 3 March) ko agle calendar din ki date samajh kar card chhapwa dena. Panchang din sooryoday se sooryoday tak hota hai.",
+        "15 March ya uske baad ki koi tarikh pakad lena yeh soch kar ki 'mahine ke aakhir mein bhi to din hoga'. Meena Kharmas 14 April tak chalta hai; agli shaadi ki tarikh 18 April hai.",
+        "Sabse chhoti window (3 March) par poori vidhi fit karne ki koshish karna.",
+        "New Delhi ka time apne shehar mein seedha utha lena, khaas kar jab window bhor mein ho.",
+        "Pandit se baat karne se pehle hall, caterer aur band ka advance de dena. Lagna shuddhi ke baad tarikh badal sakti hai.",
+      ],
+    },
+    {
+      type: "h2",
+      text: "City aur time zone ka dhyaan rakhein",
+    },
+    {
+      type: "ul",
+      items: [
+        "Is page ke sab time New Delhi aur IST mein hain. Sooryoday poorab-paschim ke hisaab se badalta hai, isliye Kolkata, Ahmedabad, Mumbai ya Chennai mein window thodi aage-peeche ho sakti hai.",
+        "Tarikh aksar poore North India mein same rehti hai, par clock time city ke hisaab se nikalwana chahiye.",
+        "Meena Sankranti ka moment (15 March, 07:04 AM) poore India mein ek hi rehta hai, kyunki woh ek khagolik ghatna hai. Punya kaal sooryoday se juda hota hai, isliye woh shehar ke hisaab se badalta hai.",
+        "Videsh mein shaadi ho to local time zone ke hisaab se muhurat pandit se dobara nikalwayein; IST time seedha mat utha lein.",
+        "Ek personal kundli match zaroor karwayein. Panchang sab ke liye ek jaisa hai; aapki kundli nahi.",
+      ],
+    },
+    {
+      type: "h2",
+      text: "March ke baad: April aur May 2027",
+    },
+    {
+      type: "p",
+      text: "Meena Kharmas 14 April 2027 ko dopahar 03:33 PM par khatam hota hai, par us din aur uske agle do din par panchang ko shubh nakshatra, yoga ya karana nahi milta. Isliye season ki agli tarikh Sunday 18 April hai, jiska Drik muhurat subah 06:05 se raat 09:58 tak hai (Uttara Phalguni nakshatra). April mein kul 9 tarikh hain, aur May 2027 saal ka sabse khula mahina hai jisme 18 tarikh hain. Mahine-dar-mahine poori list [Vivah Muhurat 2027](/blog/vivah-muhurat-2027) mein hai.",
+    },
+    {
+      type: "p",
+      text: "Practical salaah: Kharmas ke yeh chaar hafte (15 March se 14 April) date final karne ke liye sabse achha samay hote hain. Hall, pandit aur caterer ki baat is daur mein aaraam se ho jaati hai, aur season khulte hi achhi tarikhein jaldi book ho jaati hain.",
+    },
+    {
+      type: "h2",
+      text: "Bottom line",
+    },
+    {
+      type: "p",
+      text: "March 2027 mein shaadi ki 7 confirmed tarikh hain — 1, 2, 3, 4, 9, 10 aur 14 March — jin par Drik Panchang (New Delhi) aur GaneshaSpeaks dono sehmat hain. Saari tarikhein mahine ke pehle aadhe hisse mein hain, kyunki 15 March ko subah 07:04 par Meena Sankranti ke saath Kharmas shuru ho jaata hai aur 14 April tak chalta hai. Sabse lambi window 10 March ki hai, sabse chhoti 3 March ki, aur Sunday 14 March ikloti weekend date hone ke saath season ki aakhri tarikh bhi hai. Pehle [kundli milan](/matching) karein, phir 2-3 tarikh shortlist karke apne pandit se apne shehar ka time aur lagna shuddhi confirm karwayein.",
+    },
+  ],
+  faqs: [
+    {
+      q: "March 2027 mein shaadi ki kitni shubh tarikh hain?",
+      a: "7 tarikh, jin par Drik Panchang (New Delhi) aur GaneshaSpeaks dono sehmat hain: 1, 2, 3, 4, 9, 10 aur 14 March. March mein koi aisi tarikh nahi hai jo sirf ek panchang par ho, isliye dono list bilkul ek jaisi hain.",
+    },
+    {
+      q: "March 2027 mein shaadi ki aakhri tarikh kaunsi hai?",
+      a: "Sunday 14 March 2027, jiska muhurat shaam 05:10 PM se 15 March ki subah 06:31 AM tak hai (Drik, New Delhi), Rohini nakshatra aur Saptami tithi mein. Uske baad Meena Kharmas lag jaata hai aur agla vivah muhurat 18 April 2027 ko aata hai.",
+    },
+    {
+      q: "15 March 2027 ke baad shaadi kyun nahi ho sakti?",
+      a: "15 March ko subah 07:04 AM par Meena Sankranti hoti hai aur Surya Guru ki rashi Meen mein chala jaata hai. Is saur maas ko Kharmas kehte hain aur North Indian panchang is daur mein vivah muhurat nahi dete. Kharmas 14 April 2027 ko dopahar 03:33 PM par khatam hota hai.",
+    },
+    {
+      q: "March 2027 mein weekend par shaadi ki tarikh kaunsi hai?",
+      a: "Sirf ek — Sunday 14 March, jiska muhurat 05:10 PM se 15 March ki subah 06:31 AM tak hai. Baaki chhah tarikhein Monday se Thursday ke beech padti hain, isliye door se aane wale mehmaanon ke liye 14 March sabse aasaan din hai aur us par demand bhi sabse zyada rehti hai.",
+    },
+    {
+      q: "March 2027 ki sabse lambi aur sabse chhoti muhurat window kaunsi hai?",
+      a: "Sabse lambi 10 March ki hai — lagbhag 22 ghante 36 minute, subah 06:37 se 11 March ki bhor 05:13 tak. Sabse chhoti 3 March ki hai — lagbhag 5 ghante 38 minute, aur woh bhi 4 March ki bhor 01:06 se 06:44 tak.",
+    },
+    {
+      q: "Maha Shivaratri ya Holi par shaadi ho sakti hai?",
+      a: "Nahi. Maha Shivaratri 6 March 2027 ko hai aur us din Drik Panchang ko shubh nakshatra nahi milta. Holika Dahan 21 March aur Holi 22 March ko hain, jo Meena Kharmas ke andar aate hain. Tyohaar manane par koi rok nahi hai; rok sirf vivah jaise sanskaron par hai.",
+    },
+    {
+      q: "Holashtak ka 14 March ki date par kya asar hai?",
+      a: "Holashtak Phalguna Shukla Ashtami se Purnima tak maana jaata hai, aur 2027 mein Ashtami 15 March ko subah 10:50 AM se shuru hoti hai. 14 March ki muhurat window 15 March ki subah 06:31 par hi khatam ho jaati hai. Kuch panchang Holashtak 14 March se hi gin lete hain, isliye jin gharon mein yeh niyam sakhti se maana jaata hai, woh apne purohit se confirm kar lein.",
+    },
+    {
+      q: "Kya yeh time mere shehar ke liye bhi same hai?",
+      a: "Nahi. Yeh time New Delhi, IST ke hain. Sooryoday shehar ke hisaab se badalta hai, isliye doosre shehar mein window thodi aage-peeche hogi. Apne shehar ka exact time aur dono ki kundli ke hisaab se lagna shuddhi pandit se karwayein.",
+    },
+    {
+      q: "Muhurat se pehle kundli milan zaroori hai?",
+      a: "Zyaadatar parivaar pehle kundli milan karte hain, phir muhurat shortlist karte hain, aur aakhir mein pandit se lagna shuddhi karwaate hain. Milan aap [free kundli matching](/matching) tool par kuch minute mein kar sakte hain, aur Manglik check [alag se](/manglik) hota hai.",
     },
   ],
 };
 
 export const POSTS: Post[] = [
+  march2027ShaadiMuhurat,
   kharmas2026,
   february2027ShaadiMuhurat,
   january2027ShaadiMuhurat,
