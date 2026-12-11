@@ -1912,13 +1912,13 @@ const shaniSadeSati2026: Post = {
     "Shani 2026 mein Meen rashi mein: Kumbh, Meen aur Mesh par Sade Sati, Simha aur Dhanu par Dhaiya. Phase-wise asar, IST dates aur saral upay jaanein.",
   keyword: "shani sade sati 2026",
   published: "2026-11-04",
-  updated: "2026-12-07",
+  updated: "2026-12-11",
   shortAnswer: {
-    heading: "Shani margi kab hai?",
-    text: "Shani 11 December 2026 ko lagbhag 5:05 AM IST par Meen rashi mein margi (seedhi chaal mein) hoga. Isse Sade Sati ya Dhaiya ki list nahi badalti: Kumbh, Meen aur Mesh par Sade Sati, aur Simha aur Dhanu par Dhaiya jaari rehti hai.",
+    heading: "Shani margi kab hua?",
+    text: "Shani 11 December 2026 ko lagbhag 5:05 AM IST par Meen rashi mein margi (seedhi chaal mein) ho chuka hai. Sade Sati aur Dhaiya ki list wahi hai: Kumbh, Meen aur Mesh par Sade Sati, aur Simha aur Dhanu par Dhaiya.",
   },
   intro:
-    '"Kya meri Sade Sati chal rahi hai?" is one of the most searched astrology questions in India, and in 2026 the answer is simpler than usual. Shani (Saturn) spends the entire year in Meena rashi (Pisces), so no rashi enters or leaves Sade Sati in 2026. Kumbh (Aquarius), Meen (Pisces) and Mesh (Aries) Moon signs are under Shani Sade Sati, while Simha (Leo) and Dhanu (Sagittarius) are under Shani Dhaiya. Below you will find the exact Shani vakri and margi dates in IST, what each phase of Sade Sati means, rashi-wise effects, what really changes during the retrograde, the dates for 2027–2028, and practical, budget-friendly upay — without the fear that usually comes with the word "Shani".',
+    '"Kya meri Sade Sati chal rahi hai?" is one of the most searched astrology questions in India, and in 2026 the answer is simpler than usual. Shani (Saturn) spends the entire year in Meena rashi (Pisces), so no rashi enters or leaves Sade Sati in 2026. Kumbh (Aquarius), Meen (Pisces) and Mesh (Aries) Moon signs are under Shani Sade Sati, while Simha (Leo) and Dhanu (Sagittarius) are under Shani Dhaiya. Below you will find the exact Shani vakri and margi dates in IST, what each phase of Sade Sati means, rashi-wise effects, what really changed during the retrograde, the dates for 2027–2028, and practical, budget-friendly upay — without the fear that usually comes with the word "Shani".',
   body: [
     { type: "h2", text: "Shani Sade Sati 2026 at a glance (kin rashiyon par Sade Sati hai?)" },
     {
@@ -1949,14 +1949,14 @@ const shaniSadeSati2026: Post = {
     { type: "h2", text: "Shani transit 2026 dates in IST (Shani vakri and margi)" },
     {
       type: "p",
-      text: "Saturn entered sidereal Meena on 29–30 March 2025 (the exact night differs slightly between panchangs). In 2026 it does not change sign at all. Its only two big events are the retrograde (vakri) and direct (margi) stations:",
+      text: "Saturn entered sidereal Meena on 29–30 March 2025 (the exact night differs slightly between panchangs). In 2026 it does not change sign at all. Its only two big events were the retrograde (vakri) and direct (margi) stations, and both are now behind us:",
     },
     {
       type: "table",
       head: ["Event", "Date and time (IST, approx.)", "Saturn's position (Vedic / sidereal)"],
       rows: [
-        ["Shani vakri (turns retrograde)", "Monday 27 July 2026, ~1:10 AM", "about 20°33′ Meena (Pisces)"],
-        ["Shani margi (turns direct)", "Friday 11 December 2026, ~5:05 AM", "about 13°44′ Meena (Pisces)"],
+        ["Shani vakri (turned retrograde)", "Monday 27 July 2026, ~1:10 AM", "about 20°33′ Meena (Pisces)"],
+        ["Shani margi (turned direct)", "Friday 11 December 2026, ~5:05 AM", "about 13°44′ Meena (Pisces)"],
         ["Shani enters Mesh (first time)", "around 3 June 2027", "0° Mesh (Aries)"],
         ["Shani slips back into Meena (vakri)", "around 20–21 October 2027", "29° Meena"],
         ["Shani enters Mesh again, for good", "around 23–24 February 2028", "0° Mesh"],
@@ -2045,10 +2045,10 @@ const shaniSadeSati2026: Post = {
       text: "For Vrishabh, Kark and Makar Moon signs, Saturn is in the 11th, 9th and 3rd houses respectively — the 3rd and 11th are classically among the best positions for Saturn, so 2026 can reward effort. Vrishabh should note, however, that its own Sade Sati begins when Saturn enters Mesh in June 2027.",
     },
 
-    { type: "h2", text: "Shani vakri 2026: does the retrograde make Sade Sati worse?" },
+    { type: "h2", text: "Shani vakri 2026 khatam: did the retrograde make Sade Sati worse?" },
     {
       type: "p",
-      text: "No phase changes because of the retrograde. From 27 July to 11 December 2026 Saturn moves back from about 20° to 13° of Meena, but it never leaves the sign, so nobody enters or exits Sade Sati. What changes is the tone: a vakri Saturn is traditionally read as a time of review — pending matters return, old responsibilities need finishing, and decisions taken earlier in the year are tested. Once Shani becomes margi on 11 December 2026, delayed work usually starts moving again. For a broader view of retrogrades, see our guide to [Budh vakri 2026](/blog/mercury-retrograde-2026).",
+      text: "No phase changed because of the retrograde. From 27 July to 11 December 2026 Saturn moved back from about 20° to 13° of Meena, but it never left the sign, so nobody entered or exited Sade Sati. What changed was the tone: a vakri Saturn is traditionally read as a time of review — pending matters return, old responsibilities need finishing, and decisions taken earlier in the year are tested. Shani became margi on 11 December 2026, so delayed work usually starts moving again from here on. For a broader view of retrogrades, see our guide to [Budh vakri 2026](/blog/mercury-retrograde-2026).",
     },
 
     { type: "h2", text: "Sade Sati dates 2027–2028: when will it end? (Sade Sati kab khatam hogi)" },
@@ -2116,8 +2116,8 @@ const shaniSadeSati2026: Post = {
       a: "Simha (Leo) has Ashtama Shani (Saturn in the 8th) and Dhanu (Sagittarius) has Kantaka Shani (Saturn in the 4th) from the Moon sign.",
     },
     {
-      q: "When is Shani vakri and margi in 2026?",
-      a: "Saturn turns retrograde on 27 July 2026 (around 1 AM IST) and turns direct on 11 December 2026 (around 5 AM IST), staying in Meena throughout.",
+      q: "When were Shani vakri and margi in 2026?",
+      a: "Both are done: Saturn turned retrograde on 27 July 2026 (around 1 AM IST) and turned direct (margi) on 11 December 2026 (around 5 AM IST), staying in Meena throughout.",
     },
     {
       q: "Does Saturn change sign in 2026?",
