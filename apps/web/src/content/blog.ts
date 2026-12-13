@@ -8222,7 +8222,7 @@ const january2027ShaadiMuhurat: Post = {
     },
     {
       type: "p",
-      text: "Drik ke mutabik Makar Sankranti ka moment 14 January 2027 ko raat 09:14 PM hai, jab Surya Makar rashi mein jaata hai. Sankranti raat mein hone ki wajah se parv aur punya kaal agle din, Friday 15 January ko maana gaya hai. Isi subah 07:15 AM se saal ka pehla vivah muhurat bhi khulta hai. Iska matlab: January mein jo bhi shaadi plan karni hai, woh 15 tarikh ya uske baad hi hogi.",
+      text: "Drik ke mutabik Makar Sankranti ka moment 14 January 2027 ko raat 09:14 PM hai, jab Surya Makar rashi mein jaata hai. Sankranti raat mein hone ki wajah se parv aur punya kaal agle din, Friday 15 January ko maana gaya hai — us din ka punya kaal aur city-wise time [Makar Sankranti 2027](/blog/makar-sankranti-2027) mein hai. Isi subah 07:15 AM se saal ka pehla vivah muhurat bhi khulta hai. Iska matlab: January mein jo bhi shaadi plan karni hai, woh 15 tarikh ya uske baad hi hogi.",
     },
     {
       type: "p",
@@ -8699,7 +8699,7 @@ const kharmas2026: Post = {
   published: "2026-12-09",
   updated: "2026-12-09",
   intro:
-    "Kharmas 2026 (Dhanu Kharmas) Wednesday 16 December 2026 ko subah 10:29 AM se shuru hota hai aur Thursday 14 January 2027 ki raat 09:14 PM par khatam hota hai — yani Surya ke Dhanu rashi mein aane se lekar Makar rashi mein jaane tak (Drik Panchang, New Delhi, IST). Makar Sankranti ka snan-daan agle din Friday 15 January 2027 ko hota hai, aur shaadi ka season bhi usi din se khulta hai. Neeche start aur end ka exact time ek table mein hai, phir seedhe jawab: Kharmas hai kya, is mahine mein kya na karein, kya zaroor karein, shaadi aur griha pravesh kab se shuru honge, aur 2027 ka doosra Kharmas kab padta hai. Aage ki shaadi ki tarikhein [January 2027 shaadi muhurat](/blog/january-2027-shaadi-muhurat) aur [February 2027 shaadi muhurat](/blog/february-2027-shaadi-muhurat) mein hain.",
+    "Kharmas 2026 (Dhanu Kharmas) Wednesday 16 December 2026 ko subah 10:29 AM se shuru hota hai aur Thursday 14 January 2027 ki raat 09:14 PM par khatam hota hai — yani Surya ke Dhanu rashi mein aane se lekar Makar rashi mein jaane tak (Drik Panchang, New Delhi, IST). Makar Sankranti ka snan-daan agle din Friday 15 January 2027 ko hota hai, aur shaadi ka season bhi usi din se khulta hai — us din ka punya kaal aur city-wise time [Makar Sankranti 2027](/blog/makar-sankranti-2027) mein hai. Neeche start aur end ka exact time ek table mein hai, phir seedhe jawab: Kharmas hai kya, is mahine mein kya na karein, kya zaroor karein, shaadi aur griha pravesh kab se shuru honge, aur 2027 ka doosra Kharmas kab padta hai. Aage ki shaadi ki tarikhein [January 2027 shaadi muhurat](/blog/january-2027-shaadi-muhurat) aur [February 2027 shaadi muhurat](/blog/february-2027-shaadi-muhurat) mein hain.",
   body: [
     {
       type: "h2",
@@ -8804,7 +8804,7 @@ const kharmas2026: Post = {
     { type: "h2", text: "14 ya 15 January — Kharmas kab khatam hoga?" },
     {
       type: "p",
-      text: "Yeh sabse zyada poochha jaane wala sawaal hai, aur jawab seedha hai. Surya Dhanu se Makar mein 14 January 2027 ko raat 09:14 PM par jaata hai — khagolik roop se Kharmas wahi khatam ho jaata hai. Par yeh moment sooryast ke baad padta hai, aur panchang ka niyam hai ki Makar Sankranti ka punya kaal raat mein nahi, agli subah sooryoday se liya jaata hai. Isliye Makar Sankranti ka snan-daan Friday 15 January 2027 ko hoga, jiska punya kaal New Delhi ke liye 07:15 AM se 05:46 PM aur maha punya kaal 07:15 AM se 09:00 AM hai.",
+      text: "Yeh sabse zyada poochha jaane wala sawaal hai, aur jawab seedha hai. Surya Dhanu se Makar mein 14 January 2027 ko raat 09:14 PM par jaata hai — khagolik roop se Kharmas wahi khatam ho jaata hai. Par yeh moment sooryast ke baad padta hai, aur panchang ka niyam hai ki Makar Sankranti ka punya kaal raat mein nahi, agli subah sooryoday se liya jaata hai. Isliye Makar Sankranti ka snan-daan Friday 15 January 2027 ko hoga, jiska punya kaal New Delhi ke liye 07:15 AM se 05:46 PM aur maha punya kaal 07:15 AM se 09:00 AM hai. Delhi ke alawa Mumbai, Kolkata, Chennai aur Bengaluru ka time, aur us din ki poori rasm, [Makar Sankranti 2027](/blog/makar-sankranti-2027) guide mein hai.",
     },
     {
       type: "p",
@@ -9223,7 +9223,254 @@ const march2027ShaadiMuhurat: Post = {
   ],
 };
 
+const makarSankranti2027: Post = {
+  slug: "makar-sankranti-2027",
+  title: "Makar Sankranti 2027: 14 ya 15 January? Punya Kaal",
+  h1: "Makar Sankranti 2027 – Friday 15 January, Punya Kaal aur Maha Punya Kaal (City-wise Time)",
+  description:
+    "Makar Sankranti 2027 Friday 15 January ko hai — Surya 14 January raat 09:14 PM par Makar mein jaata hai. Delhi punya kaal 07:15 AM se 05:46 PM, city-wise time.",
+  keyword: "makar sankranti 2027",
+  published: "2026-12-13",
+  updated: "2026-12-13",
+  intro:
+    "Makar Sankranti 2027 India mein Friday, 15 January 2027 ko manai jaayegi. Wajah seedhi hai: Surya sidereal Makar rashi mein Thursday, 14 January 2027 ko raat 09:14 PM IST par pravesh karta hai — yani sooryast ke baad — aur panchang ka niyam hai ki aise mein snan, Surya arghya aur daan ka punya kaal agli subah liya jaata hai. New Delhi ke liye 15 January ka punya kaal 07:15 AM se 05:46 PM tak hai (10 ghante 31 minute) aur maha punya kaal 07:15 AM se 09:00 AM tak (1 ghanta 45 minute). Neeche paanch shehar ka time ek table mein hai, punya kaal aur maha punya kaal ka saaf matlab, ghar par karne wali saral rasmein, aur yeh ki Makar Sankranti ke saath [Kharmas 2026](/blog/kharmas-2026) khatam hone par January 2027 mein shubh kaam kab se shuru ho jaate hain.",
+  body: [
+    {
+      type: "h2",
+      text: "Short answer: Makar Sankranti 2027 kab hai — 14 ya 15 January?",
+    },
+    {
+      type: "p",
+      text: "Panchang ke hisaab se parv Friday, 15 January 2027 ko hai. Sankranti ka moment 14 January ko raat 09:14 PM hai, par us waqt din dhal chuka hota hai, isliye snan-daan wala punya kaal 15 January ki subah sooryoday se shuru hota hai. Kuch civil aur restricted-holiday calendar 14 January likhte hain, aur woh bhi galat nahi — woh Sankranti ke din ko gin rahe hain, parv ke din ko nahi. Agar aap snan, arghya ya daan ka time dhoondh rahe hain, to aapka din 15 January hai.",
+    },
+    {
+      type: "table",
+      head: ["Kya", "Tarikh", "Samay (New Delhi, IST)"],
+      rows: [
+        ["Surya ka Makar rashi mein pravesh (Sankranti moment)", "Thursday, 14 January 2027", "09:14 PM"],
+        ["Makar Sankranti parv — snan, arghya, daan", "Friday, 15 January 2027", "poora din"],
+        ["Punya kaal (10 ghante 31 minute)", "Friday, 15 January 2027", "07:15 AM – 05:46 PM"],
+        ["Maha punya kaal (1 ghanta 45 minute)", "Friday, 15 January 2027", "07:15 AM – 09:00 AM"],
+        ["Kharmas khatam, shubh kaam shuru", "Thursday, 14 January 2027", "09:14 PM se"],
+      ],
+    },
+    {
+      type: "p",
+      text: "Sankranti ka moment ek khagolik ghatna hai, isliye uska clock time poore India mein ek hi rehta hai — 09:14 PM. Punya kaal sooryoday aur sooryast se juda hota hai, isliye woh har shehar mein alag hota hai. Agle section mein paanch bade shehron ka time diya gaya hai.",
+    },
+
+    { type: "h2", text: "Sankranti 14 January ko, phir parv 15 January ko kyun?" },
+    {
+      type: "p",
+      text: "Hindu panchang ka din aadhi raat se nahi, sooryoday se agle sooryoday tak chalta hai. Makar Sankranti ka mukhya karm — snan, Surya ko arghya aur daan — din ke ujale mein, Surya ke saamne kiya jaata hai. Jab Surya ka rashi parivartan sooryast ke baad hota hai, jaise is baar raat 09:14 PM par, to us raat punya kaal nahi banta; panchang use agli subah sooryoday se shuru karta hai. Isi niyam se parv 15 January 2027, Friday ko aa jaata hai.",
+    },
+    {
+      type: "p",
+      text: "Isi wajah se aapko do tarah ki list dikhengi. Panchang (Drik Panchang jaisi) 15 January par parv aur punya kaal dikhaate hain. Doosri taraf kai sarkari aur corporate calendar Makar Sankranti ko 14 January par chhaap dete hain, kyunki aam saalon mein Sankranti 14 ko hi padti hai aur restricted-holiday list pehle se tay ho jaati hai. Ghar mein agar koi 14 January keh raha hai aur koi 15, to dono apni jagah theek hain — bas sawaal alag hai. Rasm ka din 15 January hai.",
+    },
+    {
+      type: "p",
+      text: "Ek aur baat jo aksar confusion banati hai: Lohri. Lohri Makar Sankranti se ek raat pehle jalti hai, isliye 2027 mein Lohri Thursday, 14 January ko hai aur Makar Sankranti agle din, 15 January ko. Punjab aur Haryana ke gharon mein yeh kram waise hi chalega jaise hamesha chalta hai.",
+    },
+
+    { type: "h2", text: "City-wise punya kaal aur maha punya kaal (Friday, 15 January 2027)" },
+    {
+      type: "p",
+      text: "Neeche paanch bade shehron ka time hai, Drik Panchang ke Makar Sankranti 2027 page se, IST mein. Dhyaan dein ki punya kaal sooryoday se shuru hota hai, isliye poorab ke shehar (Kolkata) sabse pehle shuru karte hain aur paschim ke shehar (Mumbai) sabse baad mein khatam karte hain:",
+    },
+    {
+      type: "table",
+      head: ["Shehar", "Punya kaal (IST)", "Maha punya kaal (IST)"],
+      rows: [
+        ["New Delhi", "07:15 AM – 05:46 PM", "07:15 AM – 09:00 AM"],
+        ["Mumbai", "07:15 AM – 06:21 PM", "07:15 AM – 09:06 AM"],
+        ["Kolkata", "06:19 AM – 05:13 PM", "06:19 AM – 08:08 AM"],
+        ["Chennai", "06:35 AM – 06:02 PM", "06:35 AM – 08:30 AM"],
+        ["Bengaluru", "06:46 AM – 06:12 PM", "06:46 AM – 08:40 AM"],
+      ],
+    },
+    {
+      type: "p",
+      text: "Jo shehar is list mein nahi hai, uska time nazdeeki shehar se andaza lagaya ja sakta hai, par exact time apne panchang ya purohit se dekh lena behtar hai. Patna aur Ranchi ka time Kolkata ke paas rehta hai; Jaipur, Lucknow aur Chandigarh Delhi ke paas; Pune aur Ahmedabad Mumbai ke paas; Hyderabad Bengaluru aur Chennai ke beech. Lambai har shehar mein lagbhag same rehti hai — punya kaal saadhe das se saadhe gyarah ghante ka, aur maha punya kaal paune do se lagbhag do ghante ka.",
+    },
+
+    { type: "h2", text: "Punya kaal aur maha punya kaal ka matlab kya hai?" },
+    {
+      type: "p",
+      text: "Punya kaal woh window hai jisme Sankranti ka snan, Surya arghya aur daan karna paramparik roop se sabse achha maana jaata hai. Jab Sankranti raat mein padti hai, to punya kaal agle din sooryoday se shuru hota hai aur aam taur par dopahar baad tak chalta hai — 15 January 2027 ko Delhi mein 07:15 AM se 05:46 PM tak.",
+    },
+    {
+      type: "p",
+      text: "Maha punya kaal usi window ka pehla aur sabse khaas hissa hai — Delhi mein 07:15 AM se 09:00 AM, yani sooryoday ke baad ke pehle paune do ghante. Jo log ek hi time chun kar snan aur daan karna chahte hain, woh aam taur par yahi hissa chunte hain. Dono window ki lambai aur shuruaat shehar ke sooryoday par tikti hai, isliye Kolkata mein yeh subah 06:19 se hi khul jaati hai.",
+    },
+    {
+      type: "p",
+      text: "Ek baat saaf samajh lein: yeh window ek paramparik salaah hai, koi deadline nahi. Agar aap maha punya kaal mein snan nahi kar paaye, to punya kaal poore din khula hai; aur agar woh bhi nahi ho paaya, to parampara mein shraddha se kiya gaya daan hi mukhya maana jaata hai. Panchang samay batata hai, dar nahi.",
+    },
+
+    { type: "h2", text: "Ghar par Makar Sankranti kaise manayein (saral tarika)" },
+    {
+      type: "p",
+      text: "Is parv ki poori rasm ghar par, bina kisi kharch ke ho jaati hai. Jo cheezein lagbhag har parivaar karta hai:",
+    },
+    {
+      type: "ul",
+      items: [
+        "Snan — maha punya kaal mein subah nahaana. Nadi ya ghat jaana zaroori nahi hai; ghar ke paani mein thodi til ya Ganga jal milaa kar snan karna hi aam riwaaj hai.",
+        "Surya arghya — tambe ke lote mein jal, thoda roli aur akshat daal kar Surya ko arghya dena aur 'Om Suryaya Namah' ka jaap. Yeh poore parv ka sabse saral aur sabse aam karm hai.",
+        "Til-gud ka daan aur bhog — til aur gud ke laddu ya tilgul baantna, aur ghar mein til-gud ki mithai banana. Thand ke mausam mein yeh rasm practical bhi hai.",
+        "Khichdi — UP aur Bihar mein isi parv ka naam 'Khichdi' hai: urad dal aur chawal ki khichdi banti hai, aur chawal, dal, til, gud ya kambal ka daan kiya jaata hai.",
+        "Daan — ann, til, gud, kambal aur garam kapde. Kisi zaroortmand ko diya gaya ek kambal is din ki sabse sachhi rasm hai.",
+        "Patang aur mel-milaap — Gujarat aur Rajasthan mein Uttarayan par patang udai jaati hai, aur baaki jagah parivaar milte hain aur mithai baantte hain.",
+      ],
+    },
+    {
+      type: "p",
+      text: "Is din ka mahatva samajhne ke liye koi mehenga anushthan, ratna ya vishesh puja zaroori nahi hai. Agar aap apni kundli mein Surya ki sthiti dekhna chahte hain — kis bhaav aur kis rashi mein hai — to [free kundli](/kundli) bana kar chart khud dekh sakte hain; parv ke din Surya ki upasana ka bhaav isi se zyada saaf hota hai.",
+    },
+
+    { type: "h2", text: "15 January 2027 ka panchang: tithi aur nakshatra" },
+    {
+      type: "p",
+      text: "Friday, 15 January 2027 ko New Delhi ke liye panchang ka mukhya vivaran: Pausha maas ki Shukla Saptami dopahar 02:14 PM tak rehti hai, uske baad Shukla Ashtami lag jaati hai. Sooryoday ke samay Revati nakshatra chal raha hota hai, jo shubh karya ke liye anukool maana jaata hai. Isi wajah se usi subah saal ka pehla vivah muhurat bhi khulta hai — 07:15 AM se 02:13 PM tak, Revati nakshatra aur Saptami tithi mein.",
+    },
+    {
+      type: "p",
+      text: "Yani 15 January 2027 ek hi din mein do cheezein hain: Makar Sankranti ka snan-daan, aur Kharmas ke baad ka pehla shubh muhurat. Jin gharon mein usi din koi rasm hai, woh subah ka time pehle se baant lein — snan aur arghya maha punya kaal (07:15 AM se 09:00 AM) mein, aur baaki programme uske baad.",
+    },
+
+    { type: "h2", text: "Lohri, Pongal, Uttarayan, Maghi: 2027 mein kaunsa din" },
+    {
+      type: "p",
+      text: "Ek hi saur ghatna ko India ke alag hisson mein alag naam aur alag din milte hain. 2027 ke liye:",
+    },
+    {
+      type: "table",
+      head: ["Parv", "Tarikh", "Kahan"],
+      rows: [
+        ["Lohri", "Thursday, 14 January 2027", "Punjab, Haryana, Himachal, Delhi"],
+        ["Makar Sankranti / Khichdi", "Friday, 15 January 2027", "UP, Bihar, MP, Maharashtra, Karnataka, Bengal"],
+        ["Pongal (Thai Pongal)", "Friday, 15 January 2027", "Tamil Nadu"],
+        ["Uttarayan", "Friday, 15 January 2027", "Gujarat, Rajasthan"],
+        ["Maghi", "Friday, 15 January 2027", "Punjab, Haryana"],
+      ],
+    },
+    {
+      type: "p",
+      text: "Lohri ek raat pehle hai kyunki woh Sankranti ki poorva sandhya ki aag hai; Maghi usi Sankranti ki subah ka Punjabi naam hai, isliye woh 15 January par aata hai. Pongal, Uttarayan aur Khichdi — teeno isi Makar Sankranti ke sthaniya naam hain. Assam ka Magh Bihu aur uski Uruka raat bhi isi kram se chalti hai.",
+    },
+
+    { type: "h2", text: "Makar Sankranti ka matlab: Uttarayan aur solstice ka farak" },
+    {
+      type: "p",
+      text: "Makar Sankranti ka matlab hai Surya ka Makar rashi mein sankraman — rashi badalna. Parampara mein isi din se Surya ki uttari yatra, Uttarayan, maani jaati hai, aur din dheere-dheere lamba hone lagta hai. Isliye is parv ko 'andhere se ujaale ki taraf' ka parv kaha jaata hai.",
+    },
+    {
+      type: "p",
+      text: "Khagol ki bhasha mein ek farak saaf rakhna chahiye: din lamba hona asal mein 21 ya 22 December ke winter solstice se shuru ho jaata hai. Makar Sankranti us solstice se lagbhag teen hafte baad aati hai kyunki Jyotish nirayana (sidereal) rashi chakra use karta hai, jisme rashi ki seema taaron ke saapeksh tay hoti hai aur ayanamsa ke kaaran woh samay ke saath khisakti hai. Yani parv ka bhaav Uttarayan ka hai aur ganit Surya ke sidereal Makar mein aane ka — dono ko ek hi cheez samajh lena hi aam galatfehmi hai.",
+    },
+
+    { type: "h2", text: "Kharmas khatam: January 2027 mein shubh kaam kab se" },
+    {
+      type: "p",
+      text: "Dhanu Kharmas 16 December 2026 ko subah 10:29 AM se chal raha hai aur Surya ke Makar mein jaane ke saath, 14 January 2027 ki raat 09:14 PM par, khatam ho jaata hai. Poora vivaran — kya na karein, kya karein aur saal ka doosra Kharmas kab hai — [Kharmas 2026](/blog/kharmas-2026) guide mein hai.",
+    },
+    {
+      type: "p",
+      text: "Practical matlab yeh hai ki vivah, griha pravesh, mundan aur naye kaam ka vidhivat shubharambh — jo Kharmas mein taal diye jaate hain — ab khul jaate hain. Panchang ki pehli shaadi ki tarikh wahi 15 January 2027 hai, jiska muhurat 07:15 AM se 02:13 PM tak hai. January ki baaki saat tarikhein (18, 19, 20, 26, 27, 30 aur 31 January) apne time, nakshatra aur tithi ke saath [January 2027 shaadi muhurat](/blog/january-2027-shaadi-muhurat) mein hain, aur poore saal ki mahine-dar-mahine list [Vivah Muhurat 2027](/blog/vivah-muhurat-2027) par.",
+    },
+    {
+      type: "p",
+      text: "Naye ghar mein jaane ki soch rahe hain to griha pravesh ka hisaab thoda alag chalta hai — uske liye chandra maas, nakshatra, tithi aur vaar dekhe jaate hain, aur 2027 ki poori list [Griha Pravesh Muhurat 2027](/blog/griha-pravesh-muhurat-2027) mein hai. Shaadi ki baat chal rahi hai to date shortlist karne se pehle dono ki [kundli milan](/matching) kar lena sabse samajhdari ka kram hai, kyunki hall aur pandit ki booking ke baad baat badalna mushkil ho jaata hai.",
+    },
+
+    { type: "h2", text: "Yeh timings kahan se aayi: source aur cross-check" },
+    {
+      type: "p",
+      text: "Makar Sankranti ki poori date ek hi cheez par tikti hai — Surya ke Makar mein pravesh ka moment — isliye woh ek jagah se uthaane ke bajaye chaar published panchang milaaye gaye:",
+    },
+    {
+      type: "ul",
+      items: [
+        "Drik Panchang (drikpanchang.com), Makar Sankranti 2027 page — parv Friday 15 January 2027, Sankranti moment 09:14 PM 14 January, New Delhi punya kaal 07:15 AM – 05:46 PM aur maha punya kaal 07:15 AM – 09:00 AM. Is page ki saari city-wise timings isi source se hain aur 13 December 2026 ko dobara padhi gayi. Yeh hamara primary source hai.",
+        "GaneshaSpeaks (ganeshaspeaks.com) — wahi figures: parv 15 January 2027, moment 09:14 PM 14 January, punya kaal 07:15 AM – 05:46 PM, maha punya kaal 07:15 AM – 09:00 AM.",
+        "ProKerala (prokerala.com) — parv 15 January 2027, par Sankranti moment 09:06 PM. Inke figures Ujjain ke liye aur thode alag ayanamsa se bante hain.",
+        "AstroSage (panchang.astrosage.com) — parv Friday 15 January 2027, Sankranti moment 08:59 PM 14 January, punya kaal 07:15 AM – 12:30 PM (New Delhi). Yeh punya kaal ka ant Drik se alag deta hai.",
+        "Aakhri teen list 9 December 2026 ko padhi gayi thi, jab [Kharmas 2026](/blog/kharmas-2026) page ke liye yahi Sankranti moment cross-check kiya gaya tha.",
+      ],
+    },
+    {
+      type: "p",
+      text: "Jahan source alag hain, woh chhupaaya nahi gaya hai. Sankranti ke moment par lagbhag 15 minute ka farak hai (09:14 PM se 08:59 PM tak), aur punya kaal ke ant par AstroSage Drik se kaafi chhoti window deta hai. Wajah technical hai: nirayana rashi ki seema ayanamsa par tay hoti hai, aur punya kaal ki ganana ka tarika bhi har panchang ka thoda alag hai. Chaaron is baat par sehmat hain ki Sankranti 14 January ko sooryast ke baad hai aur parv 15 January 2027 ko hai. Is page ki saari timings Drik ke figures par hain — ek panchang chun kar usi par tike rehna sabse surakshit tarika hai.",
+    },
+
+    { type: "h2", text: "Makar Sankranti ko lekar 4 aam galatfehmiyan" },
+    {
+      type: "ul",
+      items: [
+        "'Makar Sankranti hamesha 14 January ko hoti hai.' Tarikh Surya ke Makar mein pravesh par tay hoti hai, calendar par nahi. Jab woh moment sooryast ke baad padta hai, jaise 2027 mein, to parv agle din chala jaata hai — isliye 2027 mein 15 January.",
+        "'Punya kaal nikal gaya to snan ka koi faayda nahi.' Punya kaal ek paramparik salaah hai. Us window mein snan aur daan ka vishesh mahatva maana gaya hai, par window ke baad kiya gaya daan bekaar nahi hota.",
+        "'Nadi ya ghat jaana zaroori hai.' Nahi. Teerth snan ka apna mahatva hai, par ghar par paani mein til daal kar snan, Surya arghya aur daan — yahi aam ghar ki poori rasm hai.",
+        "'Sankranti par Uttarayan se hi din bada hona shuru hota hai.' Din bada hona 21-22 December ke solstice se shuru hota hai. Parv sidereal rashi parivartan par aata hai, isliye solstice se lagbhag teen hafte baad padta hai.",
+      ],
+    },
+
+    { type: "h2", text: "City aur time zone ka dhyaan rakhein" },
+    {
+      type: "ul",
+      items: [
+        "Sankranti ka moment (14 January, 09:14 PM) poore India mein ek hi rehta hai, kyunki woh ek khagolik ghatna hai.",
+        "Punya kaal aur maha punya kaal sooryoday-sooryast se bante hain, isliye woh shehar ke hisaab se badalte hain — upar wali table dekhein.",
+        "Is page ke sab time IST mein hain. Jo shehar table mein nahi hai, uska exact time apne panchang ya purohit se confirm kar lein.",
+        "Videsh mein rehte hain to local time zone ke hisaab se din badal sakta hai; wahan ka panchang dekhein, IST ka time seedha mat utha lein.",
+        "Ek panchang ka time aur doosre ki tarikh mila dena sabse aam galti hai. Ek source chunein aur usi par rahein.",
+      ],
+    },
+
+    { type: "h2", text: "Bottom line" },
+    {
+      type: "p",
+      text: "Makar Sankranti 2027 Friday, 15 January 2027 ko hai, kyunki Surya Makar rashi mein Thursday 14 January ki raat 09:14 PM par — sooryast ke baad — pravesh karta hai. New Delhi mein punya kaal 07:15 AM se 05:46 PM aur maha punya kaal 07:15 AM se 09:00 AM hai; doosre shehron ka time upar ki table mein hai. Lohri ek raat pehle, 14 January ko hai, aur Pongal, Uttarayan aur Maghi 15 January ko. Rasm saral hai — subah snan, Surya ko jal se arghya, til-gud aur khichdi ka daan — aur isi din Kharmas ke baad saal ka pehla shubh muhurat bhi khulta hai. Agar ghar mein 2027 ki shaadi ya griha pravesh ki baat chal rahi hai, to [January 2027 shaadi muhurat](/blog/january-2027-shaadi-muhurat) se tarikh dekhein aur apni [free kundli](/kundli) bana kar apne pandit se aage ki baat karein.",
+    },
+  ],
+  faqs: [
+    {
+      q: "Makar Sankranti 2027 kab hai — 14 ya 15 January?",
+      a: "Panchang ke hisaab se Friday, 15 January 2027. Surya Makar rashi mein 14 January 2027 ko raat 09:14 PM par jaata hai, jo sooryast ke baad hai, isliye snan-daan ka punya kaal agli subah 15 January se liya jaata hai. Kuch civil aur restricted-holiday calendar 14 January likhte hain, kyunki woh Sankranti ke din ko gin rahe hain; rasm ka din 15 January hai.",
+    },
+    {
+      q: "Makar Sankranti 2027 ka punya kaal time kya hai?",
+      a: "New Delhi ke liye punya kaal Friday 15 January 2027 ko 07:15 AM se 05:46 PM tak hai — lagbhag 10 ghante 31 minute (Drik Panchang). Mumbai mein 07:15 AM se 06:21 PM, Kolkata mein 06:19 AM se 05:13 PM, Chennai mein 06:35 AM se 06:02 PM aur Bengaluru mein 06:46 AM se 06:12 PM.",
+    },
+    {
+      q: "Maha punya kaal kya hota hai aur 2027 mein kab hai?",
+      a: "Maha punya kaal punya kaal ka pehla aur sabse khaas hissa hai, jo sooryoday se shuru hota hai. New Delhi mein 15 January 2027 ko yeh 07:15 AM se 09:00 AM tak hai (1 ghanta 45 minute). Mumbai 07:15–09:06 AM, Kolkata 06:19–08:08 AM, Chennai 06:35–08:30 AM aur Bengaluru 06:46–08:40 AM.",
+    },
+    {
+      q: "Lohri aur Pongal 2027 mein kab hain?",
+      a: "Lohri Thursday, 14 January 2027 ko hai, kyunki woh Makar Sankranti se ek raat pehle jalti hai. Pongal, Uttarayan aur Maghi teeno Friday, 15 January 2027 ko hain — yani Makar Sankranti wale din.",
+    },
+    {
+      q: "Kharmas kab khatam hoga 2027 mein?",
+      a: "Dhanu Kharmas 14 January 2027 ko raat 09:14 PM par khatam hota hai, jab Surya Makar rashi mein jaata hai. Pehla poora shubh din 15 January 2027 hai, aur usi subah saal ka pehla vivah muhurat bhi khulta hai (07:15 AM se 02:13 PM). Detail [Kharmas 2026](/blog/kharmas-2026) mein hai.",
+    },
+    {
+      q: "Agar nadi ya ghat nahi ja sakte to kya karein?",
+      a: "Kuch zaroori nahi chhootta. Ghar par maha punya kaal mein paani mein thodi til ya Ganga jal milaa kar snan karein, tambe ke lote se Surya ko arghya dein, aur til-gud, khichdi ka saamaan, ann ya kambal kisi zaroortmand ko de dein. Teerth snan ka apna mahatva hai, par woh anivarya nahi hai.",
+    },
+    {
+      q: "15 January 2027 ko shaadi ya griha pravesh ho sakta hai?",
+      a: "Haan. Kharmas 14 January ki raat khatam ho jaata hai, isliye 15 January se shubh karya khulte hain. Drik Panchang ke mutabik saal ka pehla vivah muhurat 15 January 2027 ko 07:15 AM se 02:13 PM tak hai. Poori list [January 2027 shaadi muhurat](/blog/january-2027-shaadi-muhurat) aur [Vivah Muhurat 2027](/blog/vivah-muhurat-2027) mein hai; griha pravesh ki tarikhein [Griha Pravesh Muhurat 2027](/blog/griha-pravesh-muhurat-2027) mein.",
+    },
+    {
+      q: "Kya yeh time mere shehar ke liye bhi same hai?",
+      a: "Sankranti ka moment (14 January, 09:14 PM) poore India mein same hai, par punya kaal aur maha punya kaal sooryoday-sooryast se bante hain, isliye woh shehar ke hisaab se badalte hain. Upar paanch shehron ki table hai; baaki shehar ka exact time apne panchang ya purohit se confirm kar lein.",
+    },
+  ],
+};
+
 export const POSTS: Post[] = [
+  makarSankranti2027,
   march2027ShaadiMuhurat,
   kharmas2026,
   february2027ShaadiMuhurat,
