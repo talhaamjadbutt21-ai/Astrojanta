@@ -4515,7 +4515,7 @@ const vivahMuhurat2027: Post = {
     "2027 ki shubh shaadi tarikh, month by month, IST mein. May-June mein zyada dates, August se October band. Pehle gun milan karein, phir muhurat chunein.",
   keyword: "vivah muhurat 2027",
   published: "2026-11-16",
-  updated: "2026-12-04",
+  updated: "2026-12-14",
   intro:
     "Drik Panchang (New Delhi) 2027 mein shaadi ki 96 shubh tarikh deta hai, 15 January se 14 December tak; is page par woh 94 hain jin par Drik aur GaneshaSpeaks dono sehmat hain. Baaki do, 24 January aur 1 July, sirf Drik par hain, GaneshaSpeaks par nahi, isliye unhein table se bahar rakh kar neeche alag se bataya gaya hai. May (18 dates) aur June (16) sabse khule mahine hain; August, September aur October mein ek bhi date nahi hai. Neeche har mahine ki table hai — tarikh, din, muhurat window New Delhi IST mein, nakshatra aur tithi — plus yeh samjhaya gaya hai ki jo mahine band hain woh kyun band hain. Ek baat shuru mein hi saaf kar dein: yeh panchang shuddhi hai, lagna shuddhi nahi. Date shortlist karne ke liye isko use karein, phir [kundli matching](/matching) se dono charts dekhein aur final tarikh apne purohit se confirm karayein.",
   body: [
@@ -4656,7 +4656,7 @@ const vivahMuhurat2027: Post = {
     { type: "h3", text: "April 2027 — 9 dates" },
     {
       type: "p",
-      text: "Meena Kharmas ends at Mesha Sankranti, 03:33 PM on 14 April. The first muhurat is on 18 April; 15 to 17 April are rejected for other panchang reasons rather than Kharmas.",
+      text: "Meena Kharmas ends at Mesha Sankranti, 03:33 PM on 14 April. The first muhurat is on 18 April; 15 to 17 April are rejected for other panchang reasons rather than Kharmas. Window lengths, the three weekend dates and the full reject list for the month are in [April 2027 shaadi muhurat](/blog/april-2027-shaadi-muhurat).",
     },
     {
       type: "table",
@@ -8924,7 +8924,7 @@ const march2027ShaadiMuhurat: Post = {
     "March 2027 mein shaadi ki sirf 7 shubh tarikh, 1 se 14 March tak: har din ka muhurat time, nakshatra aur tithi. 15 March se Kharmas kyun lag jaata hai.",
   keyword: "march 2027 shaadi muhurat",
   published: "2026-12-10",
-  updated: "2026-12-10",
+  updated: "2026-12-14",
   intro:
     "March 2027 mein shaadi ki 7 shubh tarikh hain: 1, 2, 3, 4, 9, 10 aur 14 March. Saari tarikhein mahine ke pehle aadhe hisse mein hain, kyunki 15 March ko Meena Sankranti ke saath Kharmas shuru ho jaata hai aur season 14 April tak band rehta hai. Yani 14 March (Sunday) is season ki aakhri shaadi ki tarikh hai — uske baad agla muhurat 18 April ko aata hai. Neeche har tarikh ka muhurat time (New Delhi, IST), nakshatra aur tithi ek table mein hai, saath mein kaunsi window kitni lambi hai, Maha Shivaratri aur Holi ka asar, aur 7 mein se apne parivaar ke liye sahi date kaise chunein. Pichhle mahine ki list [February 2027 shaadi muhurat](/blog/february-2027-shaadi-muhurat) mein hai aur poore saal ki [Vivah Muhurat 2027](/blog/vivah-muhurat-2027) par.",
   body: [
@@ -9168,7 +9168,7 @@ const march2027ShaadiMuhurat: Post = {
     },
     {
       type: "p",
-      text: "Meena Kharmas 14 April 2027 ko dopahar 03:33 PM par khatam hota hai, par us din aur uske agle do din par panchang ko shubh nakshatra, yoga ya karana nahi milta. Isliye season ki agli tarikh Sunday 18 April hai, jiska Drik muhurat subah 06:05 se raat 09:58 tak hai (Uttara Phalguni nakshatra). April mein kul 9 tarikh hain, aur May 2027 saal ka sabse khula mahina hai jisme 18 tarikh hain. Mahine-dar-mahine poori list [Vivah Muhurat 2027](/blog/vivah-muhurat-2027) mein hai.",
+      text: "Meena Kharmas 14 April 2027 ko dopahar 03:33 PM par khatam hota hai, par us din aur uske agle teen din par panchang ko shubh nakshatra, yoga ya karana nahi milta. Isliye season ki agli tarikh Sunday 18 April hai, jiska Drik muhurat subah 06:05 se raat 09:58 tak hai (Uttara Phalguni nakshatra). April mein kul 9 tarikh hain, sab 18 se 28 April ke beech — har ek ka time, nakshatra, tithi aur window ki lambai [April 2027 shaadi muhurat](/blog/april-2027-shaadi-muhurat) mein hai. Uske baad May 2027 saal ka sabse khula mahina hai jisme 18 tarikh hain. Mahine-dar-mahine poori list [Vivah Muhurat 2027](/blog/vivah-muhurat-2027) mein hai.",
     },
     {
       type: "p",
@@ -9190,7 +9190,7 @@ const march2027ShaadiMuhurat: Post = {
     },
     {
       q: "March 2027 mein shaadi ki aakhri tarikh kaunsi hai?",
-      a: "Sunday 14 March 2027, jiska muhurat shaam 05:10 PM se 15 March ki subah 06:31 AM tak hai (Drik, New Delhi), Rohini nakshatra aur Saptami tithi mein. Uske baad Meena Kharmas lag jaata hai aur agla vivah muhurat 18 April 2027 ko aata hai.",
+      a: "Sunday 14 March 2027, jiska muhurat shaam 05:10 PM se 15 March ki subah 06:31 AM tak hai (Drik, New Delhi), Rohini nakshatra aur Saptami tithi mein. Uske baad Meena Kharmas lag jaata hai aur agla vivah muhurat 18 April 2027 ko aata hai — April ki saari 9 tarikhein [April 2027 shaadi muhurat](/blog/april-2027-shaadi-muhurat) mein hain.",
     },
     {
       q: "15 March 2027 ke baad shaadi kyun nahi ho sakti?",
@@ -9469,7 +9469,287 @@ const makarSankranti2027: Post = {
   ],
 };
 
+const april2027ShaadiMuhurat: Post = {
+  slug: "april-2027-shaadi-muhurat",
+  title: "April 2027 Shaadi Muhurat: 9 Shubh Tarikh, 18–28 Apr",
+  h1: "April 2027 Shaadi Muhurat – 9 Shubh Tarikh, Time aur Nakshatra (Season 18 April Se Khulta Hai)",
+  description:
+    "April 2027 mein shaadi ki 9 shubh tarikh hain, sab 18 se 28 April ke beech: har din ka muhurat time, nakshatra aur tithi. 1-14 April Kharmas mein band hai.",
+  keyword: "april 2027 shaadi muhurat",
+  published: "2026-12-14",
+  updated: "2026-12-14",
+  intro:
+    "April 2027 mein shaadi ki 9 shubh tarikh hain: 18, 19, 21, 23, 24, 25, 26, 27 aur 28 April. Saari tarikhein mahine ke aakhri do hafton mein hain, kyunki 1 se 14 April tak Surya Meen rashi mein rehta hai — yani Kharmas — aur us daur mein North Indian panchang vivah muhurat dete hi nahi. Mesha Sankranti 14 April ko dopahar 03:33 PM par hoti hai, par 15 April par shubh nakshatra nahi milta aur 16-17 April par karana ashubh hai, isliye season Sunday 18 April se khulta hai. Neeche har tarikh ka muhurat time (New Delhi, IST), nakshatra aur tithi ek table mein hai, saath mein har window ki lambai, teen weekend dates, aadhi raat paar karti window kaise padhni hai, aur 9 mein se apne parivaar ke liye sahi date kaise chunein. Pichhle mahine ki list [March 2027 shaadi muhurat](/blog/march-2027-shaadi-muhurat) mein hai aur poore saal ki [Vivah Muhurat 2027](/blog/vivah-muhurat-2027) par.",
+  body: [
+    {
+      type: "h2",
+      text: "Short answer: April 2027 mein shaadi ki kitni shubh tarikh hain?",
+    },
+    {
+      type: "p",
+      text: "April 2027 mein shaadi ki 9 shubh tarikh hain — 18, 19, 21, 23, 24, 25, 26, 27 aur 28 April (Drik Panchang, New Delhi). Mahine ke pehle 17 din mein ek bhi date nahi hai: 1 se 14 April tak Meena Kharmas chalta hai, aur 15 se 17 April tak nakshatra aur karana ki shart poori nahi hoti. Sabse lambi window Sunday 18 April ki hai, lagbhag 15 ghante 53 minute, subah 06:05 se raat 09:58 tak. Sabse chhoti Saturday 24 April ki hai, sirf 1 ghanta 9 minute, subah 05:47 se 06:56 tak. Teen tarikhein weekend par hain — 18, 24 aur 25 April. Final time aur lagna shuddhi apne pandit se confirm karein.",
+    },
+    {
+      type: "h2",
+      text: "April 2027 vivah muhurat: poori table (New Delhi, IST)",
+    },
+    {
+      type: "p",
+      text: "Neeche har row ek panchang din hai. Muhurat window, nakshatra aur tithi Drik Panchang ke New Delhi figures hain. Jahan window aadhi raat paar karti hai, wahan khatam hone ka time bracket mein agli calendar tarikh ke saath likha gaya hai — panchang ka din sooryoday se agle sooryoday tak chalta hai, isliye bhor 4 baje ki window pichhle din ke khaate mein aati hai. 23 April par do alag window hain, semicolon se alag karke dikhayi gayi hain.",
+    },
+    {
+      type: "table",
+      head: ["Tarikh", "Din", "Muhurat (Drik, New Delhi)", "Nakshatra", "Tithi"],
+      rows: [
+        ["18 Apr", "Sunday", "06:05 AM to 09:58 PM", "Uttara Phalguni", "Dwadashi, Trayodashi"],
+        ["19 Apr", "Monday", "07:44 PM to 04:40 AM (20 Apr)", "Hasta", "Chaturdashi"],
+        ["21 Apr", "Wednesday", "04:10 PM to 04:43 AM (22 Apr)", "Swati", "Pratipada, Dwitiya"],
+        ["23 Apr", "Friday", "02:13 PM to 03:53 PM; 04:20 AM to 05:47 AM (24 Apr)", "Anuradha", "Tritiya / Chaturthi"],
+        ["24 Apr", "Saturday", "05:47 AM to 06:56 AM", "Anuradha", "Chaturthi"],
+        ["25 Apr", "Sunday", "03:35 PM to 05:45 AM (26 Apr)", "Mula", "Panchami"],
+        ["26 Apr", "Monday", "05:45 AM to 11:29 AM", "Mula", "Panchami, Shashthi"],
+        ["27 Apr", "Tuesday", "11:13 PM to 05:43 AM (28 Apr)", "Uttara Ashadha", "Saptami"],
+        ["28 Apr", "Wednesday", "05:43 AM to 05:30 PM", "Uttara Ashadha", "Saptami, Ashtami"],
+      ],
+    },
+    {
+      type: "p",
+      text: "Card chhapwaane se pehle yeh farak saaf kar lein. 27 April ki listing ka matlab hai Tuesday raat 11:13 baje se Wednesday subah 05:43 tak — card par tarikh 27 April hi jaati hai, par mehmaan Wednesday ki bhor mein phere dekhenge. Isi tarah 19 April ki window 20 April ki subah 04:40 par khatam hoti hai, aur 21 April ki 22 April ki subah 04:43 par. Parivaar ko yeh pehle se batana zaroori hai, warna log galat raat ko taiyaar ho jaate hain.",
+    },
+    {
+      type: "h2",
+      text: "Har tarikh ko practically kaise padhein",
+    },
+    {
+      type: "p",
+      text: "Sirf tarikh dekhkar hall book mat kijiye. Window kitni lambi hai aur din ka kaunsa hissa hai, yeh utna hi zaroori hai, kyunki pheron aur kanyadaan ke liye pandit ko poora samay chahiye. Neeche har din ki window ki lambai Drik ke New Delhi time se nikaali gayi hai:",
+    },
+    {
+      type: "ul",
+      items: [
+        "18 April (Sunday) — April ki sabse lambi aur sabse aasaan window, lagbhag 15 ghante 53 minute, subah 06:05 se raat 09:58 tak. Uttara Phalguni nakshatra mein. Din ki shaadi ho ya shaam ki baraat aur raat ke phere, dono poore aaraam se is window mein aa jaate hain. Season ki pehli tarikh hone ke saath weekend bhi hai, isliye is din par demand sabse zyada rehti hai.",
+        "19 April (Monday) — lagbhag 8 ghante 56 minute, raat 07:44 se 20 April ki bhor 04:40 tak. Hasta nakshatra mein. Shaam ki baraat aur raat ke pheron wala classic pattern isi din theek baithta hai.",
+        "21 April (Wednesday) — lagbhag 12 ghante 33 minute, shaam 04:10 se 22 April ki bhor 04:43 tak. Swati nakshatra mein. Dopahar baad se raat tak khuli window, jisme lambi rasmein bhi fit ho jaati hain.",
+        "23 April (Friday) — do chhoti window. Pehli dopahar 02:13 se 03:53 tak (lagbhag 1 ghanta 40 minute), doosri 24 April ki bhor 04:20 se 05:47 tak (lagbhag 1 ghanta 27 minute). Dono mein se koi bhi akeli poori vidhi ke liye chhoti padti hai, isliye pandit se pehle hi poochh lein ki us samay mein kaunsi rasm hogi.",
+        "24 April (Saturday) — April ki sabse chhoti window, sirf 1 ghanta 9 minute, subah 05:47 se 06:56 tak. Anuradha nakshatra mein. Weekend zaroor hai, par window itni chhoti hai ki poora programme usme nahi aata.",
+        "25 April (Sunday) — lagbhag 14 ghante 10 minute, dopahar 03:35 se 26 April ki subah 05:45 tak. Mula nakshatra mein. 18 April ke baad mahine ki doosri sabse aaraam wali date, aur weekend par bhi.",
+        "26 April (Monday) — lagbhag 5 ghante 44 minute, subah 05:45 se dopahar 11:29 tak. Mula nakshatra mein. Subah ki shaadi ke liye seedha option; shaam ki baraat is window mein nahi aayegi.",
+        "27 April (Tuesday) — lagbhag 6 ghante 30 minute, raat 11:13 se 28 April ki subah 05:43 tak. Uttara Ashadha nakshatra mein, bhor ke pheron ke liye.",
+        "28 April (Wednesday) — lagbhag 11 ghante 47 minute, subah 05:43 se shaam 05:30 tak. Uttara Ashadha nakshatra mein. Din bhar ki shaadi ke liye mahine ka sabse khula option, par shaam 05:30 ke baad window band ho jaati hai.",
+      ],
+    },
+    {
+      type: "p",
+      text: "Teen jodiyon par alag se dhyaan dein, kyunki unki do listings asal mein ek hi lagataar window banati hain. 23 April ki doosri window (04:20 AM) seedhe 24 April wali window (05:47 AM se 06:56 AM) se jud jaati hai, yani Saturday 24 April ki subah 04:20 se 06:56 tak lagbhag 2 ghante 36 minute ka ek hi block milta hai. 25 aur 26 April mila kar Sunday dopahar 03:35 se Monday subah 11:29 tak lagbhag 19 ghante 54 minute ka block banta hai — mahine ka sabse bada stretch. Aur 27 aur 28 April mila kar Tuesday raat 11:13 se Wednesday shaam 05:30 tak lagbhag 18 ghante 17 minute milte hain. Jin gharon mein rasmein do dinon mein baantni hain, unke liye yahi teen jodiyan sabse kaam ki hain.",
+    },
+    {
+      type: "h2",
+      text: "1 se 17 April tak koi tarikh kyun nahi? Kharmas aur Mesha Sankranti",
+    },
+    {
+      type: "p",
+      text: "April ki list 18 tarikh se shuru hone ki pehli wajah Kharmas hai. Surya 15 March 2027 ko subah 07:04 AM par Meen rashi mein jaata hai aur 14 April 2027 ko dopahar 03:33 PM tak wahin rehta hai. Meen Brihaspati (Guru) ki rashi hai, aur jab Surya Guru ki rashi mein hota hai to us saur maas ko North India mein Kharmas kehte hain — panchang us poore daur mein vivah muhurat nahi deta. Isi wajah se Drik 1 se 13 April tak har din par 'Prohibited Solar month' likhta hai, aur 14 April par 'Day partially overlaps with Prohibited Solar month', kyunki us din Sankranti ka moment dopahar mein aata hai. Kharmas ke niyam — kya ruk jaata hai aur kya nahi — [Kharmas 2026](/blog/kharmas-2026) guide mein detail se hain; wahi niyam Meena Kharmas par bhi lagte hain.",
+    },
+    {
+      type: "p",
+      text: "Doosri wajah yeh hai ki Kharmas khatam hone ka matlab apne aap muhurat nahi hota. Vivah muhurat ke liye nakshatra, tithi, yoga aur karana — sab ek saath theek hone chahiye, aur ek bhi check fail ho to woh din list se bahar. Mesha Sankranti ke turant baad ke teen din isi tarah kat jaate hain, aur mahine ke aakhir mein do din aur. Drik har rejected din ke saath wajah deta hai:",
+    },
+    {
+      type: "table",
+      head: ["Tarikh", "Drik Panchang ki wajah"],
+      rows: [
+        ["1 se 13 Apr", "Prohibited solar month — poora Meena Kharmas"],
+        ["14 Apr", "Din ka ek hissa prohibited saur maas mein chala jaata hai (Mesha Sankranti 03:33 PM)"],
+        ["15 Apr", "Shubh nakshatra uplabdh nahi"],
+        ["16 aur 17 Apr", "Prohibited karana"],
+        ["20 aur 22 Apr", "Prohibited yoga"],
+        ["29 aur 30 Apr", "Shubh nakshatra uplabdh nahi"],
+      ],
+    },
+    {
+      type: "p",
+      text: "Is table se do cheezein saaf hoti hain. Pehli: 20 aur 22 April par nakshatra theek hai — 19 April ki window 20 April ki bhor tak aur 21 April ki window 22 April ki bhor tak chalti hai — par un dono dinon ka yoga ashubh hai, isliye woh alag se list mein nahi aate. Doosri: mahine ke aakhir mein 29 aur 30 April par Chandrama shubh nakshatron se nikal jaata hai, isliye April ki aakhri shaadi ki tarikh 28 April hai aur agla muhurat May mein aata hai.",
+    },
+    {
+      type: "h2",
+      text: "Weekend ya weekday: 9 mein se kiske liye kaunsi date",
+    },
+    {
+      type: "p",
+      text: "April 2027 ki list ka sabse bada practical faayda yeh hai ki isme teen weekend dates hain — March mein sirf ek thi. Par teeno ka character alag hai:",
+    },
+    {
+      type: "ul",
+      items: [
+        "Sunday 18 April — mahine ki sabse lambi window (06:05 AM se 09:58 PM) aur poori din ke ujaale mein. Door se aane wale mehmaanon ke liye sabse aasaan date, kyunki Saturday ko safar aur Monday ko wapsi ho jaati hai. Yahi wajah hai ki is din hall, pandit aur caterer sabse pehle book hote hain.",
+        "Saturday 24 April — weekend to hai, par window subah 05:47 se 06:56 tak hai, sirf 1 ghanta 9 minute. Pichhli raat wali 23 April ki window jodein to 04:20 AM se shuruaat ho jaati hai, phir bhi poora programme bhor mein hi hoga. Tabhi chunein jab parivaar subah ki chhoti, saadi rasm chahta ho.",
+        "Sunday 25 April — dopahar 03:35 se shuru hokar raat bhar chalti hai aur Monday subah 11:29 tak khuli rehti hai. Shaam ki baraat aur raat ke pheron ke liye April ka sabse aaraam wala weekend option, bas mehmaanon ko Monday subah tak rukna pad sakta hai.",
+      ],
+    },
+    {
+      type: "p",
+      text: "Weekday dates ko bhi pehle se khaarij mat kijiye. 28 April (Wednesday) poori subah se shaam 05:30 tak khuli hai aur din ki shaadi ke liye 18 April ke baad sabse seedha option hai. 21 April (Wednesday) shaam se raat tak chalti hai. Aur agar aapke yahan rasmein do dinon mein hoti hain, to 25-26 April ya 27-28 April ka jod ek weekend date se zyada samay de deta hai.",
+    },
+    {
+      type: "h2",
+      text: "Din ke phere, raat ke phere aur aadhi raat paar karti window",
+    },
+    {
+      type: "p",
+      text: "Muhurat ki window din ke jis hisse mein padti hai, usi se poora programme banta hai. April 2027 ki nau tarikhein teen saaf tarah ki hain:",
+    },
+    {
+      type: "ul",
+      items: [
+        "Poore din wali window — 18 April (06:05 AM se 09:58 PM) aur 28 April (05:43 AM se 05:30 PM). Inme haldi, baraat aur phere sab ek hi din mein aa jaate hain.",
+        "Shaam se raat tak chalne wali window — 19, 21 aur 25 April. Baraat shaam ko nikalti hai aur phere raat ya bhor mein hote hain. Yeh North India ka sabse aam pattern hai.",
+        "Sirf subah ya bhor wali window — 23, 24, 26 aur 27 April. Inme mehmaanon ko ek raat pehle aana padta hai, aur catering ka plan bhi alag hota hai.",
+      ],
+    },
+    {
+      type: "p",
+      text: "Aadhi raat paar karti window ko padhne ka niyam ek hi hai: panchang ka din sooryoday se agle sooryoday tak chalta hai, isliye 12 baje raat ke baad ka time usi pichhle panchang din ka hissa hai, par clock par woh agli calendar tarikh hoti hai. Card, invitation aur hall booking clock ki tarikh par chalti hai, panchang ki nahi. Sabse surakshit tarika yeh hai ki card par dono likh dein — 'Tuesday 27 April, raat 11:13 baje se' — taaki kisi ko shak na rahe.",
+    },
+    {
+      type: "h2",
+      text: "Yeh list kaise bani: source aur cross-check",
+    },
+    {
+      type: "p",
+      text: "Zyaadatar wedding-date pages ek panchang copy karke use final bana dete hain. Is page ki har timing kahan se aayi, woh saaf likha hai:",
+    },
+    {
+      type: "ul",
+      items: [
+        "Drik Panchang (drikpanchang.com) ka '2027 Hindu Marriage Dates with Muhurat' page, New Delhi ke liye — yeh hamara primary source hai. Yeh April 2027 ke liye 9 shubh din deta hai aur har rejected din ke saamne wajah bhi likhta hai (prohibited solar month, prohibited karana, prohibited yoga, ya shubh nakshatra ka na milna). 14 December 2026 ko dobara padha gaya.",
+        "Cross-check ke liye yahi 9 tarikhein, wahi nakshatra aur wahi tithi hamare saal wale page [Vivah Muhurat 2027](/blog/vivah-muhurat-2027) ki April table mein bhi hain. Us page par sirf woh dates rakhi gayi hain jin par Drik Panchang aur GaneshaSpeaks dono sehmat hain — April mein aisi koi date nahi hai jo sirf ek list par ho.",
+        "Mesha Sankranti ka moment do jagah se milaaya gaya: Drik Panchang 14 April 2027 ko dopahar 03:33 PM deta hai (New Delhi), aur ProKerala wahi moment 03:23 PM batata hai. Tarikh par dono sehmat hain, aur dono ke hisaab se Kharmas usi dopahar khatam hota hai.",
+      ],
+    },
+    {
+      type: "p",
+      text: "Ek convention note, kyunki isse list badal jaati hai: yeh ek North Indian, Purnimant list hai aur sirf panchang shuddhi karti hai. Yeh tithi, nakshatra, yoga, karana aur saur maas dekhti hai — lagna shuddhi nahi karti, aur ladka-ladki ki kundli ke baare mein isse kuch pata nahi chalta. Tamil, Bengali, Marathi aur Mithila panchang apne niyam lagaate hain aur unki April list alag ho sakti hai. Panchang publisher apne page update bhi karte hain, isliye booking se pehle source dobara dekh lena samajhdari hai.",
+    },
+    {
+      type: "h2",
+      text: "9 mein se sahi tarikh kaise chunein",
+    },
+    {
+      type: "p",
+      text: "Muhurat sirf yeh batata hai ki aasmaan kab anukool maana jaata hai. Yeh nahi batata ki ladka-ladki ka milan kaisa hai. Isliye zyaadatar parivaar yeh kram follow karte hain:",
+    },
+    {
+      type: "ul",
+      items: [
+        "Pehle kundli milan karein. Dono ki janam tarikh, samay aur jagah [free kundli matching](/matching) tool mein daalein aur 36 gun ke saath har koot dekhein. Score kam aaye to ghabraayein nahi — [kitne gun milne chahiye](/blog/kitne-gun-milne-chahiye) mein bands aur parihar samjhaaye gaye hain.",
+        "Manglik alag se dekhein. Yeh 36 gun ka hissa nahi hai; dono ke liye [Manglik check](/manglik) alag se karein.",
+        "Rasmon ke hisaab se window chunein. Din ki shaadi ke liye 18 aur 28 April; shaam-raat ke pheron ke liye 19, 21 aur 25 April; subah ya bhor ki chhoti rasm ke liye 23, 24, 26 aur 27 April.",
+        "Mehmaanon ka safar jodein. Weekend sirf 18, 24 aur 25 April par hai, aur 24 April ki window bahut chhoti hai. Door se aane walon ko chhutti ka intezaam pehle se batana padega.",
+        "Do din ki rasmein hain to jod dekhein — 25-26 April ya 27-28 April lagataar lambi window dete hain.",
+        "Apne shehar ka time nikalwayein. Yeh sab time New Delhi ke hain; doosre shehar mein sooryoday badalne se window thodi aage-peeche hoti hai.",
+        "2-3 tarikh shortlist karke family pandit ke paas le jaayein. Woh dono kundli dekhkar lagna shuddhi karenge aur ek tarikh final karenge. Uske baad hi hall aur caterer book karein.",
+      ],
+    },
+    {
+      type: "h2",
+      text: "Pehle milan, phir muhurat",
+    },
+    {
+      type: "p",
+      text: "Kai parivaar ulta kar dete hain: pehle hall book, phir kundli. Agar baad mein Nadi ya Bhakoot mein zero nikle, ya Manglik ki baat uthe, to booking aur rishta dono par dabaav aa jaata hai. Kundli milan sirf kuch minute ka kaam hai, isliye date pakki karne se pehle [kundli matching](/matching) kar lein, aur dono ki [free kundli](/kundli) bana kar chart bhi saath rakh lein — pandit ke saamne baat tezi se aage badhti hai.",
+    },
+    {
+      type: "p",
+      text: "Ghar bhi naya le rahe hain to dhyaan rahe ki griha pravesh ka hisaab alag chalta hai — usme chandra maas bhi dekha jaata hai. April 2027 mein griha pravesh ka sirf ek din hai, 1 April, aur woh bhi Kharmas ke andar padta hai; poori list [Griha Pravesh Muhurat 2027](/blog/griha-pravesh-muhurat-2027) mein hai. Yani shaadi April ke aakhir mein ho sakti hai, par naye ghar mein pravesh ke liye May ki tarikhein dekhni padengi.",
+    },
+    {
+      type: "h2",
+      text: "Kya avoid karein",
+    },
+    {
+      type: "ul",
+      items: [
+        "Ek list se tarikh aur doosri se time mila dena. Ek panchang chunein aur usi par tike rahein — is page ki table Drik ke New Delhi time par hai.",
+        "Bhor wali window (23, 24 aur 27 April) ko agle calendar din ki date samajh kar card chhapwa dena. Panchang din sooryoday se sooryoday tak hota hai.",
+        "1 se 17 April mein koi 'achha din' khud chun lena yeh soch kar ki Kharmas 14 April ko khatam ho jaata hai. 15, 16 aur 17 April par panchang ko nakshatra aur karana nahi milte.",
+        "24 April ki 1 ghante 9 minute wali window par poori vidhi fit karne ki koshish karna.",
+        "New Delhi ka time apne shehar mein seedha utha lena, khaas kar jab window bhor mein ho.",
+        "Pandit se baat karne se pehle hall, caterer aur band ka advance de dena. Lagna shuddhi ke baad tarikh badal sakti hai.",
+      ],
+    },
+    {
+      type: "h2",
+      text: "City aur time zone ka dhyaan rakhein",
+    },
+    {
+      type: "ul",
+      items: [
+        "Is page ke sab time New Delhi aur IST mein hain. Sooryoday poorab-paschim ke hisaab se badalta hai, isliye Kolkata, Ahmedabad, Mumbai ya Chennai mein window thodi aage-peeche ho sakti hai.",
+        "Tarikh aksar poore North India mein same rehti hai, par clock time apne shehar ke hisaab se nikalwana chahiye.",
+        "Mesha Sankranti ka moment (14 April, 03:33 PM) poore India mein ek hi rehta hai, kyunki woh ek khagolik ghatna hai. Sooryoday se judi windows shehar ke hisaab se badalti hain.",
+        "Videsh mein shaadi ho to local time zone ke hisaab se muhurat pandit se dobara nikalwayein; IST time seedha mat utha lein.",
+        "Ek personal kundli match zaroor karwayein. Panchang sab ke liye ek jaisa hai; aapki kundli nahi.",
+      ],
+    },
+    {
+      type: "h2",
+      text: "April ke baad: May aur June 2027",
+    },
+    {
+      type: "p",
+      text: "April ke aakhir se season poori raftaar pakad leta hai. May 2027 saal ka sabse khula mahina hai jisme 18 tarikh hain, aur 9 May ko Akshaya Tritiya bhi usi list mein hai. June mein 16 tarikh hain. Yani agar April ki nau mein se koi date fit nahi baith rahi, to agle do mahine mein choice kaafi zyada hai. Mahine-dar-mahine poori list [Vivah Muhurat 2027](/blog/vivah-muhurat-2027) mein hai.",
+    },
+    {
+      type: "p",
+      text: "Practical salaah: April ki dates 18 se 28 ke beech ghani baithi hain, isliye ek hi hafte mein hall, pandit, caterer aur band par dabaav zyada rehta hai. Agar aap 18 ya 25 April soch rahe hain, to booking jitni jaldi ho sake kar lein, aur ek backup date (jaise 21 ya 28 April) saath mein shortlist rakhein.",
+    },
+    {
+      type: "h2",
+      text: "Bottom line",
+    },
+    {
+      type: "p",
+      text: "April 2027 mein shaadi ki 9 shubh tarikh hain — 18, 19, 21, 23, 24, 25, 26, 27 aur 28 April — aur saari mahine ke aakhri do hafton mein hain. 1 se 14 April tak Meena Kharmas chalta hai, aur 15 se 17 April par nakshatra aur karana ki shart poori nahi hoti, isliye season Sunday 18 April se khulta hai. Sabse lambi window 18 April ki hai (lagbhag 15 ghante 53 minute), sabse chhoti 24 April ki (1 ghanta 9 minute), aur weekend par teen dates hain: 18, 24 aur 25 April. Yeh list panchang shuddhi hai, lagna shuddhi nahi — isliye pehle [kundli milan](/matching) karein, phir 2-3 tarikh shortlist karke apne pandit se apne shehar ka time aur lagna shuddhi confirm karwayein.",
+    },
+  ],
+  faqs: [
+    {
+      q: "April 2027 mein shaadi ki kitni shubh tarikh hain?",
+      a: "9 tarikh — 18, 19, 21, 23, 24, 25, 26, 27 aur 28 April (Drik Panchang, New Delhi). Saari tarikhein mahine ke aakhri do hafton mein hain, kyunki 1 se 14 April tak Meena Kharmas chalta hai aur 15 se 17 April par panchang ki shart poori nahi hoti.",
+    },
+    {
+      q: "April 2027 mein shaadi ki pehli tarikh kaunsi hai?",
+      a: "Sunday 18 April 2027, jiska muhurat subah 06:05 AM se raat 09:58 PM tak hai (Drik, New Delhi), Uttara Phalguni nakshatra aur Dwadashi-Trayodashi tithi mein. Yeh April ki sabse lambi window bhi hai — lagbhag 15 ghante 53 minute.",
+    },
+    {
+      q: "18 April se pehle April mein koi shaadi ki tarikh kyun nahi hai?",
+      a: "Do wajah hain. 1 se 14 April tak Surya Meen rashi mein hai, yani Meena Kharmas, aur is saur maas mein North Indian panchang vivah muhurat nahi dete. Kharmas 14 April ko dopahar 03:33 PM par Mesha Sankranti ke saath khatam hota hai, par 15 April par shubh nakshatra nahi milta aur 16-17 April par karana ashubh hai. Isliye pehli tarikh 18 April ban jaati hai.",
+    },
+    {
+      q: "Kya 14 April 2027 ko shaadi ho sakti hai?",
+      a: "Nahi. Us din Surya dopahar 03:33 PM par Meen se Mesh rashi mein jaata hai, isliye Drik Panchang 14 April par likhta hai ki din ka ek hissa prohibited saur maas mein aata hai, aur us din koi vivah muhurat nahi deta. 14 April ko Mesha Sankranti ki pooja aur daan par koi rok nahi hai — rok sirf vivah jaise sanskaron par hai.",
+    },
+    {
+      q: "April 2027 mein weekend par shaadi ki kaunsi tarikh best hai?",
+      a: "Sunday 18 April. Uski window subah 06:05 se raat 09:58 tak hai, yani poora din khula hai, aur mehmaan Saturday ko aakar Monday ko laut sakte hain. Doosra achha weekend option Sunday 25 April hai (dopahar 03:35 se 26 April subah 05:45 tak). Saturday 24 April bhi weekend par hai, par uski window sirf subah 05:47 se 06:56 tak hai.",
+    },
+    {
+      q: "Raat ya bhor ka muhurat kaise padhein — jaise 27 April, 11:13 PM se 05:43 AM?",
+      a: "Panchang ka din sooryoday se agle sooryoday tak chalta hai, isliye aadhi raat ke baad ka samay usi pichhle panchang din ka hissa maana jaata hai. Yani 27 April ki listing ka matlab hai Tuesday raat 11:13 baje se Wednesday 28 April ki subah 05:43 baje tak. Card par clock ki tarikh aur time dono likh dein, taaki mehmaanon ko confusion na ho.",
+    },
+    {
+      q: "Muhurat mil gaya to kya gun milan phir bhi zaroori hai?",
+      a: "Haan. Yeh list panchang shuddhi hai — isme tithi, nakshatra, yoga, karana aur saur maas dekhe jaate hain, lekin na lagna shuddhi hoti hai aur na ladka-ladki ki kundli. Isliye date shortlist karne se pehle [kundli matching](/matching) karein, [kitne gun milne chahiye](/blog/kitne-gun-milne-chahiye) padh lein, aur final tarikh apne purohit se confirm karwayein.",
+    },
+    {
+      q: "Kya yeh time mere shehar ke liye bhi same hai?",
+      a: "Nahi. Yeh time New Delhi, IST ke hain. Sooryoday shehar ke hisaab se badalta hai, isliye doosre shehar mein window thodi aage-peeche hogi. Apne shehar ka exact time aur dono ki kundli ke hisaab se lagna shuddhi apne pandit se karwayein.",
+    },
+  ],
+};
+
 export const POSTS: Post[] = [
+  april2027ShaadiMuhurat,
   makarSankranti2027,
   march2027ShaadiMuhurat,
   kharmas2026,
