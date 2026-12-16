@@ -9225,7 +9225,7 @@ const march2027ShaadiMuhurat: Post = {
 
 const makarSankranti2027: Post = {
   slug: "makar-sankranti-2027",
-  title: "Makar Sankranti 2027: 14 ya 15 January? Punya Kaal",
+  title: "Makar Sankranti 2027: 14 ya 15 Jan? Punya Kaal",
   h1: "Makar Sankranti 2027 – Friday 15 January, Punya Kaal aur Maha Punya Kaal (City-wise Time)",
   description:
     "Makar Sankranti 2027 Friday 15 January ko hai — Surya 14 January raat 09:14 PM par Makar mein jaata hai. Delhi punya kaal 07:15 AM se 05:46 PM, city-wise time.",
@@ -9471,7 +9471,7 @@ const makarSankranti2027: Post = {
 
 const april2027ShaadiMuhurat: Post = {
   slug: "april-2027-shaadi-muhurat",
-  title: "April 2027 Shaadi Muhurat: 9 Shubh Tarikh, 18–28 Apr",
+  title: "April 2027 Shaadi Muhurat: 9 Shubh Tarikh",
   h1: "April 2027 Shaadi Muhurat – 9 Shubh Tarikh, Time aur Nakshatra (Season 18 April Se Khulta Hai)",
   description:
     "April 2027 mein shaadi ki 9 shubh tarikh hain, sab 18 se 28 April ke beech: har din ka muhurat time, nakshatra aur tithi. 1-14 April Kharmas mein band hai.",
