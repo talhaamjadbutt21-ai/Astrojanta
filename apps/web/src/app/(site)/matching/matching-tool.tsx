@@ -1,6 +1,7 @@
 "use client";
 
-import { ApiError, type BirthDetails, type GunaMilan } from "@astrojanta/shared";
+import type { BirthDetails, GunaMilan } from "@astrojanta/shared";
+import { ApiError } from "@astrojanta/shared/client";
 import { useMutation, useQueryClient } from "@tanstack/react-query";
 import { ArrowLeft } from "lucide-react";
 import { AnimatePresence, motion } from "motion/react";
