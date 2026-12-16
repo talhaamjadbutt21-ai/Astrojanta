@@ -5,7 +5,7 @@ import { LegalArticle } from "@/components/legal-article";
 import { absoluteUrl, breadcrumbJsonLd, FOUNDER, FOUNDER_ID, ORGANIZATION_ID, pageOpenGraph } from "@/lib/site";
 
 const PATH = "/editorial-policy";
-const TITLE = "Editorial Policy — How Astrojanta Writes and Updates Its Guides";
+const TITLE = "Editorial Policy: How Astrojanta Writes Its Guides";
 const DESCRIPTION =
   "Who writes Astrojanta, which sources every panchang date and transit time is checked against, how guides are reviewed and updated, and where AI is and is not used.";
 

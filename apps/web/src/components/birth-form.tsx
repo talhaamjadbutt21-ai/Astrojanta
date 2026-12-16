@@ -1,10 +1,24 @@
 "use client";
 
-import { type BirthDetails, birthDetailsSchema, type Place } from "@astrojanta/shared";
+import type { BirthDetails, Place } from "@astrojanta/shared";
 import { type FormEvent, useState } from "react";
 import { PlaceAutocomplete } from "./place-autocomplete";
 import { Button } from "./ui/button";
 import { Field, FormError, Input } from "./ui/field";
+
+/**
+ * zod is ~90 KB over the wire and is only needed once, to validate a submit — statically imported it
+ * was the biggest script on every tool page and had to be parsed and run before hydration finished.
+ * It is fetched on the first focus instead, so it is ready long before anyone presses the button.
+ */
+let schemaModule: Promise<typeof import("@astrojanta/shared/birth")> | null = null;
+const loadSchema = () => {
+  schemaModule ??= import("@astrojanta/shared/birth").catch((e) => {
+    schemaModule = null;
+    throw e;
+  });
+  return schemaModule;
+};
 
 interface Props {
   onSubmit: (birth: BirthDetails) => void;
@@ -31,11 +45,20 @@ export function BirthForm({
   const [timeUnknown, setTimeUnknown] = useState(false);
   const [place, setPlace] = useState<Place | null>(null);
   const [errors, setErrors] = useState<Record<string, string>>({});
+  const [loadError, setLoadError] = useState<string | null>(null);
 
   const fieldError = (key: string) => errors[key] ?? serverFields?.[key]?.[0] ?? serverFields?.[`birth.${key}`]?.[0];
 
-  const submit = (e: FormEvent) => {
+  const submit = async (e: FormEvent) => {
     e.preventDefault();
+    let birthDetailsSchema: Awaited<ReturnType<typeof loadSchema>>["birthDetailsSchema"];
+    try {
+      ({ birthDetailsSchema } = await loadSchema());
+    } catch {
+      setLoadError("Could not finish loading this form. Check your connection and try again.");
+      return;
+    }
+    setLoadError(null);
     const parsed = birthDetailsSchema.safeParse({
       name,
       date,
@@ -57,7 +80,14 @@ export function BirthForm({
   };
 
   return (
-    <form onSubmit={submit} noValidate className="grid gap-5">
+    <form
+      onSubmit={submit}
+      onFocusCapture={() => {
+        void loadSchema().catch(() => {});
+      }}
+      noValidate
+      className="grid gap-5"
+    >
       {title ? <p className="font-display text-lg text-gold-200">{title}</p> : null}
       <Field label="Full name" error={fieldError("name")}>
         {(p) => (
@@ -118,7 +148,7 @@ export function BirthForm({
         )}
       </Field>
 
-      <FormError message={serverError} />
+      <FormError message={loadError ?? serverError} />
 
       <Button type="submit" size="lg" loading={pending} className="mt-1 w-full">
         {submitLabel}
