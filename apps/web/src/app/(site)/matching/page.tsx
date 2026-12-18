@@ -2,6 +2,7 @@ import type { Metadata } from "next";
 import { Breadcrumbs } from "@/components/breadcrumbs";
 import { ToolGuideSection } from "@/components/tool-guide";
 import { UpdatedOn } from "@/components/updated-on";
+import { GunMilanExample } from "@/components/worked-example";
 import { matchingGuide } from "@/content/tool-guides";
 import { pageOpenGraph } from "@/lib/site";
 import { MatchingTool } from "./matching-tool";
@@ -29,6 +30,9 @@ export default function MatchingPage() {
         <UpdatedOn date={matchingGuide.updated} className="mt-3" />
       </header>
       <MatchingTool />
+      <div className="mx-auto max-w-3xl">
+        <GunMilanExample heading="Scorecard kaisa dikhta hai: do asli matches" />
+      </div>
       <ToolGuideSection guide={matchingGuide} />
     </div>
   );

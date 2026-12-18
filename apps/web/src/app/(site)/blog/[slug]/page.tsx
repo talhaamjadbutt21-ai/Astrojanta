@@ -1,11 +1,13 @@
 import type { Metadata } from "next";
 import Link from "next/link";
 import { notFound } from "next/navigation";
+import { AuthorBox } from "@/components/author-box";
 import { BlogText } from "@/components/blog-text";
 import { DataTable } from "@/components/data-table";
 import { JsonLd } from "@/components/json-ld";
 import { ButtonLink } from "@/components/ui/button";
-import { getPost, POSTS } from "@/content/blog";
+import { GunMilanExample, KundliExample } from "@/components/worked-example";
+import { type Block, getPost, POSTS } from "@/content/blog";
 import { relatedPosts } from "@/content/clusters";
 import { absoluteUrl, FOUNDER, FOUNDER_ID, ORGANIZATION_ID, SITE_NAME } from "@/lib/site";
 
@@ -48,6 +50,69 @@ const fmt = (d: string) =>
     year: "numeric",
     timeZone: "UTC",
   });
+
+const H2 = "mt-12 font-display text-2xl font-semibold tracking-tight sm:text-3xl";
+const P = "mt-4 leading-relaxed text-muted";
+
+function BlogBlock({ block }: { block: Block }) {
+  switch (block.type) {
+    case "h2":
+      return (
+        <h2 id={block.id} className={`${H2}${block.id ? " scroll-mt-24" : ""}`}>
+          {block.text}
+        </h2>
+      );
+    case "h3":
+      return (
+        <h3 id={block.id} className={`mt-8 font-display text-xl font-semibold${block.id ? " scroll-mt-24" : ""}`}>
+          {block.text}
+        </h3>
+      );
+    case "p":
+      return (
+        <p className={P}>
+          <BlogText text={block.text} />
+        </p>
+      );
+    case "ul":
+      return (
+        <ul className="mt-4 list-disc space-y-2 pl-5 text-muted">
+          {block.items.map((it) => (
+            <li key={it}>
+              <BlogText text={it} />
+            </li>
+          ))}
+        </ul>
+      );
+    case "table":
+      return <DataTable head={block.head} rows={block.rows} />;
+    case "example":
+      return block.example === "kundli" ? (
+        <KundliExample heading={block.heading} />
+      ) : (
+        <GunMilanExample heading={block.heading} />
+      );
+  }
+}
+
+/** Stable React keys for a post's blocks: content-derived, with a counter to break ties. */
+function blockKeys(blocks: Block[]): string[] {
+  const seen = new Map<string, number>();
+  return blocks.map((b) => {
+    const body =
+      b.type === "ul"
+        ? b.items.join("|")
+        : b.type === "table"
+          ? b.head.join("|")
+          : b.type === "example"
+            ? b.example
+            : b.text;
+    const base = `${b.type}:${body.slice(0, 60)}`;
+    const n = seen.get(base) ?? 0;
+    seen.set(base, n + 1);
+    return n === 0 ? base : `${base}#${n}`;
+  });
+}
 
 export default async function BlogPostPage({ params }: { params: Promise<{ slug: string }> }) {
   const { slug } = await params;
@@ -97,8 +162,7 @@ export default async function BlogPostPage({ params }: { params: Promise<{ slug:
     },
   ];
 
-  const h2 = "mt-12 font-display text-2xl font-semibold tracking-tight sm:text-3xl";
-  const p = "mt-4 leading-relaxed text-muted";
+  const keys = blockKeys(post.body);
 
   return (
     <div className="mx-auto max-w-3xl px-4 pb-10 pt-8 sm:px-6 sm:pt-12">
@@ -159,44 +223,9 @@ export default async function BlogPostPage({ params }: { params: Promise<{ slug:
         <p className="mt-6 text-lg leading-relaxed text-ink/90">
           <BlogText text={post.intro} />
         </p>
-        {post.body.map((b, i) => {
-          switch (b.type) {
-            case "h2":
-              return (
-                <h2 key={i} id={b.id} className={`${h2}${b.id ? " scroll-mt-24" : ""}`}>
-                  {b.text}
-                </h2>
-              );
-            case "h3":
-              return (
-                <h3
-                  key={i}
-                  id={b.id}
-                  className={`mt-8 font-display text-xl font-semibold${b.id ? " scroll-mt-24" : ""}`}
-                >
-                  {b.text}
-                </h3>
-              );
-            case "p":
-              return (
-                <p key={i} className={p}>
-                  <BlogText text={b.text} />
-                </p>
-              );
-            case "ul":
-              return (
-                <ul key={i} className="mt-4 list-disc space-y-2 pl-5 text-muted">
-                  {b.items.map((it) => (
-                    <li key={it}>
-                      <BlogText text={it} />
-                    </li>
-                  ))}
-                </ul>
-              );
-            case "table":
-              return <DataTable key={i} head={b.head} rows={b.rows} />;
-          }
-        })}
+        {post.body.map((b, i) => (
+          <BlogBlock key={keys[i]} block={b} />
+        ))}
 
         <section className="glass mt-14 rounded-3xl px-6 py-10 text-center">
           <h2 className="font-display text-2xl font-semibold tracking-tight sm:text-3xl">
@@ -248,6 +277,7 @@ export default async function BlogPostPage({ params }: { params: Promise<{ slug:
             ))}
           </div>
         </section>
+        <AuthorBox />
         <p className="mt-10 text-xs leading-relaxed text-muted/80">
           Astrology offers guidance and reflection, not certainty. Nothing in this guide is medical, legal, financial or
           psychological advice — see our{" "}

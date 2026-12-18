@@ -26,9 +26,18 @@ const fmt = (d: string) =>
     timeZone: "UTC",
   });
 
+/** How many entries the "Recently updated" changelog shows. */
+const CHANGELOG_LENGTH = 8;
+
 export default function BlogIndex() {
   const posts = [...POSTS].sort((a, b) => b.published.localeCompare(a.published));
   const newest = POSTS.reduce((max, p) => (p.updated > max ? p.updated : max), "");
+  // Visible curation record, built from the posts' own dates: most recently touched first,
+  // and honest about whether a date is a revision or the original publication.
+  const changelog = [...POSTS]
+    .sort((a, b) => b.updated.localeCompare(a.updated) || b.published.localeCompare(a.published))
+    .slice(0, CHANGELOG_LENGTH)
+    .map((p) => ({ post: p, revised: p.updated > p.published }));
   const jsonLd = [
     {
       "@context": "https://schema.org",
@@ -72,6 +81,34 @@ export default function BlogIndex() {
         , and each guide carries the date it was last revised. Newest update:{" "}
         <time dateTime={newest}>{fmt(newest)}</time>.
       </p>
+      <section aria-labelledby="recently-updated" className="mt-10">
+        <h2 id="recently-updated" className="font-display text-2xl font-semibold tracking-tight">
+          Recently updated
+        </h2>
+        <p className="mt-3 text-sm text-muted">
+          Guides are revised when a panchang source changes, a date passes, or a reader reports a mistake. These are the{" "}
+          {CHANGELOG_LENGTH} most recently touched, with the date each one was last worked on.
+        </p>
+        <ol className="glass mt-4 divide-y divide-white/8 rounded-2xl px-5 py-2">
+          {changelog.map(({ post, revised }) => (
+            <li key={post.slug} className="flex flex-wrap items-baseline gap-x-3 gap-y-1 py-3">
+              <time
+                dateTime={post.updated}
+                className="w-32 shrink-0 text-xs uppercase tracking-wider text-muted tabular-nums"
+              >
+                {fmt(post.updated)}
+              </time>
+              <Link
+                href={`/blog/${post.slug}`}
+                className="min-w-0 flex-1 text-gold-200 underline underline-offset-4 hover:text-gold-400"
+              >
+                {post.title}
+              </Link>
+              <span className="text-xs text-muted">{revised ? "Revised" : "New guide"}</span>
+            </li>
+          ))}
+        </ol>
+      </section>
       <nav aria-labelledby="topics" className="mt-10">
         <h2 id="topics" className="font-display text-2xl font-semibold tracking-tight">
           Topic se padhein

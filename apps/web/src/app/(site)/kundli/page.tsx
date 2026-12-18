@@ -2,6 +2,7 @@ import type { Metadata } from "next";
 import { Breadcrumbs } from "@/components/breadcrumbs";
 import { ToolGuideSection } from "@/components/tool-guide";
 import { UpdatedOn } from "@/components/updated-on";
+import { KundliExample } from "@/components/worked-example";
 import { kundliGuide } from "@/content/tool-guides";
 import { pageOpenGraph } from "@/lib/site";
 import { KundliTool } from "./kundli-tool";
@@ -34,6 +35,9 @@ export default function KundliPage() {
         <UpdatedOn date={kundliGuide.updated} className="mt-3" />
       </header>
       <KundliTool />
+      <div className="mx-auto max-w-3xl">
+        <KundliExample heading="Output kaisa dikhta hai: ek poora example chart" />
+      </div>
       <ToolGuideSection guide={kundliGuide} />
     </div>
   );
