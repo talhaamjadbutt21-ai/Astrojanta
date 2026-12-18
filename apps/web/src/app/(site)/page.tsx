@@ -15,6 +15,7 @@ import { ProductHuntBadge } from "@/components/product-hunt-badge";
 import { Reveal } from "@/components/reveal";
 import { ButtonLink } from "@/components/ui/button";
 import { Card } from "@/components/ui/card";
+import { GunMilanExample, KundliExample } from "@/components/worked-example";
 import { ZodiacWheel } from "@/components/zodiac-wheel";
 import { clusterById, postsFor } from "@/content/clusters";
 import { HOME_URL, pageOpenGraph, webApplicationJsonLd } from "@/lib/site";
@@ -251,6 +252,19 @@ export default function HomePage() {
             </li>
           ))}
         </ol>
+      </section>
+
+      <section className="mx-auto mt-28 max-w-3xl px-4 sm:px-6" aria-labelledby="example-title">
+        <Reveal className="text-center">
+          <h2 id="example-title" className="font-display text-3xl font-semibold sm:text-4xl">
+            See a <span className="text-gradient-gold">real chart</span> before you start
+          </h2>
+          <p className="mt-4 text-muted">
+            Below is live output from the same engine that will read your own birth details — not a mockup.
+          </p>
+        </Reveal>
+        <KundliExample heading="Example Kundli, computed on this page" />
+        <GunMilanExample heading="Example matching scorecard, computed on this page" />
       </section>
 
       <section className="mx-auto mt-28 max-w-6xl px-4 sm:px-6">

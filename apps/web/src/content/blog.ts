@@ -7,7 +7,12 @@ export type Block =
   | { type: "h2"; text: string; id?: string }
   | { type: "h3"; text: string; id?: string }
   | { type: "ul"; items: string[] }
-  | { type: "table"; head: string[]; rows: string[][] };
+  | { type: "table"; head: string[]; rows: string[][] }
+  /**
+   * A worked example rendered live by `@astrojanta/astro` (see components/worked-example.tsx).
+   * The figures are the engine's own output, so a post never hard-codes chart numbers.
+   */
+  | { type: "example"; example: "kundli" | "gunMilan"; heading?: string };
 
 export type Post = {
   slug: string;
@@ -216,15 +221,15 @@ const mercuryRetrograde2026: Post = {
 
 const freeAiKundli: Post = {
   slug: "free-ai-kundli-online",
-  title: "Kundli Kaise Banaye: Sahi Details aur Steps",
+  title: "Kundli Kaise Banaye: Details, Steps, Padhna",
   h1: "Janam Kundli Kaise Banaye: Sahi Details, Steps aur Galtiyan",
   description:
     "Janam kundli kaise banaye? Kaunsi details chahiye, step-by-step tarika, galat kundli ki aam galtiyan, 12 bhav ka matlab, aur AI se chart kaise samjhein.",
   keyword: "kundli kaise banaye",
   published: "2026-10-29",
-  updated: "2026-11-09",
+  updated: "2026-12-18",
   intro:
-    "A Janam Kundli is the starting point of every Vedic astrology reading, but most people get stuck after the chart appears: twelve boxes, planet abbreviations and numbers. This guide focuses on making an accurate chart: which birth details you need, the steps to follow, the mistakes that produce a wrong kundli, and how to ask an AI astrologer to explain the result in plain English, Hindi or Hinglish. If you already have a chart and want to learn to read it, start with our [AI kundli reader guide](/blog/ai-kundli-reader) instead.",
+    "Yeh guide Janam Kundli banana aur pehli nazar mein padhna sikhati hai — kaunsi details chahiye, common galtiyan, aur chart ke boxes ka matlab. AI se sawaal poochhna [ask astrologer free](/blog/ask-astrologer-free) mein hai; AI vs pandit [AI astrologer kitna sahi](/blog/ai-astrologer-free-hindi) mein. Tool: [/kundli](/kundli). A Janam Kundli is the starting point of every Vedic astrology reading, but most people get stuck after the chart appears: twelve boxes, planet abbreviations and numbers. This guide focuses on making an accurate chart: which birth details you need, the steps to follow, the mistakes that produce a wrong kundli, and how to ask an AI astrologer to explain the result in plain English, Hindi or Hinglish. If you already have a chart and want to learn to read it, start with our [AI kundli reader guide](/blog/ai-kundli-reader) instead.",
   body: [
     { type: "h2", text: "Short answer: free kundli online kaise banayein?" },
     {
@@ -272,6 +277,7 @@ const freeAiKundli: Post = {
       ],
     },
 
+    { type: "example", example: "kundli", heading: "Ek asli Astrojanta chart: aise dikhta hai output" },
     { type: "h2", text: "The 12 houses of the kundli, explained simply" },
     {
       type: "p",
@@ -410,7 +416,7 @@ const aiKundliReader: Post = {
     "Kundli ban gayi par samajh nahi aa rahi? Ghar, uska swami, karaka aur dasha ka reading order, ek poore sample chart ka example, aur dignity ki table.",
   keyword: "kundli kaise dekhein",
   published: "2026-10-30",
-  updated: "2026-12-10",
+  updated: "2026-12-18",
   intro:
     "Yeh guide ek hi kaam karti hai: aapke saamne jo kundli pehle se bani hui hai, use padhna sikhati hai. Tarika ek chhota reading order hai — pehle sawaal wala bhav, phir us bhav ka swami, phir us vishay ka karaka grah, aur sabse aakhir mein dasha. Neeche yeh order ek table mein hai, phir ek poora worked example jisme ek sample kundli ko shuru se aakhir tak padha gaya hai, aur grah ki taakat (dignity) ki reference table. Chart abhi bani nahi hai to pehle [janam kundli kaise banaye](/blog/free-ai-kundli-online) padhein; woh guide details aur steps par hai, yeh guide padhne par.",
   body: [
@@ -550,6 +556,7 @@ const aiKundliReader: Post = {
       text: "Upar ki chaar cheezein batati hain ki chart mein kya likha hai. Dasha batati hai ki woh kab active hoga. Agar aap Shukra ki mahadasha mein hain aur Shukra aapke 7th house ka swami hai, to rishton wale vishay abhi 'on' hain. Dasha kaise nikalti hai, dasha balance kya hota hai aur antardasha ki length kaise ginte hain — yeh poora hisaab [Vimshottari mahadasha kaise nikalein](/blog/vimshottari-mahadasha) mein hai, aur aapki chal rahi dasha aapki [free kundli](/kundli) ki timeline mein seedhi dikh jaati hai.",
     },
 
+    { type: "example", example: "kundli", heading: "Pehle chart dekho: yeh Astrojanta ka asli output" },
     { type: "h2", text: "Ek poora example: sample kundli ko shuru se aakhir tak padhna" },
     {
       type: "p",
@@ -689,15 +696,15 @@ const aiKundliReader: Post = {
 
 const askAstrologerFree: Post = {
   slug: "ask-astrologer-free",
-  title: "Ask Astrologer Free: Sahi Sawaal Kaise Poochein",
+  title: "Ask Astrologer Free: Sawaal Kaise Poochein",
   h1: "Ask an Astrologer Free – Get One Question Answered Instantly",
   description:
     "Ek hi sawaal poochhna hai? Use aise likhiye ki chart-based jawab mile: shaadi, career aur paisa ke sample sawaal, aur free jawab ki seemayein.",
   keyword: "ask astrologer free",
   published: "2026-10-31",
-  updated: "2026-11-09",
+  updated: "2026-12-18",
   intro:
-    "Most people who want to ask an astrologer free have just one burning question: When will I get married? Will this job change work out? Is this a good year for money? Traditionally you would book a paid consultation or wait days for a reply. Today you can ask the question online and get an instant answer grounded in your own Vedic birth chart. This guide explains how free astrology questions actually work, how to phrase your question so the answer is genuinely useful, sample questions for common topics, and what a free answer can and cannot tell you. This page is about getting one good answer; for how AI astrologers work, how accurate they are and how they handle your privacy, see our [AI astrologer guide](/blog/ai-astrologer-free-hindi). When you are ready, you can [ask the AI astrologer](/ai-astrologer) directly.",
+    "Yeh guide batati hai free AI astrologer se sahi sawaal kaise poochhein — vague sawaal kyun kam kaam aate hain, aur chart-based question kaise banaye. AI kitna sahi hai, yeh [AI astrologer kitna sahi](/blog/ai-astrologer-free-hindi) mein hai; kundli kaise banaye [free AI kundli](/blog/free-ai-kundli-online) mein. Chat tool: [/ai-astrologer](/ai-astrologer). Most people who want to ask an astrologer free have just one burning question: When will I get married? Will this job change work out? Is this a good year for money? Traditionally you would book a paid consultation or wait days for a reply. Today you can ask the question online and get an instant answer grounded in your own Vedic birth chart. This guide explains how free astrology questions actually work, how to phrase your question so the answer is genuinely useful, sample questions for common topics, and what a free answer can and cannot tell you. This page is about getting one good answer; for how AI astrologers work, how accurate they are and how they handle your privacy, see our [AI astrologer guide](/blog/ai-astrologer-free-hindi). When you are ready, you can [ask the AI astrologer](/ai-astrologer) directly.",
   body: [
     { type: "h2", text: "Can you really ask an astrologer for free?" },
     {
@@ -709,6 +716,7 @@ const askAstrologerFree: Post = {
       text: "On AstroJanta, the reading starts from a real chart. Your [free kundli](/kundli) is calculated with an astronomical ephemeris and the Lahiri ayanamsa, and the AI astrologer explains that chart in plain language. You can ask in English, Hindi or Hinglish. The chat needs a free account, with no card and no per-minute charges, so you can ask your question and read the answer at your own pace.",
     },
 
+    { type: "example", example: "kundli", heading: "Jawab kisi chart se shuru hota hai: yeh example" },
     { type: "h2", text: "How an instant astrology answer works" },
     {
       type: "p",
@@ -850,13 +858,13 @@ const kundliMilanOnlineFree: Post = {
     "Kundli milan kaise karein? 8 koot aur 36 gun ka matlab, kitne gun achhe hain, Nadi-Bhakoot dosha, Manglik aur parihar — step by step, saral bhasha mein.",
   keyword: "kundli milan kaise karein",
   published: "2026-11-01",
-  updated: "2026-12-04",
+  updated: "2026-12-18",
   shortAnswer: {
     heading: "Short answer: kundli milan kaise hota hai?",
     text: "Kundli milan (Ashtakoot gun milan) mein ladke aur ladki ki Chandra rashi aur nakshatra se 8 koot milaaye jaate hain, jinke kul 36 gun hote hain. 18 se kam gun paramparik roop se theek nahi maane jaate, 18–24 average aur 25–32 bahut achha. Score ke saath Nadi, Bhakoot aur Manglik alag se zaroor dekhein.",
   },
   intro:
-    "In most Indian families, the first serious step after a rishta is suggested is not the meeting over chai, it is the kundli milan. Parents in Delhi, Jaipur, Lucknow, Pune, Chennai and Kolkata still send the boy's and girl's birth details to a trusted pandit and wait anxiously for one number: how many gun matched out of 36. Today you can do the same kundli matching online free in a few seconds. This guide explains how gun milan works, what each of the eight kootas means, which score is considered good for shaadi, how Nadi dosha, Bhakoot dosha and Manglik dosha are judged, and how to read the result sensibly. When you are ready, open the [free kundli matching tool](/matching) and enter both birth details.",
+    "Yeh guide 36 gun ka matlab padhati hai — aath kootas kya check karte hain, score bands kaise padhein, aur Nadi/Bhakoot zero aaye to kya. Step-by-step DOB se milan [gun milan by date of birth](/blog/gun-milan-by-date-of-birth) mein hai; naam ya janmakshar se andaza alag pages par hain. In most Indian families, the first serious step after a rishta is suggested is not the meeting over chai, it is the kundli milan. Parents in Delhi, Jaipur, Lucknow, Pune, Chennai and Kolkata still send the boy's and girl's birth details to a trusted pandit and wait anxiously for one number: how many gun matched out of 36. Today you can do the same kundli matching online free in a few seconds. This guide explains how gun milan works, what each of the eight kootas means, which score is considered good for shaadi, how Nadi dosha, Bhakoot dosha and Manglik dosha are judged, and how to read the result sensibly. When you are ready, open the [free kundli matching tool](/matching) and enter both birth details.",
   body: [
     { type: "h2", text: "What is kundli milan (gun milan)?" },
     {
@@ -901,6 +909,7 @@ const kundliMilanOnlineFree: Post = {
       text: "Har koot ka apna detailed guide hai, with full tables and scoring: [Varna koota](/blog/varna-koota-meaning), [Tara koota](/blog/tara-koota), [Yoni koota](/blog/yoni-koota), [Graha Maitri](/blog/graha-maitri), [Gana dosha](/blog/gana-dosha), [Bhakoot dosha](/blog/bhakoot-dosha) and [Nadi dosha](/blog/nadi-dosha). If you only want to know whether your total is enough, read [kitne gun milne chahiye](/blog/kitne-gun-milne-chahiye).",
     },
 
+    { type: "example", example: "gunMilan", heading: "Do asli matches: Astrojanta matching ka output" },
     { type: "h2", text: "What gun milan score is good for marriage?" },
     {
       type: "p",
@@ -1634,15 +1643,15 @@ const varnaKootaMeaning: Post = {
 
 const aiAstrologerFreeHindi: Post = {
   slug: "ai-astrologer-free-hindi",
-  title: "AI Astrologer Kitna Sahi Hai? Pandit vs AI",
+  title: "AI Astrologer Kitna Sahi? Pandit se Farq",
   h1: "AI Astrologer Kitna Sahi Hai? Kaise Kaam Karta Hai, Seemayein",
   description:
     "AI astrologer kitna sahi hai? Yeh kundli kaise padhta hai, AI vs pandit, Hindi-Hinglish examples, accuracy ki seemayein aur privacy — bina hype ke.",
   keyword: "ai astrologer kitna sahi hai",
   published: "2026-11-04",
-  updated: "2026-11-09",
+  updated: "2026-12-18",
   intro:
-    '"Meri shaadi kab hogi?" "Job change karun ya nahi?" "Kya main Manglik hoon?" For generations these questions went to the family pandit or a trusted jyotishi. Today many people in India type them into an AI astrologer instead, often late at night, in Hindi or Hinglish, straight from their phone. But not every AI astrologer works the same way. Some read your actual Vedic birth chart; others simply generate a confident-sounding paragraph. This guide explains what an AI astrologer really is, how a good one reads your kundli, how it compares with a human pandit, what to ask, how to use [Astrojanta\'s free AI astrologer](/ai-astrologer) step by step, and how to judge any AI astrology app before you trust it with your questions or your money.',
+    'Yeh guide ek sawaal ka jawab deti hai: AI astrologer kitna sahi hai, aur pandit se kaise alag hai. Chart banana [free AI kundli](/blog/free-ai-kundli-online) mein hai; sawaal kaise poochhein [ask astrologer free](/blog/ask-astrologer-free) mein; tool khud [/ai-astrologer](/ai-astrologer) par hai. "Meri shaadi kab hogi?" "Job change karun ya nahi?" "Kya main Manglik hoon?" For generations these questions went to the family pandit or a trusted jyotishi. Today many people in India type them into an AI astrologer instead, often late at night, in Hindi or Hinglish, straight from their phone. But not every AI astrologer works the same way. Some read your actual Vedic birth chart; others simply generate a confident-sounding paragraph. This guide explains what an AI astrologer really is, how a good one reads your kundli, how it compares with a human pandit, what to ask, how to use [Astrojanta\'s free AI astrologer](/ai-astrologer) step by step, and how to judge any AI astrology app before you trust it with your questions or your money.',
   body: [
     { type: "h2", text: "What is an AI astrologer?" },
     {
@@ -2156,15 +2165,15 @@ const shaniSadeSati2026: Post = {
 
 const rashifal2027: Post = {
   slug: "rashifal-2027",
-  title: "Rashifal 2027: 12 Rashi, Career, Shaadi & Upay",
-  h1: "Rashifal 2027 – Varshik Rashifal for All 12 Rashis: Career, Love, Shaadi, Dhan, Health and Upay",
+  title: "Rashifal 2027: Mesh se Meen, Har Rashi",
+  h1: "Rashifal 2027 – Mesh se Meen Tak Poora Varshik Yearbook: Career, Shaadi, Dhan, Health",
   description:
-    "Varshik rashifal 2027 for all 12 rashis: Shani enters Mesh 3 Jun, Guru exalted in Kark 25 Jan–26 Jun. Career, shaadi, dhan, Sade Sati aur saral upay.",
+    "Mesh se Meen tak varshik rashifal 2027: Guru Kark (25 Jan–26 Jun), Shani Mesh (3 Jun). Har rashi ka career, shaadi, dhan, Sade Sati, upay.",
   keyword: "rashifal 2027",
   published: "2026-11-05",
-  updated: "2026-12-02",
+  updated: "2026-12-18",
   intro:
-    "Varshik rashifal 2027 mein sabse bada farak do gochar se aata hai: Guru 25 January se 26 June tak Kark mein uchch rehta hai, aur Shani 3 June ko Meen se Mesh mein aata hai (20 October ko vakri hokar wapas Meen mein). Apni Chandra rashi chuniye - neeche Mesh se Meen tak har rashi ka career, shaadi, dhan, sehat aur ek saral upay hai. Poore saal ka overview chahiye to [saal 2027 kaisa rahega](/blog/saal-2027-kaisa-rahega) padhein; rashi nahi pata to [Chandra rashi calculator](/moon-sign) se dekhein.",
+    "Yeh Mesh se Meen tak ka varshik rashifal 2027 yearbook hai — har rashi ke liye career, shaadi, dhan, health aur short upay. Saal ke do bade gochar yahan bhi hain (Guru 25 January–26 June Kark uchch; Shani 3 June ko Mesh), lekin life areas ka overview [Saal 2027 kaisa rahega](/blog/saal-2027-kaisa-rahega) mein alag se padha gaya hai. Apni Chandra rashi chuniye; neeche har rashi ka section hai. Vedic (sidereal, Lahiri).",
   body: [
     {
       type: "p",
@@ -2179,10 +2188,10 @@ const rashifal2027: Post = {
       type: "p",
       text: "Every November, millions of people in India start searching for their varshik rashifal for the coming year. 2027 is a genuinely eventful year in Vedic astrology: Shani (Saturn) leaves Meena and enters Mesh for the first time in about 30 years, Guru (Jupiter) spends the first half of the year exalted in Kark, and Rahu–Ketu sit on the Makar–Kark axis for the whole year. This rashifal 2027 explains each big gochar (transit) with dates in IST, then gives a practical horoscope 2027 for all 12 rashis — career and naukri, love and shaadi, dhan, health and one simple upay each. Everything is calculated in the sidereal zodiac with the Lahiri ayanamsa, the system used by Indian panchangs, and read from your Moon sign (Chandra rashi).",
     },
-    { type: "h2", text: "Rashifal 2027 overview: varshik rashifal at a glance" },
+    { type: "h2", text: "Is yearbook mein kya-kya hai (aur kya alag page par hai)" },
     {
       type: "p",
-      text: "A yearly horoscope is mainly about the slow planets, because they shape the whole year: Saturn (about 2.5 years per sign), Jupiter (about 1 year per sign) and Rahu–Ketu (about 18 months per sign pair). In 2027 all of them are active:",
+      text: "Yeh page 12 rashi ka yearbook hai. Saal ke life-area overview — career, paisa, shaadi, sehat aur do daur — [Saal 2027 kaisa rahega](/blog/saal-2027-kaisa-rahega) mein alag se hai. Yearbook slow planets par tikta hai: Saturn (~2.5 years/sign), Jupiter (~1 year/sign) aur Rahu–Ketu (~18 months/sign pair). 2027 mein yeh sab active hain:",
     },
     {
       type: "ul",
@@ -2244,7 +2253,7 @@ const rashifal2027: Post = {
       text: "Find your real Moon sign and nakshatra in a few seconds with the free [Chandra rashi calculator](/moon-sign), or make your full [free kundli](/kundli) to also see your Lagna and running dasha. For a personal 2027 reading, ask the [AI astrologer](/ai-astrologer) in Hindi or English — for example “2027 mein meri naukri kab lagegi?” or “Shaadi ka yog kab hai?”. Our guide to the [free AI astrologer in Hindi](/blog/ai-astrologer-free-hindi) explains how to ask good questions.",
     },
 
-    { type: "h2", text: "Rashifal 2027 for all 12 rashis (varshik rashifal)" },
+    { type: "h2", text: "Mesh se Meen: 12 rashi ka varshik padhaav" },
     {
       type: "p",
       text: "Each reading below is based on classical gochar rules from your Moon sign: Saturn and Rahu–Ketu give their best results in the 3rd, 6th and 11th houses, and Jupiter in the 2nd, 5th, 7th, 9th and 11th. Your own dasha and birth chart decide how strongly you feel these trends, so treat this as the weather of the year, not a fixed destiny.",
@@ -4255,7 +4264,7 @@ const kitneGunMilneChahiye: Post = {
     "18 of 36 gun is the traditional minimum for shaadi. Score bands, why Nadi aur Bhakoot outweigh the total, kam gun milne par kya karein, plus a free check.",
   keyword: "kitne gun milne chahiye",
   published: "2026-11-12",
-  updated: "2026-12-02",
+  updated: "2026-12-18",
   intro:
     "Eighteen. If you want the number and nothing else: 18 out of 36 gun is the minimum that traditional kundli milan treats as acceptable for marriage, and most Indian families are comfortable once the score reaches 25 or more. But the total is a summary of eight separate checks carried out on two charts, and summaries hide things — which is why a 28-gun match can worry a pandit while a 20-gun match is cleared without discussion. This guide explains how the 36 gun are built up koota by koota, what each score band conventionally means, why the total on its own is the least useful part of the report, and — the question most people are really asking — what to actually do when the number comes in below 18. You can run both charts first with the free [kundli matching tool](/matching) and read this with your own score in front of you.",
   body: [
@@ -4309,6 +4318,7 @@ const kitneGunMilneChahiye: Post = {
       text: "There is a neat way to see how uneven the weighting is: the five smallest kootas — Varna, Vashya, Tara, Yoni and Graha Maitri — add up to 15 points, which is exactly what Nadi and Bhakoot are worth between them. Half the system rests on two rows. So two couples can both score 20 and be in entirely different positions. One loses Nadi, Bhakoot and Varna and keeps everything else; the other keeps Nadi and Bhakoot at full marks and loses Gana, Graha Maitri, Yoni and Varna. Both reports print 20 of 36, and no astrologer would read them the same way. Always read the rows, not just the last line.",
     },
 
+    { type: "example", example: "gunMilan", heading: "Do asli scorecards: clear match aur low match" },
     { type: "h2", text: "Score bands: 18 se kam, 18–24, 25–32, 33–36" },
     {
       type: "table",
@@ -4991,17 +5001,17 @@ const vivahMuhurat2027: Post = {
 
 const saal2027KaisaRahega: Post = {
   slug: "saal-2027-kaisa-rahega",
-  title: "Saal 2027 Kaisa Rahega? Career, Paisa, Shaadi",
-  h1: "Saal 2027 Kaisa Rahega? Sabhi 12 Rashiyon Ke Liye Career, Paisa, Rishte, Sehat aur Saral Upay",
+  title: "Saal 2027: Career, Paisa, Shaadi ke Do Daur",
+  h1: "Saal 2027 Kaisa Rahega? Career, Paisa, Shaadi aur Sehat — Saal ke Do Daur Mein",
   description:
-    "Saal 2027 kaisa rahega aapki rashi par? Do daur: Jan–June Guru uchch, 3 June se Shani Mesh. Career, paisa, shaadi, sehat aur saral upay — 12 rashi.",
+    "Saal 2027 career, paisa, shaadi aur sehat ke hisaab se kaisa? Jan–June Guru uchch, 3 June se Shani Mesh — do daur, life areas, phir rashi notes.",
   keyword: "saal 2027 kaisa rahega",
   published: "2026-11-17",
-  updated: "2026-12-02",
+  updated: "2026-12-18",
   intro:
-    "Saal 2027 kaisa rahega — naukri, paisa, shaadi, sehat — yeh aapki Chandra rashi (Moon sign) par depend karta hai, aur saal do saaf dauron mein banta hai. Is 2027 rashifal guide mein pehle bade grah gochar seedhe IST dates ke saath hain, phir har rashi (Mesh se Meen tak) ke liye career, paisa, rishte, sehat aur ek-do saral upay. Sab kuch Vedic (sidereal, Lahiri) system mein padha gaya hai. Yeh general guidance hai, koi fixed bhavishya nahi — aapka personal saal aapki apni kundli aur dasha se tay hota hai. Yeh page 2027 ka overview hai: do daur, bade gochar aur mahine-dar-mahine kya dhyan rakhein. Har rashi ka poora career, shaadi, dhan aur upay [Rashifal 2027](/blog/rashifal-2027) mein hai.",
+    "Yeh page saal 2027 ko life areas se padhta hai — naukri, paisa, shaadi, sehat — aur dikhata hai ki saal do dauron mein kyun bat'ta hai: January se June tak Guru Kark mein uchch, aur 3 June se Shani Mesh mein. Har rashi ke short notes yahan hain, lekin rashi-by-rashi poora varshik yearbook [Rashifal 2027](/blog/rashifal-2027) mein hai. Pehle gochar ki IST dates, phir life-area framing, phir Mesh se Meen tak short notes. Sab Vedic (sidereal, Lahiri) system mein.",
   body: [
-    { type: "h2", text: "Seedha jawab: saal 2027 kaisa rahega?" },
+    { type: "h2", text: "Seedha jawab: 2027 career, paisa aur shaadi ke liye kaisa?" },
     {
       type: "p",
       text: "Short mein: 2027 do hisson ka saal hai. January se June tak Guru (Jupiter) apni uchch rashi Kark mein rehta hai, jo naye kaam, padhai, shaadi ki baat aur family plans ke liye sahara deta hai. 3 June se Shani (Saturn) pehli baar lagbhag 30 saal baad Mesh mein aata hai, jahan woh neech maana jaata hai — isliye saal ka doosra hissa mehnat, discipline, karz chukane aur cheezein sambhalne ka hai. Rahu Makar mein aur Ketu Kark mein poore saal rehte hain, to career ki bhookh aur ghar-parivaar se judi bhavnaayein background mein chalti rahengi.",
@@ -5107,7 +5117,11 @@ const saal2027KaisaRahega: Post = {
       ],
     },
 
-    { type: "h2", text: "Rashi anusar 2027: career, paisa, rishte, sehat aur upay" },
+    { type: "h2", text: "Har rashi par 2027 ke life areas (short notes — poora yearbook alag)" },
+    {
+      type: "p",
+      text: "Neeche Mesh se Meen tak short life-area notes hain — career, paisa, rishte, sehat. Yeh overview hai, har rashi ka poora varshik section nahi. Poora 12-rashi yearbook [Rashifal 2027](/blog/rashifal-2027) mein hai; wahan lucky rashi, vivah yog aur rashi-wise upay bhi alag se padhe gaye hain.",
+    },
 
     { type: "h3", text: "Mesh rashi 2027 kaisa rahega" },
     {
@@ -5380,7 +5394,7 @@ const saal2027KaisaRahega: Post = {
       ],
     },
 
-    { type: "h2", text: "Apna personal 2027 kaise jaanein" },
+    { type: "h2", text: "Is overview ke baad personal chart kaise padhein" },
     {
       type: "p",
       text: "Ek hi rashi ke laakhon log hote hain, isliye rashi wala bhavishya sirf shuruaat hai. Aapka asli 2027 aapke Lagna, grahon ki janam ki sthiti aur chal rahi Mahadasha–Antardasha se tay hota hai. Astrojanta par apni [free Vedic kundli](/kundli) banayein — usmein dikhega ki Shani aur Guru 2027 mein aapke kis bhaav se guzar rahe hain. Phir [AI astrologer](/ai-astrologer) se Hindi ya English mein seedha poochein: '2027 mein meri naukri kab lagegi?', 'Shaadi ka yog kab hai?' ya 'Ghar kharidne ka sahi samay kya hai?'. Detailed varshik bhavishya ke liye [Rashifal 2027](/blog/rashifal-2027) bhi padhein.",
@@ -5634,9 +5648,9 @@ const naamSeGunMilan: Post = {
     "Gun milan by name kaise hota hai? Naam ke pehle akshar se rashi-nakshatra, 36 gun, aur iski asli seemayein. Janam tarikh ho to sahi milan free mein karein.",
   keyword: "gun milan by name",
   published: "2026-11-19",
-  updated: "2026-11-19",
+  updated: "2026-12-18",
   intro:
-    "Rishta aaya hai, par ladke ya ladki ka janam samay kisi ko yaad nahi — to ghar mein sawaal uthta hai: kya naam se gun milan ho sakta hai? Haan, ho sakta hai, aur yeh sadiyon purana tareeka hai. Lekin iska result utna hi sahi hota hai jitna yeh baat sach ho ki naam janam nakshatra ke akshar se rakha gaya tha. Is guide mein seedhe shabdon mein samjhaya hai ki naam se kundli milan kaise kaam karta hai, naam akshar se rashi ka chart, kaunse gun naam se nikal sakte hain aur kaunse nahi, aur kab aapko janam tarikh wala milan hi karna chahiye.",
+    "Yeh page ek alag sawaal ka jawab deta hai: jab janam samay ya jagah clear na ho, to kya naam se gun milan ho sakta hai — aur us andaze ki hadd kahan hai. Poora 36-gun DOB milan [gun milan by date of birth](/blog/gun-milan-by-date-of-birth) hai; aath kootas ka matlab [kundli milan](/blog/kundli-milan-online-free) mein. Gujarati rashi-akshar / janmakshar wala raasta [janmakshar matching](/blog/janmakshar-matching) par hai. Rishta aaya hai, par ladke ya ladki ka janam samay kisi ko yaad nahi — to ghar mein yahi sawaal uthta hai. Haan, naam se andaza ho sakta hai, aur yeh sadiyon purani paddhati hai, lekin nakshatra-based kootas (Nadi, Gana, Yoni, Tara) bina birth star ke imaandaari se nahi bante.",
   body: [
     { type: "h2", text: "Short answer: naam se gun milan kitna sahi hai?" },
     {
@@ -6535,9 +6549,9 @@ const janmakshar: Post = {
     "Janmakshar matching kya hai? Gujarati janmakshar se 36 gun milan, rashi akshar chart (અ, લ, ઈ...), naam ke akshar se milan kitna sahi hai, aur free milan.",
   keyword: "janmakshar matching",
   published: "2026-11-23",
-  updated: "2026-11-23",
+  updated: "2026-12-18",
   intro:
-    "Gujarati parivaron mein 'janmakshar' (જન્માક્ષર) janm ke samay banne wali kundli ko kehte hain, aur 'janmakshar matching' ka matlab wahi hai jo Hindi mein kundli milan — ladke aur ladki ki Chandra rashi aur nakshatra se 36 gun ka Ashtakoot milan. Agar dono ki janam tarikh, samay aur jagah pata hai, to hamare free [kundli matching tool](/matching) mein ek minute mein poora 36 gun score mil jaata hai. Neeche samjhaya hai ki janmakshar par kya likha hota hai, Gujarati rashi akshar chart kya hai, aur sirf naam ke akshar se milan kitna sahi hai.",
+    "Yeh page Gujarati 'janmakshar' / rashi-akshar matching ko samjhata hai — kab rashi naam ke akshar se nikalti hai, aur kab asal janm kundli zaroori hai. Hindi naam-se-milan [naam se gun milan](/blog/naam-se-gun-milan) mein hai; DOB se poora 36 gun [gun milan by date of birth](/blog/gun-milan-by-date-of-birth) mein. Gujarati parivaron mein 'janmakshar' (જન્માક્ષર) janm ke samay banne wali kundli ko kehte hain, aur 'janmakshar matching' ka matlab wahi hai jo Hindi mein kundli milan — ladke aur ladki ki Chandra rashi aur nakshatra se 36 gun ka Ashtakoot milan. Agar dono ki janam tarikh, samay aur jagah pata hai, to hamare free [kundli matching tool](/matching) mein ek minute mein poora 36 gun score mil jaata hai. Neeche samjhaya hai ki janmakshar par kya likha hota hai, Gujarati rashi akshar chart kya hai, aur sirf naam ke akshar se milan kitna sahi hai.",
   body: [
     { type: "h2", text: "Short answer: janmakshar matching kya hai?" },
     {
@@ -6695,9 +6709,9 @@ const yoniKoota: Post = {
     "Yoni koota kya hai kundli milan mein? 27 nakshatra ki 14 yoni table, 4 gun kaise milte hain, Yoni 0 (enemy yoni) ka matlab, aur free kundli milan tool.",
   keyword: "yoni koota",
   published: "2026-11-25",
-  updated: "2026-11-25",
+  updated: "2026-12-18",
   intro:
-    "Report mein 'Yoni: 0/4' ya 'enemy yoni' dikhe to ghar mein aksar yahi sawal uthta hai — kya rishta nahi banana chahiye? Yoni koota Ashtakoot gun milan ka chautha koot hai, 36 mein se 4 gun ka, aur yeh dono ki janm nakshatra ke pashu-chinh (animal symbol) se nikalta hai. Yeh kisi ke character ya private life ka certificate nahi hai. Is guide mein saari 27 nakshatra ki 14 yoni table, score kaise banta hai (4, 2 ya 0), saat enemy jodiyaan, aur Yoni 0 aane par asal mein kya dekhna chahiye — seedhe shabdon mein. Apna score dekhne ke liye dono ki details free [kundli matching](/matching) tool mein daal dein.",
+    "Report mein 'Yoni: 0/4' ya 'enemy yoni' dikhe to ghar mein aksar yahi sawal uthta hai — kya rishta nahi banana chahiye? Yoni koota Ashtakoot gun milan ka chautha koot hai, 36 mein se 4 gun ka, aur yeh dono ki janm nakshatra ke pashu-chinh (animal symbol) se nikalta hai. Yeh kisi ke character ya private life ka certificate nahi hai. Is guide mein saari 27 nakshatra ki 14 yoni table, score kaise banta hai (4, 2 ya 0), saat enemy jodiyaan, aur Yoni 0 aane par asal mein kya dekhna chahiye — seedhe shabdon mein. Dono ki janam details [kundli matching](/matching) mein daal kar Yoni row khud dekh sakte ho — free, bina account.",
   body: [
     { type: "h2", text: "Short answer: Yoni koota kya hai?" },
     {
@@ -6714,7 +6728,7 @@ const yoniKoota: Post = {
     { type: "h2", text: "Yoni koota kya hota hai?" },
     {
       type: "p",
-      text: "Ashtakoota Guna Milan — North aur Central India mein shaadi ke liye use hone wali 36-gun paddhati — mein aath kootas compare kiye jaate hain, aur har ek sirf dono ki Chandra rashi aur janm nakshatra se nikalta hai. Yoni chautha koot hai aur 4 gun ka hai. Yeh [Varna](/blog/varna-koota-meaning) (1), [Vashya](/blog/vashya-koota) (2) aur [Tara](/blog/tara-koota) (3) ke baad aata hai, aur [Gana](/blog/gana-dosha) (6), [Bhakoot](/blog/bhakoot-dosha) (7) aur [Nadi](/blog/nadi-dosha) (8) se halka hai.",
+      text: "North aur Central India ki shaadi matching mein Ashtakoota Guna Milan aath alag checks chalaata hai, aur har check sirf Moon sign aur birth star se nikalta hai — Lagna ya Surya isme nahi aate. Yoni chautha koot hai aur 4 gun ka hai. Yeh [Varna](/blog/varna-koota-meaning) (1), [Vashya](/blog/vashya-koota) (2) aur [Tara](/blog/tara-koota) (3) ke baad aata hai, aur [Gana](/blog/gana-dosha) (6), [Bhakoot](/blog/bhakoot-dosha) (7) aur [Nadi](/blog/nadi-dosha) (8) se halka hai.",
     },
     {
       type: "p",
@@ -6722,7 +6736,7 @@ const yoniKoota: Post = {
     },
     {
       type: "p",
-      text: "Yoni poori nakshatra par lagti hai, isliye us nakshatra ke chaaron pada (charan) ki yoni ek hi hoti hai. Birth time ki chhoti si galti tabhi yoni badlegi jab Chandrama kisi doosri nakshatra mein chala jaaye. Apni nakshatra [Moon sign and Nakshatra finder](/moon-sign) ya free [Janam Kundli](/kundli) se confirm kar lein.",
+      text: "Yoni poori nakshatra par lagti hai, isliye us nakshatra ke chaaron pada (charan) ki yoni ek hi hoti hai. Birth time ki chhoti si galti tabhi yoni badlegi jab Chandrama kisi doosri nakshatra mein chala jaaye. Apni janm nakshatra [Moon sign and Nakshatra finder](/moon-sign) ya free [Janam Kundli](/kundli) se milwa lein.",
     },
 
     { type: "h2", text: "14 yoni table: 27 nakshatra" },
@@ -6784,7 +6798,7 @@ const yoniKoota: Post = {
     },
     {
       type: "p",
-      text: "Kai panchang aur software beech ki do aur categories bhi rakhte hain: friendly yoni ko 3 gun, unfriendly ko 1 gun. Kuch schools same animal ke male/female bhed se bhi score thoda badal dete hain. Astrojanta in beech ke farq ko 2 par hi rakhta hai, kyunki classical lists yahan ek jaisi nahi hain. Isliye do calculators par Yoni kabhi-kabhi 1–2 gun ka farq dikha sakti hai, jabki enemy jodiyaan aur same-yoni wala 4 almost har jagah same hote hain. Poora process [kundli milan online free](/blog/kundli-milan-online-free) guide mein hai.",
+      text: "Kai panchang aur software beech ki do aur categories bhi rakhte hain: friendly yoni ko 3 gun, unfriendly ko 1 gun. Kuch schools same animal ke male/female bhed se bhi score thoda badal dete hain. Astrojanta in beech ke farq ko 2 par hi rakhta hai, kyunki classical lists yahan ek jaisi nahi hain. Isliye do calculators par Yoni kabhi-kabhi 1–2 gun ka farq dikha sakti hai, jabki enemy jodiyaan aur same-yoni wala 4 almost har jagah same hote hain. Aath kootas ka poora nakaasha [kundli milan online free](/blog/kundli-milan-online-free) mein khola gaya hai.",
     },
 
     { type: "h2", text: "Enemy yoni (Yoni dosha): saat jodiyaan" },
@@ -6813,11 +6827,11 @@ const yoniKoota: Post = {
     { type: "h2", text: "Yoni 0 aaye to kya? Kitna matter karta hai?" },
     {
       type: "p",
-      text: "Yoni Ashtakoot ke halkay kootas mein se ek hai. 0 aane par total sirf 4 gun girta hai. [Nadi dosha](/blog/nadi-dosha) 8 gun kha jaata hai aur [Bhakoot dosha](/blog/bhakoot-dosha) 7 — dono milkar 15 gun, jo Varna, Vashya, Tara, Yoni aur Graha Maitri ke kul barabar hain. Isliye Yoni 0, lekin saaf Nadi, Bhakoot aur accha [Gana](/blog/gana-dosha), aksar us match se behtar padhta hai jisme Yoni 4 ho aur Nadi 0.",
+      text: "Yoni Ashtakoot ke halkay kootas mein se ek hai. 0 aane par total sirf 4 gun girta hai. [Nadi dosha](/blog/nadi-dosha) 8 gun kha jaati hai aur [Bhakoot dosha](/blog/bhakoot-dosha) 7 — milkar 15, yani Varna se lekar Graha Maitri tak ke paanch halka kootas ke barabar. Isliye Yoni 0, lekin saaf Nadi, Bhakoot aur accha [Gana](/blog/gana-dosha), aksar us match se behtar padhta hai jisme Yoni 4 ho aur Nadi 0.",
     },
     {
       type: "p",
-      text: "Agar report mein Yoni 0/4 hai, to is ek row ki wajah se rishta mat tod dein. Pehle [kitne gun milne chahiye](/blog/kitne-gun-milne-chahiye) ke hisaab se total aur bhaari koot dekhein — paramparik roop se 18 mein se 36 minimum maana jaata hai, lekin rows ka shape total se zyaada zaroori hai. [Manglik dosha](/blog/manglik-dosha-meaning) 36 gun ke bahar hai; usay alag se [Manglik tool](/manglik) par check karein.",
+      text: "Agar report mein Yoni 0/4 hai, to is ek row ki wajah se rishta mat tod dein. Pehle [kitne gun milne chahiye](/blog/kitne-gun-milne-chahiye) padh kar total aur bhaari koot samajh lein. Parampara 18/36 ko floor maanti hai, par asal kahani rows ke shape mein hoti hai, sirf number mein nahi. [Manglik dosha](/blog/manglik-dosha-meaning) Ashtakoot ke 36 gun mein aata hi nahi; uska [alag check](/manglik) chalaana padta hai.",
     },
     {
       type: "p",
@@ -6827,19 +6841,19 @@ const yoniKoota: Post = {
     { type: "h2", text: "Yoni aur baaki saat koot" },
     {
       type: "p",
-      text: "Yoni, Tara, Gana aur Nadi charon janm nakshatra se nikalte hain — 21 gun. Varna, Vashya, Graha Maitri aur Bhakoot Chandra rashi se nikalte hain — 15 gun. Isliye birth time itni galat ho ki nakshatra badal jaaye, to Yoni ke saath Gana aur Nadi bhi ek saath badal sakte hain, jabki Bhakoot aur [Varna](/blog/varna-koota-meaning) waise ke waise reh sakte hain.",
+      text: "Yoni ke saath Tara, Gana aur Nadi — yeh chaar nakshatra se nikalte hain aur milakar 21 gun hain. Baaki Varna, Vashya, Graha Maitri aur Bhakoot Moon sign se aate hain — milakar 15 gun. Isliye birth time itni galat ho ki nakshatra badal jaaye, to Yoni ke saath Gana aur Nadi bhi ek saath badal sakte hain, jabki Bhakoot aur [Varna](/blog/varna-koota-meaning) waise ke waise reh sakte hain.",
     },
     {
       type: "p",
       text: "South India mein kai parivaar das-porutham (jataka / jathaka porutham) use karte hain; wahan bhi Yoni porutham hota hai, lekin scoring Ashtakoot ke 4 gun jaisi nahi hoti. Dono paddhatiyon ka maqsad ek hai — do log kitna comfortably saath reh sakte hain — aur dono ko poori kundli ke saath padhna behtar hai, ek number ke saath nahi.",
     },
 
-    { type: "h2", text: "Yoni koota online kaise check karein (free)" },
+    { type: "h2", text: "Yoni score free mein kaise nikaalein" },
     {
       type: "ul",
       items: [
-        "Dono ki janam tarikh, samay aur jagah collect karein. India mein birth certificate ka IST time use karein.",
-        "Free [kundli matching](/matching) tool mein details daalein. Report mein Yoni ka score 4 mein se dikhega, saath mein baaki saat koot aur 36 ka total.",
+        "Dono ki janam tithi, samay aur shehar ikattha kar lein. India mein birth certificate ka IST time use karein.",
+        "[Kundli matching](/matching) tool mein woh details daal dein. Report mein Yoni ka score 4 mein se dikhega, saath mein baaki saat koot aur 36 ka total.",
         "Nakshatra confirm karne ke liye [Moon sign calculator](/moon-sign) ya [Janam Kundli](/kundli) kholen, phir upar wali 14 yoni table se symbol dekh lein.",
         "Total ka matlab [kitne gun milne chahiye](/blog/kitne-gun-milne-chahiye) mein hai; Nadi aur Bhakoot ke parihar unki alag guides mein hain.",
         'Koi row samajh na aaye to [AI astrologer](/ai-astrologer) se Hindi, Hinglish ya English mein poochhein, jaise: "Hamara Yoni 0 hai, baaki gun kaise hain?" Ise explanation samjhein, faisla nahi.',
@@ -6849,7 +6863,7 @@ const yoniKoota: Post = {
     { type: "h2", text: "Disclaimer" },
     {
       type: "p",
-      text: "Yoni koota ek paramparik Ashtakoot check hai; 4 gun ka score sirf janm nakshatra par aadharit hai aur kisi rishte ka akela faisla nahi hona chahiye. Alag panchang friendly/unfriendly bands mein 1–2 gun ka farq de sakte hain, lekin 14 yoni grouping aur saat enemy jodiyaan generally stable hain. Hum koi pooja, ratna ya upay nahi bechte — faisla dono parivaar milkar, poora chart dekhkar karein. Calculation ka tareeka hamari [methodology page](/about-methodology) par hai.",
+      text: "Yoni koota ek paramparik Ashtakoot check hai; 4 gun ka score sirf janm nakshatra par aadharit hai aur kisi rishte ka akela faisla nahi hona chahiye. Alag panchang friendly/unfriendly bands mein 1–2 gun ka farq de sakte hain, lekin 14 yoni grouping aur saat enemy jodiyaan generally stable hain. Yahan koi pooja, ratna ya upay nahi becha jaata. Faisla dono parivaar milkar, poora chart dekhkar hi karein. Engine kaise ginta hai, woh [methodology page](/about-methodology) par khula likha hai.",
     },
   ],
   faqs: [
@@ -6867,7 +6881,7 @@ const yoniKoota: Post = {
     },
     {
       q: "Yoni 0 aaye to kya rishta nahi banana chahiye?",
-      a: "Nahi, akela Yoni 0 rishta todne ka kaaran nahi hai. Isse total sirf 4 gun girta hai. Pehle Nadi, Bhakoot, Gana, poora 36-gun score, Manglik status aur dono ki alag kundli dekhein.",
+      a: "Nahi, akela Yoni 0 rishta todne ka kaaran nahi hai. Isse total sirf 4 gun girta hai. Yoni ke baad Nadi, Bhakoot, Gana, poora 36-gun total, Manglik status aur dono ki alag kundli dekhein — wahi rows zyada wazan rakhti hain.",
     },
     {
       q: "Yoni dosha kya hota hai?",
@@ -6883,7 +6897,7 @@ const yoniKoota: Post = {
     },
     {
       q: "Yoni dosha ka parihar kya hai?",
-      a: "Koi paid puja, ratna ya special ritual zaroori nahi. Pehle bhaari koot aur total dekhein. Agar parivaar chahe to simple shanti path, ghar ki pooja ya daan traditional options hain. Faisla dono parivaar ka hai.",
+      a: "Koi paid puja, ratna ya special ritual zaroori nahi. Pehle bhaari koot aur 36-gun total padhein. Jo ghar chahein, woh simple shanti path, ghar ki pooja ya daan rakh sakte hain — yeh traditional options hain, zaroori nahi. Aakhri faisla dono gharon ka hi rehta hai.",
     },
   ],
 };
@@ -6896,9 +6910,9 @@ const taraKoota: Post = {
     "Tara koota kya hai kundli milan mein? 9 tara, vadhu-var counting method, 3-1.5-0 gun kaise milte hain, kam score ka matlab, aur free kundli milan tool.",
   keyword: "tara koota",
   published: "2026-11-27",
-  updated: "2026-11-27",
+  updated: "2026-12-18",
   intro:
-    "Report mein 'Tara: 1.5/3' ya kam gun dikhe to ghar mein aksar yahi sawal uthta hai — kya yeh tara ashubh hai, rishta theek nahi rahega? Tara koota Ashtakoot gun milan ka teesra koot hai, 36 mein se 3 gun ka, aur yeh dono ki janm nakshatra ke beech ki ginti (Tara Bala) se nikalta hai. Yeh kisi ke swasthya ya kismat ka medical report nahi hai. Is guide mein 9 tara, vadhu se var aur var se vadhu tak counting method, 3, 1.5 aur 0 gun kaise bante hain, ek worked example, kam score ka matlab, aur jo baat parampara mein kam weight ki maani jaati hai — seedhe shabdon mein. Apna score dekhne ke liye dono ki details free [kundli matching](/matching) tool mein daal dein.",
+    "Report mein 'Tara: 1.5/3' ya kam gun dikhe to ghar mein aksar yahi sawal uthta hai — kya yeh tara ashubh hai, rishta theek nahi rahega? Tara koota Ashtakoot gun milan ka teesra koot hai, 36 mein se 3 gun ka, aur yeh dono ki janm nakshatra ke beech ki ginti (Tara Bala) se nikalta hai. Yeh kisi ke swasthya ya kismat ka medical report nahi hai. Is guide mein 9 tara, vadhu se var aur var se vadhu tak counting method, 3, 1.5 aur 0 gun kaise bante hain, ek worked example, kam score ka matlab, aur jo baat parampara mein kam weight ki maani jaati hai — seedhe shabdon mein. Tara ka number nikalne ke liye [kundli matching](/matching) par dono ki details daal do; result mein Tara alag se dikhta hai.",
   body: [
     { type: "h2", text: "Short answer: Tara koota kya hai?" },
     {
@@ -6908,15 +6922,15 @@ const taraKoota: Post = {
         "Vadhu ki nakshatra se var tak inclusive count karein (starting nakshatra bhi shamil), us number ko 9 se bhaag dein, jo shesh bache wahi tara hai. Phir yahi ginti var se vadhu tak. Shesh 0 ho to use 9 maana jaata hai — Ati-Mitra.",
         "9 tara hain: Janma, Sampat, Vipat, Kshema, Pratyari, Sadhaka, Vadha, Mitra aur Ati-Mitra. Vipat (3), Pratyari (5) aur Vadha (7) ashubh maani jaati hain; baaki shubh.",
         "Dono disha shubh = 3 gun; sirf ek shubh = 1.5; dono ashubh = 0. Standard inclusive count par dono disha ek saath ashubh nahi padti, isliye 0 aam taur par report par nahi aata.",
-        "Kam score akela rishta todne ka kaaran nahi hai. Pehle total, [Nadi](/blog/nadi-dosha), [Bhakoot](/blog/bhakoot-dosha) aur [Graha Maitri](/blog/graha-maitri) dekhein — Nadi aur Bhakoot akele 15 gun lete hain, Tara sirf 3.",
-        "Apna score turant [kundli matching](/matching) par dekh sakte hain. Nakshatra na pata ho to pehle [Moon sign calculator](/moon-sign) ya free [Janam Kundli](/kundli) use karein.",
+        "Tara kam aana akela rishta todne ka kaaran nahi banta. Pehle total, [Nadi](/blog/nadi-dosha), [Bhakoot](/blog/bhakoot-dosha) aur [Graha Maitri](/blog/graha-maitri) dekhein — Nadi aur Bhakoot akele 15 gun lete hain, Tara sirf 3.",
+        "Tara ki row [kundli matching](/matching) par turant dikh jaati hai. Nakshatra na pata ho to pehle [Moon sign calculator](/moon-sign) ya free [Janam Kundli](/kundli) use karein.",
       ],
     },
 
     { type: "h2", text: "Tara koota kya hota hai?" },
     {
       type: "p",
-      text: "Ashtakoota Guna Milan — North aur Central India mein shaadi ke liye use hone wali 36-gun paddhati — mein aath kootas compare kiye jaate hain, aur har ek sirf dono ki Chandra rashi aur janm nakshatra se nikalta hai. Poora process [kundli milan online free](/blog/kundli-milan-online-free) guide mein hai. Tara teesra koot hai aur 3 gun ka hai. Yeh [Varna](/blog/varna-koota-meaning) (1) aur [Vashya](/blog/vashya-koota) (2) ke baad aata hai, aur [Yoni](/blog/yoni-koota) (4), [Graha Maitri](/blog/graha-maitri) (5), [Gana](/blog/gana-dosha) (6), [Bhakoot](/blog/bhakoot-dosha) (7) aur [Nadi](/blog/nadi-dosha) (8) se halka hai.",
+      text: "36-gun Ashtakoot milan aath kootas ko ek saath naapta hai. Yeh North aur Central India ki sabse common paddhati hai, aur har koot dono ki Chandra rashi ya janm nakshatra se hi banta hai. Poori paddhati ka walkthrough [kundli milan online free](/blog/kundli-milan-online-free) guide mein milta hai. Tara teesra koot hai aur 3 gun ka hai. Yeh [Varna](/blog/varna-koota-meaning) (1) aur [Vashya](/blog/vashya-koota) (2) ke baad aata hai, aur [Yoni](/blog/yoni-koota) (4), [Graha Maitri](/blog/graha-maitri) (5), [Gana](/blog/gana-dosha) (6), [Bhakoot](/blog/bhakoot-dosha) (7) aur [Nadi](/blog/nadi-dosha) (8) se halka hai.",
     },
     {
       type: "p",
@@ -6924,7 +6938,7 @@ const taraKoota: Post = {
     },
     {
       type: "p",
-      text: "Tara poori nakshatra par lagti hai, Chandra rashi par nahi. Isliye do couples ki rashi same ho, phir bhi Tara score alag ho sakta hai. Birth time ki chhoti si galti tabhi score badlegi jab Chandrama kisi doosri nakshatra mein chala jaaye. Apni nakshatra [Moon sign and Nakshatra finder](/moon-sign) ya free [Janam Kundli](/kundli) se confirm kar lein.",
+      text: "Tara poori nakshatra par lagti hai, Chandra rashi par nahi. Isliye do couples ki rashi same ho, phir bhi Tara score alag ho sakta hai. Birth time ki chhoti si galti tabhi score badlegi jab Chandrama kisi doosri nakshatra mein chala jaaye. Birth star clear nahi hai to [Moon sign and Nakshatra finder](/moon-sign) ya [Janam Kundli](/kundli) se confirm kar lein.",
     },
 
     { type: "h2", text: "27 nakshatra: counting ke liye number" },
@@ -7032,7 +7046,7 @@ const taraKoota: Post = {
     { type: "h2", text: "Kam score ka matlab, aur kab yeh kam important maana jaata hai" },
     {
       type: "p",
-      text: "Tara Ashtakoot ke halkay kootas mein se ek hai. 1.5 aane par total sirf 1.5 gun girta hai; theoretical 0 par bhi sirf 3. [Nadi dosha](/blog/nadi-dosha) 8 gun kha jaata hai aur [Bhakoot dosha](/blog/bhakoot-dosha) 7 — dono milkar 15 gun, jo Varna, Vashya, Tara, [Yoni](/blog/yoni-koota) aur [Graha Maitri](/blog/graha-maitri) ke kul barabar hain. Isliye Tara 1.5, lekin saaf Nadi, Bhakoot aur accha [Gana](/blog/gana-dosha), aksar us match se behtar padhta hai jisme Tara 3 ho aur Nadi 0.",
+      text: "Tara Ashtakoot ke halkay kootas mein se ek hai. 1.5 aane par total sirf 1.5 gun girta hai; theoretical 0 par bhi sirf 3. [Nadi dosha](/blog/nadi-dosha) 8 aur [Bhakoot dosha](/blog/bhakoot-dosha) 7 gun le jaate hain. Dono milkar 15 — jo Varna, Vashya, Tara, [Yoni](/blog/yoni-koota) aur [Graha Maitri](/blog/graha-maitri) ke milakar ke barabar hai. Isliye Tara 1.5, lekin saaf Nadi, Bhakoot aur accha [Gana](/blog/gana-dosha), aksar us match se behtar padhta hai jisme Tara 3 ho aur Nadi 0.",
     },
     {
       type: "p",
@@ -7044,11 +7058,11 @@ const taraKoota: Post = {
     },
     {
       type: "p",
-      text: "Koi paid puja, ratna ya special ritual is score ko 3 nahi bana deta. Pehle bhaari koot aur 36-gun total dekhein. Agar parivaar chahe to simple shanti path, ghar ki pooja ya daan traditional options hain. Faisla dono parivaar ka hai.",
+      text: "Koi paid puja, ratna ya special ritual is score ko 3 nahi bana deta. Pehle Nadi-Bhakoot jaisi bhaari rows aur 36-gun total dekh lein. Kuch parivaar shanti path, ghar ki pooja ya daan rakhte hain; yeh unki marzi hai, koi paid package nahi. Faisla aakhir mein dono parivaar milkar lete hain.",
     },
     {
       type: "p",
-      text: "Yoni, Tara, Gana aur Nadi charon janm nakshatra se nikalte hain — 21 gun. Varna, Vashya, Graha Maitri aur Bhakoot Chandra rashi se nikalte hain — 15 gun. Isliye birth time itni galat ho ki nakshatra badal jaaye, to Tara ke saath Yoni, Gana aur Nadi bhi ek saath badal sakte hain. Time birth certificate se, Indian births ke liye IST mein, aur actual birth city se daalein — ghar ke shehar se nahi.",
+      text: "Tara, Yoni, Gana aur Nadi — chaaron birth star se chalte hain aur milakar 21 gun lete hain. Varna, Vashya, Graha Maitri aur Bhakoot Moon sign se chalte hain aur milakar 15 gun hain. Isliye birth time itni galat ho ki nakshatra badal jaaye, to Tara ke saath Yoni, Gana aur Nadi bhi ek saath badal sakte hain. Time birth certificate se, Indian births ke liye IST mein, aur actual birth city se daalein — ghar ke shehar se nahi.",
     },
   ],
   faqs: [
@@ -7074,7 +7088,7 @@ const taraKoota: Post = {
     },
     {
       q: "Tara 1.5 ya 0 aaye to kya rishta nahi banana chahiye?",
-      a: "Nahi, akela kam Tara score rishta todne ka kaaran nahi hai. 1.5 is koot mein common aur generally acceptable result hai, aur isse total sirf 1.5 gun girta hai. Pehle Nadi, Bhakoot, Gana, poora 36-gun score, Manglik status aur dono ki alag kundli dekhein.",
+      a: "Nahi, akela kam Tara score rishta todne ka kaaran nahi hai. 1.5 is koot mein common aur generally acceptable result hai, aur isse total sirf 1.5 gun girta hai. Tara chhod kar Nadi, Bhakoot, Gana, kul score, Manglik status aur dono ki alag charts pehle padhein.",
     },
     {
       q: "Tara koota mein 0 kab aata hai?",
@@ -7090,7 +7104,7 @@ const taraKoota: Post = {
     },
     {
       q: "Tara koota ka parihar kya hai?",
-      a: "Koi paid puja, ratna ya special ritual is score ko 3 nahi bana deta. Tara ke liye Nadi ya Bhakoot jaisi widely accepted classical cancellation list nahi hai; printed score raw hi rehta hai. Pehle bhaari koot aur total dekhein. Agar parivaar chahe to simple shanti path, ghar ki pooja ya daan traditional options hain.",
+      a: "Koi paid puja, ratna ya special ritual is score ko 3 nahi bana deta. Tara ke liye Nadi ya Bhakoot jaisi widely accepted classical cancellation list nahi hai; printed score raw hi rehta hai. Pehle Nadi-Bhakoot jaisi bhaari rows aur total dekh lein. Kuch ghar shanti path, ghar ki pooja ya daan rakhna pasand karte hain; yeh unki marzi hai.",
     },
   ],
 };
@@ -7103,9 +7117,9 @@ const grahaMaitri: Post = {
     "Graha Maitri kya hai? Rashi lord ki friend, neutral, enemy table, 5 gun kaise milte hain, kam score ka matlab aur parihar, plus free kundli milan tool.",
   keyword: "graha maitri",
   published: "2026-11-26",
-  updated: "2026-11-26",
+  updated: "2026-12-18",
   intro:
-    "Report mein 'Graha Maitri: 1/5' ya kam gun dikhe to ghar mein aksar yahi sawal uthta hai — kya soch-samajh mein yeh rishta nahi chalega? Graha Maitri Ashtakoot gun milan ka paanchva koot hai, 36 mein se 5 gun ka, aur yeh dono ki Chandra rashi ke swami (sign lords) ki natural friendship se nikalta hai. Yeh kisi ke character ka grade nahi hai. Is guide mein 12 rashi ke lords, saat grahon ki friend–neutral–enemy table, 0 se 5 gun kaise bante hain, examples, kam score ka matlab, aur jo parihar parampara mein bataye jaate hain — seedhe shabdon mein. Apna score dekhne ke liye dono ki details free [kundli matching](/matching) tool mein daal dein.",
+    "Report mein 'Graha Maitri: 1/5' ya kam gun dikhe to ghar mein aksar yahi sawal uthta hai — kya soch-samajh mein yeh rishta nahi chalega? Graha Maitri Ashtakoot gun milan ka paanchva koot hai, 36 mein se 5 gun ka, aur yeh dono ki Chandra rashi ke swami (sign lords) ki natural friendship se nikalta hai. Yeh kisi ke character ka grade nahi hai. Is guide mein 12 rashi ke lords, saat grahon ki friend–neutral–enemy table, 0 se 5 gun kaise bante hain, examples, kam score ka matlab, aur jo parihar parampara mein bataye jaate hain — seedhe shabdon mein. Lords ki friendship ka score [kundli matching](/matching) tool mein turant nikalta hai — dono ki birth details daalna kaafi hai.",
   body: [
     { type: "h2", text: "Short answer: Graha Maitri kya hai?" },
     {
@@ -7115,15 +7129,15 @@ const grahaMaitri: Post = {
         "Pehle 12 rashi ke lords dekhein, phir saat grahon ki friend, neutral aur enemy table. Isi se 0 se 5 gun bante hain — nakshatra is koot mein use nahi hoti.",
         "Standard Ashtakoot bands: same lord ya mutual friends = 5; ek mitra aur doosra neutral = 4; dono neutral = 3; mitra–shatru ya sama–shatru = 1; dono shatru = 0.",
         "Astrojanta ka calculator in bands ko 5, 4 aur 1 mein simplify karta hai. Farq neeche imaandaari se likha hai, taaki do websites ka score alag dikhe to ghabrahat na ho.",
-        "Kam score akela rishta todne ka kaaran nahi hai. Pehle total, [Nadi](/blog/nadi-dosha), [Bhakoot](/blog/bhakoot-dosha) aur [Yoni koota](/blog/yoni-koota) dekhein — Nadi aur Bhakoot akele 15 gun lete hain, Graha Maitri 5.",
-        "Apna score turant [kundli matching](/matching) par dekh sakte hain. Rashi na pata ho to pehle [Moon sign calculator](/moon-sign) use karein.",
+        "Ek halka koot kam aane se rishta nahi tut-ta. Pehle total, [Nadi](/blog/nadi-dosha), [Bhakoot](/blog/bhakoot-dosha) aur [Yoni koota](/blog/yoni-koota) dekhein — Nadi aur Bhakoot akele 15 gun lete hain, Graha Maitri 5.",
+        "Graha Maitri ka number [kundli matching](/matching) par ek click mein milta hai. Moon sign clear nahi hai to [Moon sign calculator](/moon-sign) se nikaal lein.",
       ],
     },
 
     { type: "h2", text: "Graha Maitri kya hota hai?" },
     {
       type: "p",
-      text: "Ashtakoota Guna Milan — North aur Central India mein shaadi ke liye use hone wali 36-gun paddhati — mein aath kootas compare kiye jaate hain, aur har ek sirf dono ki Chandra rashi aur janm nakshatra se nikalta hai. Poora process [kundli milan online free](/blog/kundli-milan-online-free) guide mein hai. Graha Maitri paanchva koot hai aur 5 gun ka hai. Yeh [Yoni](/blog/yoni-koota) (4) ke baad aata hai, aur [Gana](/blog/gana-dosha) (6), [Bhakoot](/blog/bhakoot-dosha) (7) aur [Nadi](/blog/nadi-dosha) (8) se halka hai.",
+      text: "Jab North aur Central India mein rishta milta hai, to pehla formal step aksar Ashtakoota hota hai: aath kootas, kul 36 gun, aur har koot sirf Moon sign aur nakshatra se. Baaki saat kootas ka short map [kundli milan online free](/blog/kundli-milan-online-free) mein hai. Graha Maitri paanchva koot hai aur 5 gun ka hai. Yeh [Yoni](/blog/yoni-koota) (4) ke baad aata hai, aur [Gana](/blog/gana-dosha) (6), [Bhakoot](/blog/bhakoot-dosha) (7) aur [Nadi](/blog/nadi-dosha) (8) se halka hai.",
     },
     {
       type: "p",
@@ -7131,7 +7145,7 @@ const grahaMaitri: Post = {
     },
     {
       type: "p",
-      text: "Graha Maitri poori Chandra rashi par lagti hai, nakshatra par nahi. Birth time ki chhoti si galti tabhi score badlegi jab Chandrama kisi doosri rashi mein chala jaaye — yeh rashi sandhi (sign change) ke aas-paas hota hai, kyunki Chandrama lagbhag dhai din mein rashi badalta hai. Apni rashi [Moon sign and Nakshatra finder](/moon-sign) ya free [Janam Kundli](/kundli) se confirm kar lein.",
+      text: "Graha Maitri poori Chandra rashi par lagti hai, nakshatra par nahi. Birth time ki chhoti si galti tabhi score badlegi jab Chandrama kisi doosri rashi mein chala jaaye — yeh rashi sandhi (sign change) ke aas-paas hota hai, kyunki Chandrama lagbhag dhai din mein rashi badalta hai. Moon sign confirm karne ke liye [Moon sign and Nakshatra finder](/moon-sign) ya free [Janam Kundli](/kundli) kaafi hai.",
     },
 
     { type: "h2", text: "12 rashi aur unke swami (lords)" },
@@ -7248,7 +7262,7 @@ const grahaMaitri: Post = {
     },
     {
       type: "p",
-      text: "Agar report mein Graha Maitri 1/5 hai, to is ek row ki wajah se rishta mat tod dein. Pehle [kitne gun milne chahiye](/blog/kitne-gun-milne-chahiye) ke hisaab se total aur bhaari koot dekhein — paramparik roop se 18 mein se 36 minimum maana jaata hai, lekin rows ka shape total se zyaada zaroori hai. [Manglik dosha](/blog/manglik-dosha-meaning) 36 gun ke bahar hai; usay alag se [Manglik tool](/manglik) par check karein.",
+      text: "Agar report mein Graha Maitri 1/5 hai, to is ek row ki wajah se rishta mat tod dein. Total aur bhaari koot pehle dekhein — [kitne gun milne chahiye](/blog/kitne-gun-milne-chahiye) mein bands likhe hain. Classical floor 18/36 hai, lekin kaunsi row zero hai, woh total se zyada maayne rakhta hai. Manglik 36 gun ke bahar chalta hai — [Manglik dosha](/blog/manglik-dosha-meaning) padhein aur [Manglik tool](/manglik) par alag se check karein.",
     },
     {
       type: "p",
@@ -7274,14 +7288,14 @@ const grahaMaitri: Post = {
       text: "Ulta parihar zyaada clear hai, aur yahi families ke liye zyaada useful hai: jab Graha Maitri 5/5 ho — same lord ya mutual natural friends — to [Bhakoot dosha](/blog/bhakoot-dosha) aur [Gana dosha](/blog/gana-dosha) ke mukhya classical exceptions often apply hote hain, khaskar jab [Nadi](/blog/nadi-dosha) saaf ho. Tool un exceptions ko automatically apply nahi karta; raw score hi dikhata hai, aur reading astrologer ya parivaar par chhodta hai, kyunki schools inhe alag lagate hain. Detail unki alag guides mein hai.",
     },
 
-    { type: "h2", text: "Graha Maitri online kaise check karein (free)" },
+    { type: "h2", text: "Graha Maitri free matching mein kaise dekhein" },
     {
       type: "ul",
       items: [
-        "Dono ki janam tarikh, samay aur jagah collect karein. India mein birth certificate ka IST time use karein, khaskar agar Chandrama rashi ke ant ya shuruat ke kareeb ho.",
-        "Free [kundli matching](/matching) tool mein details daalein. Report mein Graha Maitri ka score 5 mein se dikhega, saath mein baaki saat koot aur 36 ka total.",
+        "Dono ke birth date, time aur place haath mein rakhein. Birth certificate ka IST time hi daalein, khaaskar jab Moon sign sandhi ke paas ho.",
+        "Phir [kundli matching](/matching) khol kar dono forms bhar dein. Report mein Graha Maitri ka score 5 mein se dikhega, saath mein baaki saat koot aur 36 ka total.",
         "Rashi confirm karne ke liye [Moon sign calculator](/moon-sign) ya [Janam Kundli](/kundli) kholen, phir upar wali rashi-lord aur friendship table se relation dekh lein.",
-        "Total ka matlab [kitne gun milne chahiye](/blog/kitne-gun-milne-chahiye) mein hai; Nadi, Bhakoot aur Yoni ke rules unki alag guides mein hain. Poora gun milan [kundli milan online free](/blog/kundli-milan-online-free) se shuru karein.",
+        "Total ka matlab [kitne gun milne chahiye](/blog/kitne-gun-milne-chahiye) mein hai; Nadi, Bhakoot aur Yoni ke rules unki alag guides mein hain. Baaki kootas ka overview [kundli milan online free](/blog/kundli-milan-online-free) se milta hai.",
         'Koi row samajh na aaye to [AI astrologer](/ai-astrologer) se Hindi, Hinglish ya English mein poochhein, jaise: "Hamara Graha Maitri 1 hai, Bhakoot ka parihar lagega kya?" Ise explanation samjhein, faisla nahi.',
       ],
     },
@@ -7289,7 +7303,7 @@ const grahaMaitri: Post = {
     { type: "h2", text: "Disclaimer" },
     {
       type: "p",
-      text: "Graha Maitri ek paramparik Ashtakoot check hai; 5 gun ka score sirf dono ki Chandra rashi ke lords ki natural friendship par aadharit hai aur kisi rishte ka akela faisla nahi hona chahiye. Alag panchang beech ke bands mein 1–3 gun ka farq de sakte hain, lekin 12 rashi-lords aur naisargika friend–neutral–enemy table generally stable hain. Hum koi pooja, ratna ya upay nahi bechte — faisla dono parivaar milkar, poora chart dekhkar karein. Calculation ka tareeka hamari [methodology page](/about-methodology) par hai.",
+      text: "Graha Maitri ek paramparik Ashtakoot check hai; 5 gun ka score sirf dono ki Chandra rashi ke lords ki natural friendship par aadharit hai aur kisi rishte ka akela faisla nahi hona chahiye. Alag panchang beech ke bands mein 1–3 gun ka farq de sakte hain, lekin 12 rashi-lords aur naisargika friend–neutral–enemy table generally stable hain. Astrojanta koi pooja, ratna ya upay nahi bechta. Aakhri baat dono parivaar ki hai, poori kundli dekhne ke baad. Numbers kaise nikalte hain, yeh [methodology](/about-methodology) mein step-by-step hai.",
     },
   ],
   faqs: [
@@ -7307,11 +7321,11 @@ const grahaMaitri: Post = {
     },
     {
       q: "Graha Maitri 1 ya 0 aaye to kya rishta nahi banana chahiye?",
-      a: "Nahi, akela kam Graha Maitri rishta todne ka kaaran nahi hai. Isse total zyaada se zyaada 5 gun girta hai. Pehle Nadi, Bhakoot, Gana, poora 36-gun score, Manglik status aur dono ki alag kundli dekhein.",
+      a: "Nahi, akela kam Graha Maitri rishta todne ka kaaran nahi hai. Isse total zyaada se zyaada 5 gun girta hai. Is ek row se pehle Nadi, Bhakoot, Gana, 36-gun total, Manglik status aur dono ki alag kundli khol kar dekhein.",
     },
     {
       q: "Same rashi lord ya mutual friends best hain kya?",
-      a: "Haan, is koot mein dono cases poore 5 gun dete hain, jo sabse accha Graha Maitri score hai. Isi condition par Bhakoot aur Gana ke mukhya classical parihar bhi aksar tikte hain. Phir bhi shaadi ka faisla is ek row par nahi hona chahiye.",
+      a: "Haan, is koot mein dono cases poore 5 gun dete hain, jo sabse accha Graha Maitri score hai. Isi condition par Bhakoot aur Gana ke mukhya classical parihar bhi aksar tikte hain. Phir bhi ek Graha Maitri number se shaadi ka faisla nahi hota.",
     },
     {
       q: "Do websites par Graha Maitri score alag kyun aata hai?",
@@ -7319,7 +7333,7 @@ const grahaMaitri: Post = {
     },
     {
       q: "Graha Maitri ka parihar kya hai?",
-      a: "Koi paid puja, ratna ya special ritual is score ko 5 nahi bana deta. Kuch schools compound (naisargika plus tatkalika) friendship ya Lagna-lord maitri ko compensating factor maante hain, lekin 36-gun total raw hi rehta hai. Pehle bhaari koot aur total dekhein. Agar parivaar chahe to simple shanti path, ghar ki pooja ya daan traditional options hain.",
+      a: "Koi paid puja, ratna ya special ritual is score ko 5 nahi bana deta. Kuch schools compound (naisargika plus tatkalika) friendship ya Lagna-lord maitri ko compensating factor maante hain, lekin 36-gun total raw hi rehta hai. Pehle bhaari koot aur kul score samajh lein. Parivaar chahe to shanti path, ghar ki pooja ya daan kar sakta hai — yeh unki parampara hai, is site ki sale nahi.",
     },
     {
       q: "Graha Maitri Bhakoot ya Gana dosha cancel karti hai kya?",
@@ -7671,9 +7685,9 @@ const vashyaKoota: Post = {
     "Vashya koota kya hai? 5 rashi types ki table, 2 gun kaise milte hain, 0 aaye to shaadi ke liye matlab, aur free kundli milan tool.",
   keyword: "vashya koota",
   published: "2026-11-29",
-  updated: "2026-11-29",
+  updated: "2026-12-18",
   intro:
-    "Report mein Vashya 0/2 ya 1 gun dikhe to ghar mein aksar yahi sawaal uthta hai — kya ek doosre par asar nahi padega, ya attraction kam hai? Vashya Ashtakoot gun milan ka doosra koot hai, 36 mein se sirf 2 gun ka, aur yeh dono ki Chandra rashi ke type se nikalta hai: Chatushpad, Manav, Jalchar, Vanchar ya Keet. Yeh kisi ke character ka grade nahi hai, aur yahan vashya ka matlab domination nahi, mutual attraction aur naturally kaun kitna adjust karta hai. Is guide mein 12 rashi ki type table, 0 se 2 gun kaise bante hain, examples, kam score ka matlab, aur jo baatein parampara mein batayi jaati hain — seedhe shabdon mein. Apna score dekhne ke liye dono ki details free [kundli matching](/matching) tool mein daal dein.",
+    "Report mein Vashya 0/2 ya 1 gun dikhe to ghar mein aksar yahi sawaal uthta hai — kya ek doosre par asar nahi padega, ya attraction kam hai? Vashya Ashtakoot gun milan ka doosra koot hai, 36 mein se sirf 2 gun ka, aur yeh dono ki Chandra rashi ke type se nikalta hai: Chatushpad, Manav, Jalchar, Vanchar ya Keet. Yeh kisi ke character ka grade nahi hai, aur yahan vashya ka matlab domination nahi, mutual attraction aur naturally kaun kitna adjust karta hai. Is guide mein 12 rashi ki type table, 0 se 2 gun kaise bante hain, examples, kam score ka matlab, aur jo baatein parampara mein batayi jaati hain — seedhe shabdon mein. Apni Vashya row dekhni ho to [kundli matching](/matching) khol kar dono ki details daal dein; calculation free hai.",
   body: [
     { type: "h2", text: "Short answer: Vashya koota kya hai?" },
     {
@@ -7684,14 +7698,14 @@ const vashyaKoota: Post = {
         "Same type = 2 gun. Kuch alag-type jodiyaan 1 deti hain, baaki 0. Astrojanta ka [kundli matching](/matching) tool isi table ko use karta hai; rules neeche hain.",
         "Classical texts Dhanu aur Makar ko aadhi-aadhi rashi mein baantte hain. Tool inhe poori rashi maanta hai, isliye kuch jodiyaan doosri sites par 1 gun alag ho sakti hain — farq imaandaari se likha hai.",
         "Vashya 0 akela rishta todne ka kaaran nahi hai. Yeh sirf 2 gun ka koot hai. Pehle total, [Nadi](/blog/nadi-dosha) aur [Bhakoot](/blog/bhakoot-dosha) dekhein — woh akele 15 gun lete hain.",
-        "Apna score turant [kundli matching](/matching) par dekh sakte hain. Rashi na pata ho to pehle [Moon sign calculator](/moon-sign) use karein.",
+        "Vashya ka score [kundli matching](/matching) par seedha padha ja sakta hai. Chandra rashi yaad nahi to pehle [Moon sign calculator](/moon-sign) chala lein.",
       ],
     },
 
     { type: "h2", text: "Vashya koota kya hota hai?" },
     {
       type: "p",
-      text: "Ashtakoota Guna Milan — North aur Central India mein shaadi ke liye use hone wali 36-gun paddhati — mein aath kootas compare kiye jaate hain, aur har ek sirf dono ki Chandra rashi aur janm nakshatra se nikalta hai. Poora process [kundli milan online free](/blog/kundli-milan-online-free) guide mein hai. Vashya doosra koot hai aur 2 gun ka hai. Yeh [Varna](/blog/varna-koota-meaning) (1) ke baad aata hai, aur [Tara](/blog/tara-koota) (3), [Yoni](/blog/yoni-koota) (4), [Graha Maitri](/blog/graha-maitri) (5), [Gana](/blog/gana-dosha) (6), [Bhakoot](/blog/bhakoot-dosha) (7) aur [Nadi](/blog/nadi-dosha) (8) se halka hai.",
+      text: "Ashtakoota Guna Milan North aur Central India ki 36-gun matching paddhati hai. Usme aath alag kootas hain, aur har ek sirf dono ki Chandra rashi aur janm nakshatra se nikalta hai — birth time Lagna ke liye chahiye, is koot ke liye nahi. Poori Ashtakoot series ka overview [kundli milan online free](/blog/kundli-milan-online-free) se shuru hota hai. Vashya doosra koot hai aur 2 gun ka hai. Yeh [Varna](/blog/varna-koota-meaning) (1) ke baad aata hai, aur [Tara](/blog/tara-koota) (3), [Yoni](/blog/yoni-koota) (4), [Graha Maitri](/blog/graha-maitri) (5), [Gana](/blog/gana-dosha) (6), [Bhakoot](/blog/bhakoot-dosha) (7) aur [Nadi](/blog/nadi-dosha) (8) se halka hai.",
     },
     {
       type: "p",
@@ -7699,7 +7713,7 @@ const vashyaKoota: Post = {
     },
     {
       type: "p",
-      text: "Vashya poori Chandra rashi par lagti hai, nakshatra par nahi. Birth time ki chhoti si galti tabhi score badlegi jab Chandrama kisi doosri rashi mein chala jaaye — yeh rashi sandhi ke aas-paas hota hai, kyunki Chandrama lagbhag dhai din mein rashi badalta hai. Apni rashi [Moon sign and Nakshatra finder](/moon-sign) ya free [Janam Kundli](/kundli) se confirm kar lein.",
+      text: "Vashya poori Chandra rashi par lagti hai, nakshatra par nahi. Birth time ki chhoti si galti tabhi score badlegi jab Chandrama kisi doosri rashi mein chala jaaye — yeh rashi sandhi ke aas-paas hota hai, kyunki Chandrama lagbhag dhai din mein rashi badalta hai. Apni Chandra rashi [Moon sign and Nakshatra finder](/moon-sign) ya [Janam Kundli](/kundli) se milwa lein.",
     },
 
     { type: "h2", text: "12 rashi ke 5 Vashya types" },
@@ -7822,11 +7836,11 @@ const vashyaKoota: Post = {
     { type: "h2", text: "Vashya 0 aaye to kya? Kitna matter karta hai?" },
     {
       type: "p",
-      text: "Vashya Ashtakoot ke halkay kootas mein se hai. 0 aane par total sirf 2 gun girta hai. [Nadi dosha](/blog/nadi-dosha) 8 gun kha jaata hai aur [Bhakoot dosha](/blog/bhakoot-dosha) 7 — dono milkar 15 gun, jo [Varna](/blog/varna-koota-meaning), Vashya, [Tara](/blog/tara-koota), [Yoni](/blog/yoni-koota) aur [Graha Maitri](/blog/graha-maitri) ke kul barabar hain. Isliye Vashya 0, lekin saaf Nadi, Bhakoot aur accha [Gana](/blog/gana-dosha), aksar us match se behtar padhta hai jisme Vashya 2 ho aur Nadi 0.",
+      text: "Vashya Ashtakoot ke halkay kootas mein se hai. 0 aane par total sirf 2 gun girta hai. [Nadi dosha](/blog/nadi-dosha) 8 gun aur [Bhakoot dosha](/blog/bhakoot-dosha) 7 gun khaate hain. Yeh 15 gun [Varna](/blog/varna-koota-meaning) + Vashya + [Tara](/blog/tara-koota) + [Yoni](/blog/yoni-koota) + [Graha Maitri](/blog/graha-maitri) ke milakar ke barabar baithe hain. Isliye Vashya 0, lekin saaf Nadi, Bhakoot aur accha [Gana](/blog/gana-dosha), aksar us match se behtar padhta hai jisme Vashya 2 ho aur Nadi 0.",
     },
     {
       type: "p",
-      text: 'Is koot ka koi widely used named "Vashya dosha" nahi hai jaise Nadi ya Bhakoot ka hota hai, aur na hi koi standard rule 0 ko cancel karke 2 bana deta hai. Report mein 0/2 dikhe to is ek row ki wajah se rishta mat tod dein. Pehle [kitne gun milne chahiye](/blog/kitne-gun-milne-chahiye) ke hisaab se total aur bhaari koot dekhein — paramparik roop se 18 mein se 36 minimum maana jaata hai, lekin rows ka shape total se zyaada zaroori hai. [Manglik dosha](/blog/manglik-dosha-meaning) 36 gun ke bahar hai; usay alag se [Manglik tool](/manglik) par check karein.',
+      text: 'Is koot ka koi widely used named "Vashya dosha" nahi hai jaise Nadi ya Bhakoot ka hota hai, aur na hi koi standard rule 0 ko cancel karke 2 bana deta hai. Report mein 0/2 dikhe to is ek row ki wajah se rishta mat tod dein. Pehle total aur bhaari koot [kitne gun milne chahiye](/blog/kitne-gun-milne-chahiye) ke hisaab se padhein. 18/36 floor paramparik hai, par kaunsi row zero hai uska wazan total se zyada hota hai. Manglik Ashtakoot ka hissa nahi hai. [Manglik dosha](/blog/manglik-dosha-meaning) alag topic hai, aur check [Manglik tool](/manglik) par alag se hota hai.',
     },
     {
       type: "p",
@@ -7839,14 +7853,14 @@ const vashyaKoota: Post = {
       text: "Tamil Nadu, Kerala, Karnataka aur Andhra Pradesh mein horoscope matching aksar Dasha Porutham se hoti hai — das milaan, jinmein Vasya (ya Vashya) ek porutham hai. Idea milta-julta hai: mutual amenability. Lekin rules Ashtakoot Vashya se identical nahi hote; porutham aksar nakshatra ya rashi-adhipati ke saath alag list use karta hai, aur wahan Rajju jaise checks ko khas weight milta hai. Ashtakoot ka 2-gun Vashya score South Indian report ka Vasya tick nahi hai. Dono systems ko ek doosre ke number se na milaayein; apne parivaar ki paddhati ke hisaab se padhein.",
     },
 
-    { type: "h2", text: "Vashya koota online kaise check karein (free)" },
+    { type: "h2", text: "Vashya type free matching mein kaise dekhein" },
     {
       type: "ul",
       items: [
-        "Dono ki janam tarikh, samay aur jagah collect karein. India mein birth certificate ka IST time use karein, khaskar agar Chandrama rashi ke ant ya shuruat ke kareeb ho.",
-        "Free [kundli matching](/matching) tool mein details daalein. Report mein Vashya ka score 2 mein se dikhega, saath mein baaki saat koot aur 36 ka total.",
+        "Dono ki birth details — date, time, place — pehle ikatthi kar lein. India mein birth certificate ka IST time use karein — khaaskar jab Chandrama rashi ke kinare ke kareeb ho.",
+        "Uske baad [kundli matching](/matching) mein details enter karein. Report mein Vashya ka score 2 mein se dikhega, saath mein baaki saat koot aur 36 ka total.",
         "Rashi confirm karne ke liye [Moon sign calculator](/moon-sign) ya [Janam Kundli](/kundli) kholen, phir upar wali type table se jodi mila lein.",
-        "Total ka matlab [kitne gun milne chahiye](/blog/kitne-gun-milne-chahiye) mein hai; Varna, Tara, Yoni, Graha Maitri, Nadi aur Bhakoot ke rules unki alag guides mein hain. Poora gun milan [kundli milan online free](/blog/kundli-milan-online-free) se shuru karein.",
+        "Total ka matlab [kitne gun milne chahiye](/blog/kitne-gun-milne-chahiye) mein hai; Varna, Tara, Yoni, Graha Maitri, Nadi aur Bhakoot ke rules unki alag guides mein hain. Poora gun milan [kundli milan online free](/blog/kundli-milan-online-free) se samajhna shuru karein.",
         'Koi row samajh na aaye to [AI astrologer](/ai-astrologer) se Hindi, Hinglish ya English mein poochhein, jaise: "Hamara Vashya 0/2 hai, kya isse dikkat hogi?" Ise explanation samjhein, faisla nahi.',
       ],
     },
@@ -7854,7 +7868,7 @@ const vashyaKoota: Post = {
     { type: "h2", text: "Disclaimer" },
     {
       type: "p",
-      text: "Vashya ek paramparik Ashtakoot check hai; 2 gun ka score sirf dono ki Chandra rashi ke types par aadharit hai aur kisi rishte ka akela faisla nahi hona chahiye. Alag panchang half-sign splits ya thodi alag matrix ki wajah se is koot par 1–2 gun ka farq de sakte hain. Hum koi pooja, ratna ya upay nahi bechte — faisla dono parivaar milkar, poora chart dekhkar karein. Calculation ka tareeka hamari [methodology page](/about-methodology) par hai.",
+      text: "Vashya ek paramparik Ashtakoot check hai; 2 gun ka score sirf dono ki Chandra rashi ke types par aadharit hai aur kisi rishte ka akela faisla nahi hona chahiye. Alag panchang half-sign splits ya thodi alag matrix ki wajah se is koot par 1–2 gun ka farq de sakte hain. Is site par koi pooja, ratna ya upay nahi bechte. Faisla dono ghar milkar, charts dekhkar lein. Matching engine ka logic [methodology page](/about-methodology) par documented hai.",
     },
   ],
   faqs: [
@@ -7872,11 +7886,11 @@ const vashyaKoota: Post = {
     },
     {
       q: "Vashya 0 aaye to kya rishta nahi banana chahiye?",
-      a: "Nahi, akela Vashya 0 rishta todne ka kaaran nahi hai. Isse total zyaada se zyaada 2 gun girta hai, aur iska koi serious named dosha nahi maana jaata. Pehle Nadi, Bhakoot, Gana, poora 36-gun score, Manglik status aur dono ki alag kundli dekhein.",
+      a: "Nahi, akela Vashya 0 rishta todne ka kaaran nahi hai. Isse total zyaada se zyaada 2 gun girta hai, aur iska koi serious named dosha nahi maana jaata. Vashya se pehle Nadi, Bhakoot, Gana, poora score, Manglik status aur dono ki alag charts padh lena zyada kaam ka hai.",
     },
     {
       q: "Same Vashya type best hai kya?",
-      a: "Is koot mein same type poore 2 gun deta hai, jo sabse accha Vashya score hai. Phir bhi shaadi ka faisla is ek row par nahi hona chahiye. 1 gun bhi is halkay koot mein acceptable padhta hai jab bhaari koot saaf hon.",
+      a: "Is koot mein same type poore 2 gun deta hai, jo sabse accha Vashya score hai. Phir bhi shaadi ka faisla sirf Vashya ki ek row par mat rakhein. 1 gun bhi is halkay koot mein acceptable padhta hai jab bhaari koot saaf hon.",
     },
     {
       q: "Dhanu ya Makar par do sites ka Vashya score kyun alag hota hai?",
@@ -7901,9 +7915,9 @@ const gunMilanByDateOfBirth: Post = {
     "Gun milan by date of birth kaise karein? Time aur place kyun zaroori, samay na pata ho to kya, 8 koot/36 gun, score ka matlab, Nadi-Bhakoot. Free tool.",
   keyword: "gun milan by date of birth",
   published: "2026-11-30",
-  updated: "2026-12-02",
+  updated: "2026-12-18",
   intro:
-    "Rishta aaya hai, dono ki janam tarikh haath mein hai, aur ghar ka pehla sawaal aksar yahi hota hai: date of birth se gun milan kaise karein? Seedha jawab — dono ki janam tithi, janam sthan, aur jitna ho sake janam samay se Chandra rashi aur nakshatra nikalte hain, phir unhi se 8 koot ke 36 gun ka Ashtakoot milan hota hai. Yeh [naam se gun milan](/blog/naam-se-gun-milan) se isliye alag hai kyunki yahan rashi-nakshatra naam ke akshar se andaze nahi kiye jaate, janam ke pal ki Chandrama ki sthiti se calculate hote hain. Is guide mein step-by-step hai ki time aur place kyun maayne rakhte hain, samay na pata ho to kya karein, 36 gun kaise bante hain, score ka matlab kya hai, aur Nadi ya Bhakoot dosha dikhe to kya dekhna chahiye. Jab details taiyar hon, [free kundli matching](/matching) tool mein dono ke janam vivaran daal dein.",
+    "Yeh page ek practical checklist hai: date of birth, time aur place se gun milan kaise karein — details kaise ikatthi karein, time na pata ho to kya, aur [matching](/matching) tool mein kya daalein. Har koot ka matlab yahan nahi dohraya gaya; woh [kundli milan kaise karein](/blog/kundli-milan-online-free) mein hai. Naam se milan [naam se gun milan](/blog/naam-se-gun-milan) mein hai, aur Gujarati janmakshar [janmakshar matching](/blog/janmakshar-matching) mein.",
   body: [
     { type: "h2", text: "Short answer: date of birth se gun milan kaise hota hai?" },
     {
@@ -8030,6 +8044,7 @@ const gunMilanByDateOfBirth: Post = {
       text: "Nadi aur Bhakoot milkar 15 gun hain — baaki paanch chhote koot (Varna, [Vashya](/blog/vashya-koota), [Tara](/blog/tara-koota), [Yoni](/blog/yoni-koota), [Graha Maitri](/blog/graha-maitri)) ke kul barabar. Isliye sirf total dekhna kaafi nahi. Har koot ki tables aur scoring [Varna](/blog/varna-koota-meaning), [Gana](/blog/gana-dosha), [Bhakoot](/blog/bhakoot-dosha) aur [Nadi](/blog/nadi-dosha) guides mein hai; poora overview [kundli milan guide](/blog/kundli-milan-online-free) mein hai.",
     },
 
+    { type: "example", example: "gunMilan", heading: "Do asli matches: Astrojanta matching ka output" },
     { type: "h2", text: "Score ka matlab: 18, 25, aur rows jo total chhupa dete hain" },
     {
       type: "p",
@@ -8139,25 +8154,25 @@ const january2027ShaadiMuhurat: Post = {
     "January 2027 mein shaadi ki 8 shubh tarikh (15–31 Jan): har din ka muhurat time, nakshatra, tithi. 1–14 Jan kyun band, 24 Jan ka sach, date kaise chunein.",
   keyword: "january 2027 shaadi muhurat",
   published: "2026-12-01",
-  updated: "2026-12-01",
+  updated: "2026-12-18",
   intro:
     "Rishta pakka ho gaya hai aur ghar mein sawaal hai: January 2027 mein shaadi ki shubh tarikh kaunsi hai? Seedha jawab — January mein shaadi ka season 15 tarikh ko khulta hai, aur 15 se 31 January ke beech 8 tarikh aisi hain jin par do alag panchang, Drik Panchang (New Delhi) aur GaneshaSpeaks, dono sehmat hain. Is guide mein har tarikh ka muhurat time, nakshatra aur tithi ek table mein hai, saath mein yeh bhi ki 1 se 14 January band kyun hai, beech ki tarikh kyun chhooti, 24 January sirf ek panchang par kyun hai, aur 8 mein se apne parivaar ke liye sahi date kaise chunein. Poore saal ki list hamare [Vivah Muhurat 2027](/blog/vivah-muhurat-2027) page par hai.",
   body: [
     {
       type: "h2",
-      text: "Short answer: January 2027 mein shaadi ki kitni shubh tarikh hain?",
+      text: "Seedha jawab: January 2027 mein kitni tarikh milti hain?",
     },
     {
       type: "p",
-      text: "January 2027 mein shaadi ki 8 shubh tarikh hain jin par Drik Panchang (New Delhi) aur GaneshaSpeaks dono sehmat hain: 15, 18, 19, 20, 26, 27, 30 aur 31 January. 1 se 14 January Kharmas ki wajah se band hai. 24 January sirf Drik Panchang par hai. Final time apne pandit se zaroor confirm karein.",
+      text: "Aath — 15, 18, 19, 20, 26, 27, 30 aur 31 January. Yeh woh din hain jo Drik Panchang (New Delhi) aur GaneshaSpeaks, dono ki list mein aate hain. Mahine ka pehla pakhwaada poora khaali jaata hai, kyunki Kharmas 14 January tak chalta hai. Ek nauvi date, 24 January, sirf Drik par milti hai, isliye woh main table se bahar rakhi gayi hai. Clock time har haal mein apne purohit se milwa lein.",
     },
     {
       type: "h2",
-      text: "January 2027 vivah muhurat: poori table (New Delhi, IST)",
+      text: "Saal ki pehli aath tarikh: poori table (New Delhi, IST)",
     },
     {
       type: "p",
-      text: "Neeche har tarikh ek panchang din hai. Muhurat window, nakshatra aur tithi Drik Panchang ke New Delhi figures hain, jo 1 December 2026 ko live page se dobara check kiye gaye. Aakhri column mein GaneshaSpeaks ka time hai, taaki aap dekh sakein ki dono list kitni paas hain. Tarikh aur nakshatra dono par same hain; clock time mein kuch minute ka farak hai.",
+      text: "Har row ek panchang din hai. Window, nakshatra aur tithi Drik Panchang ke New Delhi aankde hain, 1 December 2026 ko live page se dobara milaaye gaye. Saath wala column GaneshaSpeaks ka time rakhta hai — isliye nahi ki aap do mein se chunein, balki isliye ki aap khud dekh lein dono kitne paas hain. Tarikh aur nakshatra par dono poori tarah sehmat hain; sirf ghadi ke kuch minute idhar-udhar hain.",
     },
     {
       type: "table",
@@ -8189,15 +8204,15 @@ const january2027ShaadiMuhurat: Post = {
     },
     {
       type: "p",
-      text: "Bracket wali tarikh ka matlab: panchang ka din sooryoday se agle sooryoday tak chalta hai. Isliye 30 January ka muhurat clock par 31 January ki subah 03:55 AM se 07:10 AM tak hai, par panchang mein woh 30 January ke khaate mein likha jaata hai. Card chhapwaate waqt aur hall book karte waqt yeh farak saaf rakhein, warna parivaar galat raat ko taiyaar ho sakta hai.",
+      text: "Bracket mein likhi tarikh ko aise padhein: panchang ka din ek sooryoday se agle sooryoday tak ginnaa jaata hai, ghadi ki aadhi raat se nahi. 30 January ka muhurat isi wajah se ghadi par 31 January ki subah 03:55 AM se 07:10 AM tak baithta hai, jabki panchang use 30 January ki hi listing maanta hai. Nyota chhapwaane se pehle ghar mein yeh baat ek baar zubaani saaf kar lein, warna aadha parivaar ek raat pehle sajkar baith jaata hai.",
     },
     {
       type: "h2",
-      text: "Har tarikh ko practically kaise padhein",
+      text: "Aath windows: kis din kaunsa programme baithta hai",
     },
     {
       type: "p",
-      text: "Sirf tarikh dekhkar booking mat kijiye. Window kitni lambi hai aur din ka kaunsa hissa hai, yeh dekhna utna hi zaroori hai, kyunki pheron aur kanyadaan ke liye pandit ko poora samay chahiye. Neeche har din ki window ki lambai Drik ke time se nikaali gayi hai:",
+      text: "Tarikh chun lena aadha kaam hai. Asli sawaal yeh hai ki us din muhurat kitne ghante khula rehta hai aur din ke kis hisse mein padta hai, kyunki kanyadaan aur pheron ke liye purohit ko ek lamba, bina toote block chahiye hota hai. Neeche har din ki lambai Drik ke New Delhi time se ginni gayi hai:",
     },
     {
       type: "ul",
@@ -8285,47 +8300,59 @@ const january2027ShaadiMuhurat: Post = {
     },
     {
       type: "h2",
-      text: "8 mein se sahi tarikh kaise chunein",
+      text: "Aath tarikh ko shortlist tak kaise laayein",
     },
     {
       type: "p",
-      text: "Muhurat sirf yeh batata hai ki aasmaan kab anukool maana jaata hai. Yeh nahi batata ki ladka-ladki ka milan kaisa hai. Isliye zyaadatar parivaar yeh kram follow karte hain:",
+      text: "Panchang ek aam list hai — woh sirf itna kehta hai ki aakash kis din anukool maana gaya hai. Aapke rishte ke baare mein usme kuch nahi hota. Isliye ghar ka kaam teen parton mein chalta hai: pehle dono kundliyon ka milan, phir rasmon ke hisaab se window, aur sabse aakhir mein purohit ka faisla.",
     },
     {
       type: "ul",
       items: [
-        "Pehle kundli milan karein. Dono ki janam tarikh, samay aur jagah [free kundli matching](/matching) tool mein daalein aur 36 gun ke saath har koot dekhein. Step-by-step tarika [gun milan by date of birth](/blog/gun-milan-by-date-of-birth) mein hai, aur 8 koot ka matlab [kundli milan kaise karein](/blog/kundli-milan-online-free) mein.",
-        "Manglik alag se dekhein. Yeh 36 gun ka hissa nahi hai; dono ke liye alag check karein.",
-        "Rasmon ke hisaab se window chunein. Din ki shaadi ke liye 15, 20, 27 ya 31 January; raat ke pheron ke liye 26 ya 30 January; dono ke liye lambi window 19 January.",
-        "Bahut chhoti window (18 January) tabhi lein jab pandit ne pehle se plan bata diya ho.",
-        "Apne shehar ka time nikalwayein. Yeh time New Delhi ke hain; doosre shehar mein shuru aur khatam hone ka time badal sakta hai.",
-        "2-3 tarikh shortlist karke family pandit ke paas le jaayein. Woh dono kundli dekhkar lagna shuddhi karenge aur ek tarikh final karenge. Uske baad hi hall aur caterer book karein.",
+        "Milan se shuru karein. Dono ki janam tarikh, samay aur jagah [free kundli matching](/matching) mein daalkar aath kooton ka breakdown dekh lein — total se zyada kaam ki baat usi mein hoti hai. Poora tarika [gun milan by date of birth](/blog/gun-milan-by-date-of-birth) mein hai, aur har koot ka matlab [kundli milan kaise karein](/blog/kundli-milan-online-free) mein.",
+        "Manglik ko alag khaane mein rakhein. Woh aath kooton ka hissa hai hi nahi, isliye uska [apna check](/manglik) dono ke liye alag se karna hota hai.",
+        "Programme ke hisaab se window chunein. Dopahar ki shaadi chahiye to 15, 20, 27 ya 31 January; raat ya bhor ke phere hon to 26 ya 30 January; aur agar poora din khula chahiye to 19 January.",
+        "18 January ko sirf tab haath lagayein jab purohit pehle hi bata chuke hon ki saat minute ke andar kya hoga.",
+        "Delhi se bahar hain to apne shehar ke liye time alag nikalwayein — yahan ke aankde sirf New Delhi ke hain.",
+        "Do-teen tarikh chunkar purohit ke paas jaayein. Lagna shuddhi ke baad hi ek din final hota hai, aur advance uske baad diya jaata hai, pehle nahi.",
       ],
     },
     {
       type: "h2",
-      text: "Pehle milan, phir muhurat",
+      text: "Season khulte hi mehmaanon ka kohra wala sawaal",
     },
     {
       type: "p",
-      text: "Kai parivaar ulta kar dete hain: pehle hall book, phir kundli. Agar baad mein Nadi ya Bhakoot mein zero nikle, ya Manglik ki baat uthe, to booking aur rishta dono par dabaav aa jaata hai. Kundli milan sirf kuch minute ka kaam hai, isliye date pakki karne se pehle [kundli matching](/matching) kar lein. Score kam aaye to ghabraayein nahi; [kitne gun milne chahiye](/blog/kitne-gun-milne-chahiye) mein score ke bands aur parihar samjhaaye gaye hain.",
+      text: "January ki list ki ek aisi dikkat hai jo baaki mahinon mein nahi aati, aur uska panchang se koi lena-dena nahi: North India mein mahine ka yeh hissa sabse ghane kohre ka hota hai. Trains ghanton late hoti hain aur subah ki flights divert ho jaati hain. Jin dates ki window bhor mein hai — 30 January ki 03:55 AM wali, aur 26 January ki raat waali jo subah 07:12 par khatam hoti hai — unme mehmaanon ko ek poora din pehle bula lena zyada surakshit rehta hai. Yeh salaah jyotish ki nahi, safar ki hai, par shaadi usi par tikti hai.",
     },
     {
       type: "p",
-      text: "Gun milan ek paramparik filter hai, shaadi ki guarantee nahi. Muhurat bhi waisa hi hai: ek achha samay chunne ka tareeka, aage ki zindagi ka faisla nahi. Dono ko apni jagah par rakhein aur aakhri baat pandit aur parivaar ki baatcheet se tay karein. Aur agar sawaal abhi tarikh ka nahi balki 'daur' ka hai — ki shaadi ka samay aa bhi gaya hai ya nahi — to woh apni kundli se nikalta hai, panchang se nahi; tarika [kundli se shaadi ki umar](/blog/kundli-se-shaadi-ki-umar) mein hai.",
+      text: "Isi tarah 26 January Republic Day ki rashtriya chhutti hai. Mehmaanon ke liye chhutti lena aasaan ho jaata hai, par usi hafte banquet hall, band aur caterer ki demand bhi badh jaati hai, aur kai shehron mein parade ke raaste band rehte hain. Agar baraat ka route us ilaake se guzarta hai to local traffic advisory ek baar dekh lena samajhdari hai.",
     },
     {
       type: "h2",
-      text: "City aur time zone ka dhyaan rakhein",
+      text: "Tarikh se pehle kundli: kram ulta mat kijiye",
+    },
+    {
+      type: "p",
+      text: "Sabse aam galti yeh hoti hai ki hall ka advance pehle chala jaata hai aur kundliyan baad mein kholi jaati hain. Phir agar Nadi ya Bhakoot zero par nikle, ya Manglik ka sawaal khada ho jaaye, to dabaav do taraf se aata hai — booking ka bhi aur rishte ka bhi. Milan mein mushkil se paanch minute lagte hain, to woh pehle kar lena hi theek hai. [Kundli matching](/matching) ka result kam aaye to use faisla mat samjhiye: [kitne gun milne chahiye](/blog/kitne-gun-milne-chahiye) mein bands aur parihar dono khol kar rakhe gaye hain.",
+    },
+    {
+      type: "p",
+      text: "Aur agar ghar mein sawaal abhi tarikh ka hai hi nahi — balki yeh ki shaadi ka daur shuru bhi hua ya nahi — to uska jawab panchang mein nahi, apni kundli mein hai. 7th bhav, Shukra aur chal rahi dasha ko saath padhne ki worksheet [kundli se shaadi ki umar](/blog/kundli-se-shaadi-ki-umar) mein di gayi hai.",
+    },
+    {
+      type: "h2",
+      text: "New Delhi se bahar yeh time kitna badal jaata hai",
     },
     {
       type: "ul",
       items: [
-        "Is page ke sab time New Delhi aur IST mein hain. Sooryoday poorab-paschim ke hisaab se badalta hai, isliye Kolkata, Ahmedabad, Mumbai ya Chennai mein window thodi aage-peeche ho sakti hai.",
-        "Tarikh aksar poore North India mein same rehti hai, par clock time city ke hisaab se nikalwana chahiye.",
-        "Tamil, Bengali, Marathi aur Mithila panchang apne niyam lagaate hain, aur unki January list alag ho sakti hai.",
-        "Videsh mein shaadi ho to local time zone ke hisaab se muhurat pandit se dobara nikalwayein; IST time seedha mat utha lein.",
-        "Panchang publisher kabhi-kabhi apne page update karte hain. Booking se pehle source dobara dekh lein.",
+        "Yahan ka har aankda New Delhi ke sooryoday par tika hai. Sooryoday poorab se paschim badalta hai, isliye Kolkata mein window jaldi khulegi aur Ahmedabad ya Mumbai mein thodi der se.",
+        "Din kaunsa hai, yeh aam taur par poore North India mein ek hi rehta hai — badalta sirf ghadi ka time hai, aur wahi apne shehar ke liye nikalwana chahiye.",
+        "Tamil, Bengali, Marathi aur Mithila panchang apni alag ginti rakhte hain. Unki January list in aath dates se mel nahi khaayegi, aur yeh koi galti nahi hai.",
+        "Shaadi India ke bahar ho rahi hai to IST ka time waise ka waisa mat uthaaiye — purohit se wahan ke local time zone par dobara nikalwayein.",
+        "Panchang ki websites apne page chupchaap revise bhi karti hain. Advance dene se theek pehle source ek baar aur khol lena bura sauda nahi hai.",
       ],
     },
     {
@@ -8342,11 +8369,11 @@ const january2027ShaadiMuhurat: Post = {
     },
     {
       type: "h2",
-      text: "Bottom line",
+      text: "Samet kar ek jagah",
     },
     {
       type: "p",
-      text: "January 2027 mein shaadi ki 8 confirmed tarikh hain: 15, 18, 19, 20, 26, 27, 30 aur 31 January, jin par Drik Panchang (New Delhi) aur GaneshaSpeaks dono sehmat hain. 1 se 14 January Kharmas ki wajah se band hai, aur Makar Sankranti ke baad 15 January ki subah season khulta hai. 24 January sirf Drik par hai, isliye use pandit se confirm karke hi lein. Sabse lambi window 19 January ki hai, sabse chhoti 18 January ki. Pehle [kundli milan](/matching) karein, phir 2-3 tarikh shortlist karke apne pandit se lagna shuddhi karwayein.",
+      text: "Saal ki shuruaat shaadi ke lihaaz se aadhi khaali hai: Kharmas 14 January tak chalta hai, aur season Makar Sankranti ke agle hi din, 15 January ki subah, khulta hai. Uske baad aath tarikh milti hain — 15, 18, 19, 20, 26, 27, 30 aur 31 January — jin par Drik Panchang aur GaneshaSpeaks dono ek jaisi baat kehte hain. Sabse khuli window 19 January ki hai aur sabse tang 18 January ki, sirf saat minute. 24 January ko sirf Drik muhurat deta hai, isliye woh date purohit ki haan ke baad hi uthaaiye. Kram wahi rakhein: [kundli milan](/matching) pehle, do-teen tarikh ki shortlist baad mein, aur hall ka advance sabse aakhir mein.",
     },
   ],
   faqs: [
@@ -8371,12 +8398,12 @@ const january2027ShaadiMuhurat: Post = {
       a: "Sunday 31 January ka din (07:10 AM se 07:34 PM), aur Saturday 30 January ki raat, jiska muhurat 31 January ki bhor 03:55 AM se 07:10 AM tak hai. 24 January bhi Sunday hai, par woh sirf Drik par hai.",
     },
     {
-      q: "Kya yeh time mere shehar ke liye bhi same hai?",
-      a: "Nahi. Yeh time New Delhi, IST ke hain. Sooryoday shehar ke hisaab se badalta hai, isliye doosre shehar mein window thodi aage-peeche hogi. Apne shehar ka exact time pandit se nikalwayein.",
+      q: "Kya January ki yeh window mere shehar mein bhi wahi rahegi?",
+      a: "Din wahi rahega, ghadi ka time nahi. Yahan ke sab aankde New Delhi ke sooryoday par tike hain, aur sooryoday poorab se paschim badalta rehta hai — Kolkata mein window jaldi khulegi, Ahmedabad mein thodi der se. Apne shehar ke liye exact time purohit se nikalwa lein.",
     },
     {
-      q: "Muhurat se pehle kundli milan zaroori hai?",
-      a: "Zyaadatar parivaar pehle kundli milan karte hain, phir muhurat shortlist karte hain, aur aakhir mein pandit se lagna shuddhi karwaate hain. Milan aap [free kundli matching](/matching) tool par kuch minute mein kar sakte hain.",
+      q: "Kya tarikh pakki karne se pehle kundli milan kar lena chahiye?",
+      a: "Haan, aur iski wajah practical hai: agar Nadi, Bhakoot ya Manglik ka sawaal baad mein khula to hall ka advance ja chuka hota hai. [Free kundli matching](/matching) mein paanch minute lagte hain, isliye use shortlist banane se pehle nipta lena hi behtar hai.",
     },
   ],
 };
@@ -8389,25 +8416,25 @@ const february2027ShaadiMuhurat: Post = {
     "February 2027 mein shaadi ki 13 shubh tarikh: har din ka muhurat time, nakshatra aur tithi. Vasant Panchami, weekend dates aur sahi date chunne ka tarika.",
   keyword: "february 2027 shaadi muhurat",
   published: "2026-12-08",
-  updated: "2026-12-08",
+  updated: "2026-12-18",
   intro:
     "February 2027 mein shaadi ki 13 shubh tarikh hain: 2, 3, 9, 10, 11, 14, 15, 21, 22, 25, 26, 27 aur 28 February. Poora mahina khula hai — February mein Kharmas nahi hai, isliye pehle hafte se aakhri din tak dates faili hui hain. Neeche har tarikh ka muhurat time (New Delhi, IST), nakshatra aur tithi ek table mein hai, saath mein kaunsi window kitni lambi hai, weekend par kya options hain, Vasant Panchami (11 February) ka sach, aur 13 mein se apne parivaar ke liye sahi date kaise chunein. Pichhle mahine ki list [January 2027 shaadi muhurat](/blog/january-2027-shaadi-muhurat) mein hai aur poore saal ki [Vivah Muhurat 2027](/blog/vivah-muhurat-2027) par.",
   body: [
     {
       type: "h2",
-      text: "Short answer: February 2027 mein shaadi ki kitni shubh tarikh hain?",
+      text: "February 2027 ki 13 tarikh, ek nazar mein",
     },
     {
       type: "p",
-      text: "February 2027 mein shaadi ki 13 shubh tarikh hain, aur in sab par Drik Panchang (New Delhi) aur GaneshaSpeaks dono sehmat hain: 2, 3, 9, 10, 11, 14, 15, 21, 22, 25, 26, 27 aur 28 February. Kharmas ya Chaturmas jaisa koi band daur February mein nahi hai. Sabse lambi window 25 February ki hai (lagbhag 21 ghante), sabse chhoti 14 February ki (lagbhag 2 ghante). Final time apne pandit se confirm karein.",
+      text: "Terah din: 2, 3, 9, 10, 11, 14, 15, 21, 22, 25, 26, 27 aur 28 February. Yeh poora mahina khula hua hai — na Kharmas, na Chaturmas, na koi aur band daur. Windows ki lambai mein zameen-aasmaan ka farak hai: 25 February lagbhag 21 ghante khula rehta hai, jabki 14 February par sirf do ghante milte hain. Apne shehar ka clock time purohit se milwaana zaroori hai.",
     },
     {
       type: "h2",
-      text: "February 2027 vivah muhurat: poori table (New Delhi, IST)",
+      text: "Terah tarikh, unka time aur nakshatra (New Delhi, IST)",
     },
     {
       type: "p",
-      text: "Neeche har tarikh ek panchang din hai. Muhurat window, nakshatra aur tithi Drik Panchang ke New Delhi figures hain, jo 8 December 2026 ko live page se dobara check kiye gaye. Aakhri column mein GaneshaSpeaks ka time hai, taaki aap dekh sakein ki dono list kitni paas hain. Tarikh, nakshatra aur tithi teeno par dono sehmat hain; sirf clock time mein kuch minute ka farak hai.",
+      text: "Table ki har line ek panchang din dikhaati hai. Window, nakshatra aur tithi Drik Panchang ke New Delhi aankde hain, 8 December 2026 ko live page se dobara milaaye gaye. Bagal wala column GaneshaSpeaks ka time rakhta hai taaki aap do swatantra list ka farak khud naap sakein. Tarikh, nakshatra aur tithi — teenon par dono ek hi baat kehte hain; farak sirf ghadi ke kuch minute ka hai.",
     },
     {
       type: "table",
@@ -8458,15 +8485,15 @@ const february2027ShaadiMuhurat: Post = {
     },
     {
       type: "p",
-      text: "Bracket wali tarikh ka matlab: panchang ka din sooryoday se agle sooryoday tak chalta hai. Isliye 14 February ka muhurat clock par 15 February ki bhor 04:46 AM se 07:00 AM tak hai, par panchang mein woh 14 February ke khaate mein likha jaata hai. Do tarikh — 9 aur 14 February — ki poori window aisi hai, aur 10 February ki doosri window bhi. Card chhapwaate waqt aur hall book karte waqt yeh farak saaf rakhein, warna parivaar galat raat ko taiyaar ho sakta hai.",
+      text: "Bracket wali tarikh is wajah se aati hai ki panchang apna din sooryoday se naapta hai, aadhi raat se nahi. 14 February ka muhurat isi niyam se ghadi par 15 February ki bhor 04:46 AM se 07:00 AM tak baithta hai, jabki panchang use 14 February ke khaate mein likhta hai. February mein aisi teen jagah hain: 9 aur 14 February ki poori window, aur 10 February ki doosri window. In teenon par nyote ki tarikh aur mehmaanon ko di gayi tarikh ek hi honi chahiye, warna aadhi baraat ek raat pehle pahunch jaati hai.",
     },
     {
       type: "h2",
-      text: "Har tarikh ko practically kaise padhein",
+      text: "Do ghante se 21 ghante tak: har window ki lambai",
     },
     {
       type: "p",
-      text: "Sirf tarikh dekhkar booking mat kijiye. Window kitni lambi hai aur din ka kaunsa hissa hai, yeh dekhna utna hi zaroori hai, kyunki pheron aur kanyadaan ke liye pandit ko poora samay chahiye. Neeche har din ki window ki lambai Drik ke New Delhi time se nikaali gayi hai:",
+      text: "February ki list mein sabse bada farak lambai ka hai, tarikh ka nahi. Ek taraf 25 February hai jisme ikkees ghante khule padte hain, doosri taraf 14 February jisme do ghante bhi mushkil se milte hain — aur poori vidhi dono mein ek jaisi nahi ho sakti. Har din ka hisaab Drik ke New Delhi aankdon se nikaala gaya hai:",
     },
     {
       type: "ul",
@@ -8504,11 +8531,11 @@ const february2027ShaadiMuhurat: Post = {
     },
     {
       type: "h2",
-      text: "Beech ki tarikh kyun chhooti?",
+      text: "Khula mahina, phir bhi pandrah din khaali: wajah kya hai",
     },
     {
       type: "p",
-      text: "Poora mahina khula hone ka matlab yeh nahi ki har din muhurat hai. Vivah muhurat ke liye nakshatra, tithi, yoga aur karana sab ek saath theek hone chahiye; ek bhi check fail ho to woh din list se bahar. Drik Panchang har rejected din ke saath wajah deta hai, aur February 2027 ke liye wajah yeh hain:",
+      text: "Koi band daur na hone ka matlab yeh nahi ki calendar ka har din haazir hai. Ek vivah muhurat tabhi banta hai jab nakshatra, tithi, yoga aur karana — chaaron ek saath theek baithein; inme se ek bhi atke to din kat jaata hai. Drik Panchang har kate hue din ke saamne wajah bhi likh deta hai, aur February 2027 ke liye woh wajah yeh hain:",
     },
     {
       type: "table",
@@ -8544,11 +8571,11 @@ const february2027ShaadiMuhurat: Post = {
     },
     {
       type: "h2",
-      text: "Yeh list kaise bani: sources aur cross-check",
+      text: "Teen almanac, ek table: cross-check kaise hua",
     },
     {
       type: "p",
-      text: "Zyaadatar wedding-date pages ek panchang copy karke use final bana dete hain. Humne teen list khol kar milaayi, aur table mein sirf woh dates rakhi hain jin par pehli do sehmat hain:",
+      text: "Wedding-date pages aam taur par ek panchang uthaate hain aur usi ko aakhri sach bana dete hain. Yahan teen alag list saath rakhi gayi, aur table mein sirf woh dates aayi hain jin par pehli do ek-doosre ki baat dohraati hain:",
     },
     {
       type: "ul",
@@ -8577,67 +8604,79 @@ const february2027ShaadiMuhurat: Post = {
     },
     {
       type: "h2",
-      text: "13 mein se sahi tarikh kaise chunein",
+      text: "Terah khuli dates mein se apni waali kaise nikaalein",
     },
     {
       type: "p",
-      text: "Muhurat sirf yeh batata hai ki aasmaan kab anukool maana jaata hai. Yeh nahi batata ki ladka-ladki ka milan kaisa hai. Isliye zyaadatar parivaar yeh kram follow karte hain:",
+      text: "February ki dikkat kami ki nahi, chunaav ki hai. Jab terah din haazir hon to parivaar aksar is baat par atak jaata hai ki 'sabse shubh' kaunsa hai — jabki panchang ki nazar mein yeh saare din barabar hain. Faisla asal mein teen cheezon se nikalta hai: dono kundliyon ka milan, rasmon ko kitne ghante chahiye, aur mehmaan kis din aa sakte hain.",
     },
     {
       type: "ul",
       items: [
-        "Pehle kundli milan karein. Dono ki janam tarikh, samay aur jagah [free kundli matching](/matching) tool mein daalein aur 36 gun ke saath har koot dekhein. Step-by-step tarika [gun milan by date of birth](/blog/gun-milan-by-date-of-birth) mein hai.",
-        "Manglik alag se dekhein. Yeh 36 gun ka hissa nahi hai; dono ke liye [Manglik check](/manglik) alag se karein.",
-        "Rasmon ke hisaab se window chunein. Din ki shaadi ke liye 3, 10, 11, 15, 21, 26 ya 28 February; raat aur bhor ke pheron ke liye 2, 9, 14 ya 27 February; dono ke liye lambi window 22 aur 25 February.",
-        "Bahut chhoti window (14 aur 21 February) tabhi lein jab pandit ne pehle se bata diya ho ki us samay mein kaunsi rasm hogi.",
-        "Mehmaanon ka safar bhi jodein. 11 February (Thursday) aur 25 February (Thursday) par lambi window hai, par weekday hain; 21, 27 aur 28 February weekend par hain.",
-        "Apne shehar ka time nikalwayein. Yeh sab time New Delhi ke hain; doosre shehar mein shuru aur khatam hone ka time badal sakta hai.",
-        "2-3 tarikh shortlist karke family pandit ke paas le jaayein. Woh dono kundli dekhkar lagna shuddhi karenge aur ek tarikh final karenge. Uske baad hi hall aur caterer book karein.",
+        "Milan se shuruaat karein. Dono ki janam detail [free kundli matching](/matching) mein daalkar aath kooton ka breakdown nikaalein; poora tarika [gun milan by date of birth](/blog/gun-milan-by-date-of-birth) mein hai.",
+        "Manglik ki ginti alag chalti hai — woh aath kooton mein aata hi nahi, isliye dono ke liye [Manglik check](/manglik) alag se karna padta hai.",
+        "Programme ke hisaab se chhantein. Dopahar ki shaadi: 3, 10, 11, 15, 21, 26 ya 28 February. Raat ya bhor ke phere: 2, 9, 14 ya 27 February. Poora din khula chahiye to 22 aur 25 February.",
+        "14 aur 21 February ki tang windows tabhi uthaayein jab purohit ne pehle hi bata diya ho ki un do ghanton mein kaunsi rasm hogi.",
+        "Mehmaanon ka calendar jodein. 11 aur 25 February par window sabse khuli hai par dono Thursday hain; weekend sirf 21, 27 aur 28 February par milta hai.",
+        "Delhi ke bahar hain to apne shehar ka time alag nikalwayein — yahan ke aankde sirf New Delhi ke hain.",
+        "Do-teen tarikh purohit ke saamne rakhein. Lagna shuddhi ke baad hi ek din tay hota hai, aur advance uske baad jaata hai.",
       ],
     },
     {
       type: "h2",
-      text: "Pehle milan, phir muhurat",
+      text: "Khula mahina, bhari hui bookings: February ka asli dabaav",
     },
     {
       type: "p",
-      text: "Kai parivaar ulta kar dete hain: pehle hall book, phir kundli. Agar baad mein Nadi ya Bhakoot mein zero nikle, ya Manglik ki baat uthe, to booking aur rishta dono par dabaav aa jaata hai. Kundli milan sirf kuch minute ka kaam hai, isliye date pakki karne se pehle [kundli matching](/matching) kar lein. Score kam aaye to ghabraayein nahi; [kitne gun milne chahiye](/blog/kitne-gun-milne-chahiye) mein score ke bands aur parihar samjhaaye gaye hain.",
+      text: "February ki ek baat jo table mein nahi dikhti: jab panchang terah din de deta hai, to mushkil muhurat ki nahi rehti, intezaam ki ho jaati hai. 11 February ko Vasant Panchami hai, 14 February ko Valentine's Day, aur dono ke aas-paas banquet hall, photographer aur band ek hi hafte mein sabse pehle bhar jaate hain. Phir 27 aur 28 February ka weekend jod bhi tezi se uthta hai. Yani February mein tarikh milna aasaan hai, par pasand ki jagah milna nahi.",
     },
     {
       type: "p",
-      text: "Har vyakti ki apni 7th house, Shukra aur dasha bhi dekhne layak hoti hai — aur jin gharon mein rishta abhi tay nahi hua, unke liye yahi pehla kaam hai: [kundli se shaadi ki umar](/blog/kundli-se-shaadi-ki-umar) mein ek worksheet se apni timing window nikalne ka tarika diya gaya hai. Dono ki [free kundli](/kundli) banayein aur jo sawaal reh jaayein — jaise Manglik parihar lag raha hai ya nahi — woh Hindi, Hinglish ya English mein [AI astrologer](/ai-astrologer) se poochh lein. Jawab chart par based hota hai, guaranteed prediction nahi.",
-    },
-    {
-      type: "p",
-      text: "Gun milan ek paramparik filter hai, shaadi ki guarantee nahi. Muhurat bhi waisa hi hai: ek achha samay chunne ka tareeka, aage ki zindagi ka faisla nahi. Dono ko apni jagah par rakhein aur aakhri baat pandit aur parivaar ki baatcheet se tay karein.",
+      text: "Isliye is mahine ke liye salaah thodi alag hai: ek date par atakne ke bajaye do date ek saath shortlist karein, aur dono ke liye hall ki availability ek hi call mein poochh lein. Jhund wali dates isi kaam aati hain — 2-3, 9-11, 14-15, 21-22 aur 25-28 February mein lagataar din milte hain, isliye agar pehli pasand ka hall nahi mila to agla din chhodna nahi padta.",
     },
     {
       type: "h2",
-      text: "Kya avoid karein",
+      text: "Hall ka advance dene se pehle kundli khol lein",
+    },
+    {
+      type: "p",
+      text: "Jo galti sabse mehengi padti hai woh kram ki hoti hai: advance pehle, kundli baad mein. Agar baad mein Nadi ya Bhakoot zero par nikle, ya Manglik ka sawaal uth jaaye, to do taraf se dabaav aata hai — paisa ja chuka hota hai aur rishte par baat alag mod le leti hai. [Kundli matching](/matching) mein paanch minute lagte hain, to woh pehle nipta lena hi theek hai, aur kam score ko faisla mat samjhiye: bands aur parihar [kitne gun milne chahiye](/blog/kitne-gun-milne-chahiye) mein khol kar rakhe gaye hain.",
+    },
+    {
+      type: "p",
+      text: "Dono ki [free kundli](/kundli) bhi bana kar saath rakh lein — purohit ke saamne baat tezi se aage badhti hai. Jo sawaal reh jaayein, jaise Manglik ka parihar ban raha hai ya nahi, woh Hindi, Hinglish ya English mein [AI astrologer](/ai-astrologer) se poochh sakte hain; jawab chart ke aadhaar par aata hai, bhavishyavani ki guarantee nahi hoti. Aur jin gharon mein rishta abhi tay hi nahi hua, unke liye pehla kaam date dhoondhna nahi balki apni timing window samajhna hai — uski worksheet [kundli se shaadi ki umar](/blog/kundli-se-shaadi-ki-umar) mein hai.",
+    },
+    {
+      type: "h2",
+      text: "Chhah galtiyan jo February mein sabse zyada hoti hain",
     },
     {
       type: "ul",
       items: [
-        "Ek list se tarikh aur doosri se time mila dena. Isse galat window ban jaati hai. Ek panchang chunein aur usi par tike rahein — is page ki main table Drik ke New Delhi time par hai.",
-        "Bhor wali dates (9 aur 14 February, aur 10 February ki doosri window) ko agle calendar din ki date samajh kar card chhapwa dena. Panchang din sooryoday se sooryoday tak hota hai.",
-        "Chhoti window par poori vidhi fit karne ki koshish. 14 February par lagbhag 2 ghante hain; 21 February par 2 ghante 23 minute.",
-        "New Delhi ka time apne shehar mein seedha utha lena, khaas kar jab window chhoti ho.",
-        "Sirf total gun dekhkar faisla kar lena aur Nadi, Bhakoot ya Manglik skip kar dena.",
-        "Pandit se baat karne se pehle hall, caterer aur band ka advance de dena. Lagna shuddhi ke baad tarikh badal sakti hai.",
+        "Tarikh ek almanac se aur time doosre se uthaa lena. Isse ek aisi window ban jaati hai jo kisi bhi list mein nahi thi — is page ki table poori ki poori Drik ke New Delhi time par hai.",
+        "9 aur 14 February, aur 10 February ki doosri window, ko agle calendar din ke naam par chhapwa dena. Panchang ka din sooryoday se shuru hota hai, ghadi ki aadhi raat se nahi.",
+        "Do ghante ki window mein poori vidhi thoons dena — 14 February par lagbhag do ghante hain aur 21 February par do ghante teis minute.",
+        "Vasant Panchami ya 14 February ke aas-paas hall poochhne mein der kar dena; us hafte jagah sabse pehle bikti hai.",
+        "Sirf total gun dekh lena aur Nadi, Bhakoot ya Manglik ko ginti mein hi na lena.",
+        "Purohit ki haan se pehle caterer aur band ko advance thama dena, jabki lagna shuddhi ke baad tarikh khisak sakti hai.",
       ],
     },
     {
       type: "h2",
-      text: "City aur time zone ka dhyaan rakhein",
+      text: "Tang windows par shehar ka farak sabse zyada chubhta hai",
+    },
+    {
+      type: "p",
+      text: "February ki list mein teen dates aisi hain — 14, 21 aur 26 February — jinki window do-teen ghante se zyada nahi hai. Jab itna hi samay ho, to New Delhi aur apne shehar ke sooryoday ka paanch-dus minute ka farak bhi poore programme ko hila deta hai. Baaki mahinon mein yeh baat salaah bhar hoti hai; is mahine in teen dates par yeh zaroorat ban jaati hai.",
     },
     {
       type: "ul",
       items: [
-        "Is page ke sab time New Delhi aur IST mein hain. Sooryoday poorab-paschim ke hisaab se badalta hai, isliye Kolkata, Ahmedabad, Mumbai ya Chennai mein window thodi aage-peeche ho sakti hai.",
-        "Tarikh aksar poore North India mein same rehti hai, par clock time city ke hisaab se nikalwana chahiye.",
-        "Jahan window chhoti hai (14, 21 aur 26 February), wahan kuch minute ka farak bhi maayne rakhta hai. Wahan pandit ka time hi final maanein.",
-        "Videsh mein shaadi ho to local time zone ke hisaab se muhurat pandit se dobara nikalwayein; IST time seedha mat utha lein.",
-        "Ek personal kundli match zaroor karwayein. Panchang sab ke liye ek jaisa hai; aapki kundli nahi.",
+        "Yahan ka har time New Delhi ke sooryoday se juda hai, aur sooryoday desh mein poorab se paschim khisakta rehta hai.",
+        "Din khud nahi badalta — North India mein tarikh wahi rehti hai. Badalti sirf ghadi hai, aur usi ko apne shehar ke liye nikalwaana hota hai.",
+        "In teen tang dates par purohit ka nikaala hua time hi aakhri maaniye, is page ka nahi.",
+        "Shaadi India ke bahar ho to IST ka aankda uthana sabse badi galti hai; wahan ke time zone par muhurat naye sire se banta hai.",
+        "Panchang poore shehar ke liye ek hi hai, par kundli har jodi ki apni. Woh milaan alag se hi hoga.",
       ],
     },
     {
@@ -8654,11 +8693,11 @@ const february2027ShaadiMuhurat: Post = {
     },
     {
       type: "h2",
-      text: "Bottom line",
+      text: "Samet kar ek jagah",
     },
     {
       type: "p",
-      text: "February 2027 mein shaadi ki 13 confirmed tarikh hain — 2, 3, 9, 10, 11, 14, 15, 21, 22, 25, 26, 27 aur 28 February — jin par Drik Panchang (New Delhi) aur GaneshaSpeaks dono sehmat hain, aur in mein se chhah ProKerala par bhi hain. Mahine mein koi Kharmas ya band daur nahi hai. Sabse lambi window 25 February ki hai, sabse chhoti 14 February ki, aur 11 February (Vasant Panchami) par demand sabse zyada rehti hai. Pehle [kundli milan](/matching) karein, phir 2-3 tarikh shortlist karke apne pandit se apne shehar ka time aur lagna shuddhi confirm karwayein.",
+      text: "February 2027 is saal ka sabse khula mahina hai: terah tarikh — 2, 3, 9, 10, 11, 14, 15, 21, 22, 25, 26, 27 aur 28 February — jin par Drik Panchang aur GaneshaSpeaks ek jaisi baat kehte hain, aur in mein se chhah ProKerala ki chhoti list mein bhi aati hain. Koi Kharmas nahi, koi band daur nahi. Windows ki lambai mein hi asli chunaav hai: 25 February sabse khula, 14 February sabse tang. Aur chunki tarikh ki kami nahi hai, is mahine ki asli race hall aur purohit ki hai — khaas kar 11 February ke aas-paas. Kram wahi rehta hai: [kundli milan](/matching) pehle, do-teen tarikh ki shortlist baad mein, aur advance purohit ki haan ke baad.",
     },
   ],
   faqs: [
@@ -8683,12 +8722,12 @@ const february2027ShaadiMuhurat: Post = {
       a: "Haan. Drik Panchang us din 07:03 AM se 11:30 PM tak muhurat deta hai (Revati nakshatra, Panchami tithi) aur GaneshaSpeaks 07:17 AM se 11:27 PM. Kai parivaar Vasant Panchami ko abujh muhurat bhi maante hain, isliye is date par hall aur pandit jaldi book ho jaate hain.",
     },
     {
-      q: "Kya yeh time mere shehar ke liye bhi same hai?",
-      a: "Nahi. Yeh time New Delhi, IST ke hain. Sooryoday shehar ke hisaab se badalta hai, isliye doosre shehar mein window thodi aage-peeche hogi. Apne shehar ka exact time aur dono ki kundli ke hisaab se lagna shuddhi pandit se karwayein.",
+      q: "Kya February ki yeh windows mere shehar mein bhi wahi rahengi?",
+      a: "Tarikh wahi rahegi, ghadi ka time nahi. Yahan ke aankde New Delhi ke sooryoday par tike hain, aur sooryoday shehar-dar-shehar khisakta hai. 14, 21 aur 26 February par window itni tang hai ki yeh farak saaf dikhta hai — in dates par apne shehar ka time aur lagna shuddhi dono purohit se karwa lein.",
     },
     {
-      q: "Muhurat se pehle kundli milan zaroori hai?",
-      a: "Zyaadatar parivaar pehle kundli milan karte hain, phir muhurat shortlist karte hain, aur aakhir mein pandit se lagna shuddhi karwaate hain. Milan aap [free kundli matching](/matching) tool par kuch minute mein kar sakte hain, aur Manglik check [alag se](/manglik) hota hai.",
+      q: "Terah dates mil rahi hain, to kundli milan kis kaam ka?",
+      a: "Panchang sirf din ke baare mein bolta hai, do logon ke baare mein nahi — terah dates mil jaane se rishte ka sawaal hal nahi hota. Isliye [free kundli matching](/matching) se aath kooton ka breakdown pehle nikaal lein, [Manglik](/manglik) alag se dekh lein, aur phir hi dates shortlist karein.",
     },
   ],
 };
@@ -8928,25 +8967,25 @@ const march2027ShaadiMuhurat: Post = {
     "March 2027 mein shaadi ki sirf 7 shubh tarikh, 1 se 14 March tak: har din ka muhurat time, nakshatra aur tithi. 15 March se Kharmas kyun lag jaata hai.",
   keyword: "march 2027 shaadi muhurat",
   published: "2026-12-10",
-  updated: "2026-12-14",
+  updated: "2026-12-18",
   intro:
     "March 2027 mein shaadi ki 7 shubh tarikh hain: 1, 2, 3, 4, 9, 10 aur 14 March. Saari tarikhein mahine ke pehle aadhe hisse mein hain, kyunki 15 March ko Meena Sankranti ke saath Kharmas shuru ho jaata hai aur season 14 April tak band rehta hai. Yani 14 March (Sunday) is season ki aakhri shaadi ki tarikh hai — uske baad agla muhurat 18 April ko aata hai. Neeche har tarikh ka muhurat time (New Delhi, IST), nakshatra aur tithi ek table mein hai, saath mein kaunsi window kitni lambi hai, Maha Shivaratri aur Holi ka asar, aur 7 mein se apne parivaar ke liye sahi date kaise chunein. Pichhle mahine ki list [February 2027 shaadi muhurat](/blog/february-2027-shaadi-muhurat) mein hai aur poore saal ki [Vivah Muhurat 2027](/blog/vivah-muhurat-2027) par.",
   body: [
     {
       type: "h2",
-      text: "Short answer: March 2027 mein shaadi ki kitni shubh tarikh hain?",
+      text: "March ki list chhoti kyun hai — jawab pehle",
     },
     {
       type: "p",
-      text: "March 2027 mein shaadi ki 7 shubh tarikh hain, aur in saat par Drik Panchang (New Delhi) aur GaneshaSpeaks dono sehmat hain: 1, 2, 3, 4, 9, 10 aur 14 March. Dono list par ek bhi tarikh aisi nahi hai jo sirf ek panchang de raha ho — March ki list February ke mukable saaf hai. 15 March se 14 April tak Meena Kharmas chalta hai, isliye mahine ka doosra aadha hissa poora band hai. Sabse lambi window 10 March ki hai (lagbhag 22 ghante 36 minute), sabse chhoti 3 March ki (lagbhag 5 ghante 38 minute). Final time apne pandit se confirm karein.",
+      text: "Saat tarikh, aur saari pehle chaudah dinon mein: 1, 2, 3, 4, 9, 10 aur 14 March. Wajah seedhi hai — 15 March ko Meena Sankranti ke saath Kharmas lag jaata hai aur season 14 April tak band ho jaata hai. Is baar Drik Panchang aur GaneshaSpeaks ke beech ek bhi date ka jhagda nahi hai, jo February ke mukable saaf tasveer deta hai. Lambai mein 10 March sabse khula din hai (lagbhag 22 ghante 36 minute) aur 3 March sabse tang (lagbhag 5 ghante 38 minute). Clock time purohit se milwaana zaroori hai.",
     },
     {
       type: "h2",
-      text: "March 2027 vivah muhurat: poori table (New Delhi, IST)",
+      text: "Season band hone se pehle ki saat tarikh (New Delhi, IST)",
     },
     {
       type: "p",
-      text: "Neeche har tarikh ek panchang din hai. Muhurat window, nakshatra aur tithi Drik Panchang ke New Delhi figures hain, jo 10 December 2026 ko live page se dobara check kiye gaye. Aakhri column mein GaneshaSpeaks ka time hai, taaki aap dekh sakein ki dono list kitni paas hain. Tarikh, nakshatra aur tithi teeno par dono sehmat hain; sirf clock time mein kuch minute ka farak hai, jo sooryoday ke anumaan se aata hai.",
+      text: "Table ki har line ek panchang din hai. Window, nakshatra aur tithi Drik Panchang ke New Delhi aankde hain, 10 December 2026 ko live page se dobara milaaye gaye. Bagal wala column GaneshaSpeaks ka time rakhta hai, taaki do swatantra list ka farak aapko khud dikh jaaye. Tarikh, nakshatra aur tithi — teenon par dono ek hi baat kehte hain, aur jo thoda-bahut farak ghadi par dikhta hai woh sooryoday ke alag anumaan se aata hai.",
     },
     {
       type: "table",
@@ -8991,22 +9030,22 @@ const march2027ShaadiMuhurat: Post = {
     },
     {
       type: "p",
-      text: "Bracket wali tarikh ka matlab: panchang ka din sooryoday se agle sooryoday tak chalta hai. Isliye 3 March ka muhurat clock par 4 March ki bhor 01:06 AM se 06:44 AM tak hai, par panchang mein woh 3 March ke khaate mein likha jaata hai. Yahi baat 1 March ki raat wali window par bhi lagti hai. Card chhapwaate waqt aur hall book karte waqt yeh farak saaf rakhein, warna parivaar galat raat ko taiyaar ho sakta hai.",
+      text: "Bracket wali tarikh is niyam se aati hai ki panchang apna din sooryoday se naapta hai, ghadi ki aadhi raat se nahi. Isi wajah se 3 March ka muhurat ghadi par 4 March ki bhor 01:06 AM se 06:44 AM tak baithta hai, jabki panchang use 3 March ki listing hi maanta hai — aur yahi baat 1 March ki raat waali window par bhi lagti hai. Nyote par aur mehmaanon ko di gayi jaankari mein ghadi ki tarikh honi chahiye, panchang ki nahi.",
     },
     {
       type: "h2",
-      text: "Har tarikh ko practically kaise padhein",
+      text: "Saat windows: kaunsi rasm kis din baith sakti hai",
     },
     {
       type: "p",
-      text: "Sirf tarikh dekhkar booking mat kijiye. Window kitni lambi hai aur din ka kaunsa hissa hai, yeh dekhna utna hi zaroori hai, kyunki pheron aur kanyadaan ke liye pandit ko poora samay chahiye. Neeche har din ki window ki lambai Drik ke New Delhi time se nikaali gayi hai:",
+      text: "Jab mahine mein sirf saat din hon to har window ka character jaanna aur zaroori ho jaata hai, kyunki doosri koshish ke liye agla mahina hai hi nahi. Dekhne ki cheez yeh hai ki muhurat kitne ghante chalta hai aur din ke kis hisse mein padta hai — kanyadaan aur pheron ke liye purohit ko ek lamba, bina kate hue block chahiye hota hai. Saaton dinon ka hisaab Drik ke New Delhi aankdon par naapa gaya hai:",
     },
     {
       type: "ul",
       items: [
         "1 March (Monday) — lagbhag 7 ghante 34 minute, raat 11:12 se 2 March ki subah 06:46 tak. Mula nakshatra mein, raat ke pheron wali shaadi ke liye. Baraat shaam ko hogi par muhurat raat 11 baje ke baad khulta hai, isliye programme ka time pehle se baant lein.",
         "2 March (Tuesday) — lagbhag 8 ghante 38 minute, subah 06:46 se dopahar 03:24 tak. Din ki shaadi ke liye seedha option; shaam ki baraat is window mein nahi aayegi.",
-        "3 March (Wednesday) — March ki sabse chhoti window, lagbhag 5 ghante 38 minute, par woh 4 March ki bhor 01:06 se 06:44 tak hai. Bhor ke pheron wali shaadi ke liye, aur mehmaanon ko yeh pehle se batana zaroori hai.",
+        "3 March (Wednesday) — March ki sabse chhoti window, lagbhag 5 ghante 38 minute, par woh 4 March ki bhor 01:06 se 06:44 tak hai. Bhor ke pheron ke liye theek hai, bashart ki mehmaanon ko yeh baat pehle hi bata di jaaye.",
         "4 March (Thursday) — lagbhag 18 ghante 51 minute, subah 06:44 se 5 March ki raat 01:35 tak. Mahine ki doosri sabse lambi window; din ki shaadi ho ya raat ke phere, dono aaraam se fit ho jaate hain. Isi din Vijaya Ekadashi bhi hai.",
         "9 March (Tuesday) — lagbhag 20 ghante 39 minute, subah 09:58 se 10 March ki subah 06:37 tak. Uttara Bhadrapada nakshatra mein, poore din aur raat ke liye khuli window.",
         "10 March (Wednesday) — March ki sabse lambi window, lagbhag 22 ghante 36 minute, subah 06:37 se 11 March ki bhor 05:13 tak. Jin gharon mein rasmein lambi chalti hain, unke liye mahine ki sabse aaraam wali date.",
@@ -9035,11 +9074,11 @@ const march2027ShaadiMuhurat: Post = {
     },
     {
       type: "h2",
-      text: "Beech ki tarikh kyun chhooti? (5 se 13 March)",
+      text: "5 se 13 March tak ka khaali hissa",
     },
     {
       type: "p",
-      text: "Kharmas se pehle bhi har din muhurat nahi hota. Vivah muhurat ke liye nakshatra, tithi, yoga aur karana sab ek saath theek hone chahiye; ek bhi check fail ho to woh din list se bahar. Drik Panchang har rejected din ke saath wajah deta hai, aur March 2027 mein wajah lagbhag poori tarah ek hi hai — shubh nakshatra ka na milna:",
+      text: "Kharmas lagne se pehle bhi har din haazir nahi hota. Ek vivah muhurat tabhi banta hai jab nakshatra, tithi, yoga aur karana chaaron ek saath theek baithein, aur ek bhi atke to din kat jaata hai. Drik har kate hue din ke saamne wajah likhta hai — aur March ki khaasiyat yeh hai ki yahan lagbhag har wajah ek hi hai, shubh nakshatra ka na milna:",
     },
     {
       type: "table",
@@ -9082,17 +9121,17 @@ const march2027ShaadiMuhurat: Post = {
     },
     {
       type: "h2",
-      text: "Yeh list kaise bani: sources aur cross-check",
+      text: "Saat dates kahan se aayi: teen list ka milaan",
     },
     {
       type: "p",
-      text: "Zyaadatar wedding-date pages ek panchang copy karke use final bana dete hain. Humne teen list khol kar milaayi, aur table mein sirf woh dates rakhi hain jin par pehli do sehmat hain:",
+      text: "Ek almanac uthakar use aakhri sach maan lena aasaan hai, par yahan teen list saath khol kar padhi gayi, aur table mein sirf woh dates rakhi gayi hain jin par pehli do ek-doosre ki baat dohraati hain:",
     },
     {
       type: "ul",
       items: [
         "Drik Panchang (drikpanchang.com) ka '2027 Hindu Marriage Dates with Muhurat' page, New Delhi ke liye — yeh hamara primary source hai. Yeh March 2027 mein saaf likhta hai ki '7 Shubh days available for marriage in March', aur har rejected din ki wajah bhi deta hai. 10 December 2026 ko dobara padha gaya.",
-        "GaneshaSpeaks (ganeshaspeaks.com) ka Marriage Muhurat 2027 page — cross-check. Wahan bhi wahi 7 tarikh hain, wahi nakshatra aur wahi tithi; clock time rounding aur sooryoday ke anumaan ki wajah se kuch minute aage-peeche hai. Inki list mein bhi 15 March se 17 April tak ek bhi date nahi hai. 10 December 2026 ko padha gaya.",
+        "GaneshaSpeaks (ganeshaspeaks.com) ka Marriage Muhurat 2027 page is list ka doosra khambha hai. Wahan bhi wahi saat tarikh, wahi nakshatra aur wahi tithi milti hai; ghadi par jo kuch minute ka farak hai woh rounding aur sooryoday ke alag anumaan se aata hai. Gaur karne layak baat: unki list mein bhi 15 March se 17 April tak ek bhi date nahi hai. 10 December 2026 ko padha gaya.",
         "ProKerala (prokerala.com) ka Marriage Muhurat 2027 page, New Delhi par set karke — teesri list. ProKerala lagna-based tarike se kam aur chhoti windows deta hai: March ke liye sirf chaar — 2 March 02:07 AM se 06:49 AM, 4 March 01:05 AM se 5 March 01:35 AM, 10 March 06:40 AM se 11 March 11:19 AM, aur 14 March 12:32 PM se 15 March 06:55 AM.",
         "Meena Sankranti ka moment do jagah se milaaya gaya: Drik Panchang ka Meena Sankranti 2027 page 15 March, 07:04 AM deta hai (punya kaal 07:04 AM se 01:27 PM, New Delhi), aur ProKerala wahi moment 06:55 AM batata hai. Tarikh par dono sehmat hain.",
       ],
@@ -9103,67 +9142,71 @@ const march2027ShaadiMuhurat: Post = {
     },
     {
       type: "p",
-      text: "Aakhir mein ek convention note, kyunki isse list badal jaati hai: yeh ek North Indian, Purnimant list hai aur sirf panchang shuddhi karti hai — lagna shuddhi nahi. Tamil, Bengali, Marathi aur Mithila panchang apne niyam lagaate hain aur unki March list alag ho sakti hai. Panchang publisher apne page update bhi karte hain, isliye booking se pehle source dobara dekh lena samajhdari hai.",
+      text: "Aakhir mein ek convention note, kyunki isse list badal jaati hai: yeh ek North Indian, Purnimant list hai aur sirf panchang shuddhi karti hai — lagna shuddhi nahi. Tamil, Bengali, Marathi aur Mithila panchang apne niyam lagaate hain aur unki March list alag ho sakti hai. Aur yeh almanac apne page chupchaap revise bhi karte hain, isliye advance dene se theek pehle source ek baar aur khol lena bura sauda nahi hai.",
     },
     {
       type: "h2",
-      text: "7 mein se sahi tarikh kaise chunein",
+      text: "Deadline wale mahine mein faisla kaise lein",
     },
     {
       type: "p",
-      text: "Muhurat sirf yeh batata hai ki aasmaan kab anukool maana jaata hai. Yeh nahi batata ki ladka-ladki ka milan kaisa hai. Isliye zyaadatar parivaar yeh kram follow karte hain:",
+      text: "March baaki mahinon se is maamle mein alag hai ki yahan 'agle mahine dekh lenge' wala option hai hi nahi — 14 March ke baad seedha 18 April aata hai. Isliye kram wahi rehta hai jo hamesha hota hai, par har kadam jaldi uthana padta hai: milan, phir window, phir purohit ka faisla.",
     },
     {
       type: "ul",
       items: [
-        "Pehle kundli milan karein. Dono ki janam tarikh, samay aur jagah [free kundli matching](/matching) tool mein daalein aur 36 gun ke saath har koot dekhein. Step-by-step tarika [gun milan by date of birth](/blog/gun-milan-by-date-of-birth) mein hai.",
-        "Manglik alag se dekhein. Yeh 36 gun ka hissa nahi hai; dono ke liye [Manglik check](/manglik) alag se karein.",
-        "Rasmon ke hisaab se window chunein. Din ki shaadi ke liye 2 March; raat aur bhor ke pheron ke liye 1, 3 ya 14 March; dono ke liye lambi window 4, 9 aur 10 March.",
-        "Sabse chhoti window (3 March, lagbhag 5 ghante 38 minute, woh bhi bhor mein) tabhi lein jab pandit ne pehle se bata diya ho ki us samay mein kaunsi rasm hogi.",
-        "Mehmaanon ka safar bhi jodein. Sirf 14 March weekend par hai; baaki chhah dates weekday par hain, isliye door se aane walon ko chhutti ka intezaam pehle se batana padega.",
-        "Apne shehar ka time nikalwayein. Yeh sab time New Delhi ke hain; doosre shehar mein shuru aur khatam hone ka time badal sakta hai.",
-        "2-3 tarikh shortlist karke family pandit ke paas le jaayein. Woh dono kundli dekhkar lagna shuddhi karenge aur ek tarikh final karenge. Uske baad hi hall aur caterer book karein.",
+        "Milan sabse pehle. Dono ki janam detail [free kundli matching](/matching) mein daalkar aath kooton ka breakdown nikaal lein; poora tarika [gun milan by date of birth](/blog/gun-milan-by-date-of-birth) mein hai.",
+        "Manglik ko alag ginti mein rakhein — woh aath kooton ka hissa hai hi nahi, isliye dono ke liye [Manglik check](/manglik) alag se hota hai.",
+        "Rasmon ke hisaab se chhantein. Dopahar ki shaadi ke liye 2 March; raat aur bhor ke pheron ke liye 1, 3 ya 14 March; poora din khula chahiye to 4, 9 aur 10 March.",
+        "3 March ki window saat mein sabse tang hai — lagbhag paanch ghante aadhe, aur woh bhi bhor mein. Use tabhi uthaaiye jab purohit ne pehle hi bata diya ho ki us daur mein kaunsi rasm hogi.",
+        "Door se aane walon ka safar bhi jod lein. Saat mein se sirf 14 March weekend par hai; baaki chhah Monday se Thursday mein padti hain, isliye door se aane walon ko chhutti ki khabar pehle karni hogi.",
+        "Shehar New Delhi nahi hai to time alag nikalwana padega; yahan ki poori table sirf raajdhani ke sooryoday par bani hai.",
+        "Do ya teen tarikh ek saath purohit ke saamne rakhein. Ek din tabhi pakka hota hai jab lagna shuddhi ho jaaye, aur paisa uske baad hi chalta hai.",
       ],
     },
     {
       type: "h2",
-      text: "Pehle milan, phir muhurat",
+      text: "Jaldbaazi mein kundli skip mat kijiye",
     },
     {
       type: "p",
-      text: "Kai parivaar ulta kar dete hain: pehle hall book, phir kundli. Agar baad mein Nadi ya Bhakoot mein zero nikle, ya Manglik ki baat uthe, to booking aur rishta dono par dabaav aa jaata hai. Kundli milan sirf kuch minute ka kaam hai, isliye date pakki karne se pehle [kundli matching](/matching) kar lein. Score kam aaye to ghabraayein nahi; [kitne gun milne chahiye](/blog/kitne-gun-milne-chahiye) mein score ke bands aur parihar samjhaaye gaye hain.",
+      text: "Jaldbaazi mein sabse aam galti yeh hoti hai ki hall ka advance pehle chala jaata hai aur kundliyan baad mein kholi jaati hain. March mein yeh galti aur mehengi padti hai, kyunki agar Nadi ya Bhakoot zero par nikla ya Manglik ka sawaal utha, to peeche hatne ke liye sirf kuch din bachte hain. [Kundli matching](/matching) mein paanch minute lagte hain — woh pehle nipta lena hi theek hai, aur kam score ko faisla mat samjhiye: bands aur parihar [kitne gun milne chahiye](/blog/kitne-gun-milne-chahiye) mein khol kar rakhe gaye hain.",
     },
     {
       type: "p",
-      text: "Agar abhi rishta pakka nahi hua hai aur sawaal yeh hai ki shaadi ka daur kab aayega, to woh muhurat se alag cheez hai. Apni kundli mein 7th house, Shukra-Guru, Navamsa aur chal rahi dasha ko saath padhne ka tarika [kundli se shaadi ki umar](/blog/kundli-se-shaadi-ki-umar) mein step by step diya gaya hai. Muhurat tab kaam aata hai jab date chunni ho; woh guide tab kaam aati hai jab yeh samajhna ho ki date dhoondhne ka samay aa bhi gaya hai ya nahi.",
+      text: "Agar rishta abhi tay hi nahi hua aur ghar mein sawaal yeh hai ki shaadi ka daur kab aayega, to woh panchang ka sawaal hai hi nahi. Apni kundli mein 7th bhav, Shukra-Guru, Navamsa aur chal rahi dasha ko saath padhne ki worksheet [kundli se shaadi ki umar](/blog/kundli-se-shaadi-ki-umar) mein step by step di gayi hai. Yeh page tab kaam aata hai jab tarikh chunni ho; woh guide tab, jab yeh samajhna ho ki tarikh dhoondhne ka samay aaya bhi hai ya nahi.",
     },
     {
       type: "h2",
-      text: "Kya avoid karein",
+      text: "Chhah galtiyan jo season band hote waqt hoti hain",
     },
     {
       type: "ul",
       items: [
-        "Ek list se tarikh aur doosri se time mila dena. Isse galat window ban jaati hai. Ek panchang chunein aur usi par tike rahein — is page ki main table Drik ke New Delhi time par hai.",
-        "Bhor wali dates (1 aur 3 March) ko agle calendar din ki date samajh kar card chhapwa dena. Panchang din sooryoday se sooryoday tak hota hai.",
-        "15 March ya uske baad ki koi tarikh pakad lena yeh soch kar ki 'mahine ke aakhir mein bhi to din hoga'. Meena Kharmas 14 April tak chalta hai; agli shaadi ki tarikh 18 April hai.",
-        "Sabse chhoti window (3 March) par poori vidhi fit karne ki koshish karna.",
-        "New Delhi ka time apne shehar mein seedha utha lena, khaas kar jab window bhor mein ho.",
-        "Pandit se baat karne se pehle hall, caterer aur band ka advance de dena. Lagna shuddhi ke baad tarikh badal sakti hai.",
+        "Do alag almanac mila dena — ek se tarikh, doosre se ghadi. Yahan ki poori table sirf Drik ke New Delhi time par khadi hai.",
+        "1 aur 3 March ki bhor waali windows ko agle calendar din ke naam par chhapwa dena, jabki panchang ka din sooryoday se ginnaa jaata hai.",
+        "Yeh maan lena ki 'mahine ke aakhir mein bhi koi na koi din nikal hi aayega'. 15 March se Kharmas 14 April tak chalta hai, aur uske baad bhi agli tarikh 18 April hai.",
+        "3 March ki sabse tang window mein poori vidhi thoons dena.",
+        "Kharmas ke chaar hafte 'khaali waqt' samajh kar baith jaana, jabki hall aur purohit ki baat-cheet ke liye yahi sabse khula daur hota hai.",
+        "Purohit se baat hone se pehle hi hall aur band ko paisa de dena, jabki lagna shuddhi ke baad din badal sakta hai.",
       ],
     },
     {
       type: "h2",
-      text: "City aur time zone ka dhyaan rakhein",
+      text: "Deadline aur shehar: 14 March ka time kahan tak chalta hai",
+    },
+    {
+      type: "p",
+      text: "March mein shehar ka sawaal ek alag mod le leta hai, kyunki season ki aakhri window — 14 March waali — theek New Delhi ke sooryoday par, 15 March subah 06:31 baje khatam hoti hai. Yani uska ant koi chuni hui ghadi nahi, balki ek khagolik ghatna hai. Jahan sooryoday pehle hota hai, wahan woh window ghadi par bhi pehle band ho jaayegi.",
     },
     {
       type: "ul",
       items: [
-        "Is page ke sab time New Delhi aur IST mein hain. Sooryoday poorab-paschim ke hisaab se badalta hai, isliye Kolkata, Ahmedabad, Mumbai ya Chennai mein window thodi aage-peeche ho sakti hai.",
-        "Tarikh aksar poore North India mein same rehti hai, par clock time city ke hisaab se nikalwana chahiye.",
-        "Meena Sankranti ka moment (15 March, 07:04 AM) poore India mein ek hi rehta hai, kyunki woh ek khagolik ghatna hai. Punya kaal sooryoday se juda hota hai, isliye woh shehar ke hisaab se badalta hai.",
-        "Videsh mein shaadi ho to local time zone ke hisaab se muhurat pandit se dobara nikalwayein; IST time seedha mat utha lein.",
-        "Ek personal kundli match zaroor karwayein. Panchang sab ke liye ek jaisa hai; aapki kundli nahi.",
+        "Sab kuch raajdhani ke sooryoday se bandha hua hai, aur woh poorab ke shehron mein jaldi hota hai, paschim mein der se.",
+        "North India mein tarikh apni jagah par rehti hai; dobara nikalwana sirf ghadi ka aankda padta hai.",
+        "Meena Sankranti ka moment, 15 March subah 07:04, poore desh ke liye ek hi hai; woh aakash ki ghatna hai, ghadi ki nahi. Uska punya kaal sooryoday se bandha hai, isliye woh shehar ke saath khisakta hai.",
+        "Desh ke bahar shaadi ho to IST ke number waise ke waise mat le jaaiye — muhurat wahan ke time zone par naye sire se banta hai.",
+        "Panchang ek shehar ke sab gharon ke liye ek hi rehta hai; kundli nahi. Us milaan ke liye alag baithna hi padta hai.",
       ],
     },
     {
@@ -9172,7 +9215,7 @@ const march2027ShaadiMuhurat: Post = {
     },
     {
       type: "p",
-      text: "Meena Kharmas 14 April 2027 ko dopahar 03:33 PM par khatam hota hai, par us din aur uske agle teen din par panchang ko shubh nakshatra, yoga ya karana nahi milta. Isliye season ki agli tarikh Sunday 18 April hai, jiska Drik muhurat subah 06:05 se raat 09:58 tak hai (Uttara Phalguni nakshatra). April mein kul 9 tarikh hain, sab 18 se 28 April ke beech — har ek ka time, nakshatra, tithi aur window ki lambai [April 2027 shaadi muhurat](/blog/april-2027-shaadi-muhurat) mein hai. Uske baad May 2027 saal ka sabse khula mahina hai jisme 18 tarikh hain. Mahine-dar-mahine poori list [Vivah Muhurat 2027](/blog/vivah-muhurat-2027) mein hai.",
+      text: "Meena Kharmas 14 April 2027 ko dopahar 03:33 PM par khatam hota hai, par us din aur uske agle teen din par panchang ko shubh nakshatra, yoga ya karana nahi milta. Isliye season ki agli tarikh Sunday 18 April hai, jiska Drik muhurat subah 06:05 se raat 09:58 tak hai (Uttara Phalguni nakshatra). April mein kul 9 tarikh hain, sab 18 se 28 April ke beech — har ek ka time, nakshatra, tithi aur window ki lambai [April 2027 shaadi muhurat](/blog/april-2027-shaadi-muhurat) mein hai. Uske baad May 2027 saal ka sabse khula mahina hai jisme 18 tarikh hain. Saal ke baaki mahinon ki ginti ek jagah [Vivah Muhurat 2027](/blog/vivah-muhurat-2027) par rakhi hai.",
     },
     {
       type: "p",
@@ -9180,11 +9223,11 @@ const march2027ShaadiMuhurat: Post = {
     },
     {
       type: "h2",
-      text: "Bottom line",
+      text: "Samet kar ek jagah",
     },
     {
       type: "p",
-      text: "March 2027 mein shaadi ki 7 confirmed tarikh hain — 1, 2, 3, 4, 9, 10 aur 14 March — jin par Drik Panchang (New Delhi) aur GaneshaSpeaks dono sehmat hain. Saari tarikhein mahine ke pehle aadhe hisse mein hain, kyunki 15 March ko subah 07:04 par Meena Sankranti ke saath Kharmas shuru ho jaata hai aur 14 April tak chalta hai. Sabse lambi window 10 March ki hai, sabse chhoti 3 March ki, aur Sunday 14 March ikloti weekend date hone ke saath season ki aakhri tarikh bhi hai. Pehle [kundli milan](/matching) karein, phir 2-3 tarikh shortlist karke apne pandit se apne shehar ka time aur lagna shuddhi confirm karwayein.",
+      text: "March 2027 season ka aakhri mahina hai, aur uski poori list pehle chaudah dinon mein simat jaati hai: 1, 2, 3, 4, 9, 10 aur 14 March, jin par Drik Panchang aur GaneshaSpeaks ke beech koi mat-bhed nahi hai. 15 March ki subah 07:04 par Meena Sankranti ke saath Kharmas lagta hai aur 14 April tak chalta hai. Lambai mein 10 March sabse khula din hai aur 3 March sabse tang. Sunday 14 March do wajah se khaas hai — woh mahine ki ikloti weekend date bhi hai aur season ki aakhri tarikh bhi, isliye us par demand sabse zyada rehti hai. Kram wahi rakhein: [kundli milan](/matching) pehle, do-teen tarikh ki shortlist baad mein, aur advance purohit ki haan ke baad.",
     },
   ],
   faqs: [
@@ -9217,12 +9260,12 @@ const march2027ShaadiMuhurat: Post = {
       a: "Holashtak Phalguna Shukla Ashtami se Purnima tak maana jaata hai, aur 2027 mein Ashtami 15 March ko subah 10:50 AM se shuru hoti hai. 14 March ki muhurat window 15 March ki subah 06:31 par hi khatam ho jaati hai. Kuch panchang Holashtak 14 March se hi gin lete hain, isliye jin gharon mein yeh niyam sakhti se maana jaata hai, woh apne purohit se confirm kar lein.",
     },
     {
-      q: "Kya yeh time mere shehar ke liye bhi same hai?",
-      a: "Nahi. Yeh time New Delhi, IST ke hain. Sooryoday shehar ke hisaab se badalta hai, isliye doosre shehar mein window thodi aage-peeche hogi. Apne shehar ka exact time aur dono ki kundli ke hisaab se lagna shuddhi pandit se karwayein.",
+      q: "Kya March ki yeh windows mere shehar mein bhi wahi rahengi?",
+      a: "Tarikh nahi badlegi, ghadi ka time badlega. Is page ka har time New Delhi ke sooryoday se juda hai, aur sooryoday har shehar mein alag hota hai. 1 aur 3 March ki bhor waali windows par yeh farak sabse zyada maayne rakhta hai — un dates par apne shehar ka time aur lagna shuddhi dono purohit se karwa lein.",
     },
     {
-      q: "Muhurat se pehle kundli milan zaroori hai?",
-      a: "Zyaadatar parivaar pehle kundli milan karte hain, phir muhurat shortlist karte hain, aur aakhir mein pandit se lagna shuddhi karwaate hain. Milan aap [free kundli matching](/matching) tool par kuch minute mein kar sakte hain, aur Manglik check [alag se](/manglik) hota hai.",
+      q: "Season band hone wala hai, to kya kundli milan skip kiya ja sakta hai?",
+      a: "Nahi, aur March mein to bilkul nahi. Agar Nadi, Bhakoot ya Manglik ka sawaal 14 March ke kareeb khula to peeche hatne ke liye din hi nahi bachenge, aur agli tarikh 18 April hogi. [Free kundli matching](/matching) mein paanch minute lagte hain — use shortlist banane se pehle hi nipta lena chahiye.",
     },
   ],
 };
@@ -9481,21 +9524,21 @@ const april2027ShaadiMuhurat: Post = {
     "April 2027 mein shaadi ki 9 shubh tarikh hain, sab 18 se 28 April ke beech: har din ka muhurat time, nakshatra aur tithi. 1-14 April Kharmas mein band hai.",
   keyword: "april 2027 shaadi muhurat",
   published: "2026-12-14",
-  updated: "2026-12-14",
+  updated: "2026-12-18",
   intro:
     "April 2027 mein shaadi ki 9 shubh tarikh hain: 18, 19, 21, 23, 24, 25, 26, 27 aur 28 April. Saari tarikhein mahine ke aakhri do hafton mein hain, kyunki 1 se 14 April tak Surya Meen rashi mein rehta hai — yani Kharmas — aur us daur mein North Indian panchang vivah muhurat dete hi nahi. Mesha Sankranti 14 April ko dopahar 03:33 PM par hoti hai, par 15 April par shubh nakshatra nahi milta aur 16-17 April par karana ashubh hai, isliye season Sunday 18 April se khulta hai. Neeche har tarikh ka muhurat time (New Delhi, IST), nakshatra aur tithi ek table mein hai, saath mein har window ki lambai, teen weekend dates, aadhi raat paar karti window kaise padhni hai, aur 9 mein se apne parivaar ke liye sahi date kaise chunein. Pichhle mahine ki list [March 2027 shaadi muhurat](/blog/march-2027-shaadi-muhurat) mein hai aur poore saal ki [Vivah Muhurat 2027](/blog/vivah-muhurat-2027) par.",
   body: [
     {
       type: "h2",
-      text: "Short answer: April 2027 mein shaadi ki kitni shubh tarikh hain?",
+      text: "April 2027: nau tarikh, gyaarah din mein",
     },
     {
       type: "p",
-      text: "April 2027 mein shaadi ki 9 shubh tarikh hain — 18, 19, 21, 23, 24, 25, 26, 27 aur 28 April (Drik Panchang, New Delhi). Mahine ke pehle 17 din mein ek bhi date nahi hai: 1 se 14 April tak Meena Kharmas chalta hai, aur 15 se 17 April tak nakshatra aur karana ki shart poori nahi hoti. Sabse lambi window Sunday 18 April ki hai, lagbhag 15 ghante 53 minute, subah 06:05 se raat 09:58 tak. Sabse chhoti Saturday 24 April ki hai, sirf 1 ghanta 9 minute, subah 05:47 se 06:56 tak. Teen tarikhein weekend par hain — 18, 24 aur 25 April. Final time aur lagna shuddhi apne pandit se confirm karein.",
+      text: "Nau din, aur woh sab 18 se 28 April ke beech ghus jaate hain — 18, 19, 21, 23, 24, 25, 26, 27 aur 28 April (Drik Panchang, New Delhi). Mahine ke pehle sattarah din poore khaali jaate hain: 14 April tak Meena Kharmas chalta hai, aur 15 se 17 April par nakshatra aur karana ki shart poori nahi hoti. Lambai mein zameen-aasmaan ka farak hai — Sunday 18 April lagbhag 15 ghante 53 minute khula rehta hai, jabki Saturday 24 April par sirf 1 ghanta 9 minute milta hai. Weekend teen baar aata hai: 18, 24 aur 25 April. Clock time aur lagna shuddhi purohit se karwaana zaroori hai.",
     },
     {
       type: "h2",
-      text: "April 2027 vivah muhurat: poori table (New Delhi, IST)",
+      text: "Season dobara khulne ke baad ki nau tarikh (New Delhi, IST)",
     },
     {
       type: "p",
@@ -9522,11 +9565,11 @@ const april2027ShaadiMuhurat: Post = {
     },
     {
       type: "h2",
-      text: "Har tarikh ko practically kaise padhein",
+      text: "Nau windows: ek ghante se lekar poore din tak",
     },
     {
       type: "p",
-      text: "Sirf tarikh dekhkar hall book mat kijiye. Window kitni lambi hai aur din ka kaunsa hissa hai, yeh utna hi zaroori hai, kyunki pheron aur kanyadaan ke liye pandit ko poora samay chahiye. Neeche har din ki window ki lambai Drik ke New Delhi time se nikaali gayi hai:",
+      text: "April ki nau dates ek jaisi bilkul nahi hain. Ek taraf 18 April hai jisme poora din ujaale mein khula padta hai, doosri taraf 24 April jisme ek ghanta nau minute milta hai — aur dono par wahi vidhi nahi ho sakti. Kanyadaan aur pheron ke liye purohit ko ek lamba, bina kate hue block chahiye hota hai, isliye lambai dekhe bina hall book karna is mahine mein sabse bada jokhim hai. Nau dinon ka hisaab Drik ke New Delhi aankdon par naapa gaya hai:",
     },
     {
       type: "ul",
@@ -9625,42 +9668,42 @@ const april2027ShaadiMuhurat: Post = {
     {
       type: "ul",
       items: [
-        "Drik Panchang (drikpanchang.com) ka '2027 Hindu Marriage Dates with Muhurat' page, New Delhi ke liye — yeh hamara primary source hai. Yeh April 2027 ke liye 9 shubh din deta hai aur har rejected din ke saamne wajah bhi likhta hai (prohibited solar month, prohibited karana, prohibited yoga, ya shubh nakshatra ka na milna). 14 December 2026 ko dobara padha gaya.",
+        "Har timing Drik Panchang (drikpanchang.com) ke '2027 Hindu Marriage Dates with Muhurat' page se li gayi hai, New Delhi par set karke. Yeh April 2027 ke liye 9 shubh din deta hai aur har rejected din ke saamne wajah bhi likhta hai (prohibited solar month, prohibited karana, prohibited yoga, ya shubh nakshatra ka na milna). 14 December 2026 ko dobara padha gaya.",
         "Cross-check ke liye yahi 9 tarikhein, wahi nakshatra aur wahi tithi hamare saal wale page [Vivah Muhurat 2027](/blog/vivah-muhurat-2027) ki April table mein bhi hain. Us page par sirf woh dates rakhi gayi hain jin par Drik Panchang aur GaneshaSpeaks dono sehmat hain — April mein aisi koi date nahi hai jo sirf ek list par ho.",
         "Mesha Sankranti ka moment do jagah se milaaya gaya: Drik Panchang 14 April 2027 ko dopahar 03:33 PM deta hai (New Delhi), aur ProKerala wahi moment 03:23 PM batata hai. Tarikh par dono sehmat hain, aur dono ke hisaab se Kharmas usi dopahar khatam hota hai.",
       ],
     },
     {
       type: "p",
-      text: "Ek convention note, kyunki isse list badal jaati hai: yeh ek North Indian, Purnimant list hai aur sirf panchang shuddhi karti hai. Yeh tithi, nakshatra, yoga, karana aur saur maas dekhti hai — lagna shuddhi nahi karti, aur ladka-ladki ki kundli ke baare mein isse kuch pata nahi chalta. Tamil, Bengali, Marathi aur Mithila panchang apne niyam lagaate hain aur unki April list alag ho sakti hai. Panchang publisher apne page update bhi karte hain, isliye booking se pehle source dobara dekh lena samajhdari hai.",
+      text: "Ek convention note, kyunki isse list badal jaati hai: yeh ek North Indian, Purnimant list hai aur sirf panchang shuddhi karti hai. Yeh tithi, nakshatra, yoga, karana aur saur maas dekhti hai — lagna shuddhi nahi karti, aur ladka-ladki ki kundli ke baare mein isse kuch pata nahi chalta. Tamil, Bengali, Marathi aur Mithila panchang apne niyam lagaate hain aur unki April list alag ho sakti hai. Panchang ki websites apne page bina soochna ke badal bhi deti hain, isliye hall pakka karne se pehle source ek baar aur dekh lena chahiye.",
     },
     {
       type: "h2",
-      text: "9 mein se sahi tarikh kaise chunein",
+      text: "Gyaarah din mein nau shaadiyan: booking ki race",
     },
     {
       type: "p",
-      text: "Muhurat sirf yeh batata hai ki aasmaan kab anukool maana jaata hai. Yeh nahi batata ki ladka-ladki ka milan kaisa hai. Isliye zyaadatar parivaar yeh kram follow karte hain:",
+      text: "April ka asli dabaav ginti se nahi, ghanepan se aata hai. Nau tarikh gyaarah dinon mein baithi hain, yani ek hi ilaake ke hall, purohit, caterer aur band us hafte ek saath bik jaate hain. Season chaar hafte band rehne ke baad khulta hai, isliye jin gharon ne March mein date nahi pakdi thi, woh sab bhi isi khidki par aate hain. Faisla usi kram se nikalta hai, par is mahine mein backup date rakhna lagbhag zaroori hai.",
     },
     {
       type: "ul",
       items: [
-        "Pehle kundli milan karein. Dono ki janam tarikh, samay aur jagah [free kundli matching](/matching) tool mein daalein aur 36 gun ke saath har koot dekhein. Score kam aaye to ghabraayein nahi — [kitne gun milne chahiye](/blog/kitne-gun-milne-chahiye) mein bands aur parihar samjhaaye gaye hain.",
-        "Manglik alag se dekhein. Yeh 36 gun ka hissa nahi hai; dono ke liye [Manglik check](/manglik) alag se karein.",
-        "Rasmon ke hisaab se window chunein. Din ki shaadi ke liye 18 aur 28 April; shaam-raat ke pheron ke liye 19, 21 aur 25 April; subah ya bhor ki chhoti rasm ke liye 23, 24, 26 aur 27 April.",
-        "Mehmaanon ka safar jodein. Weekend sirf 18, 24 aur 25 April par hai, aur 24 April ki window bahut chhoti hai. Door se aane walon ko chhutti ka intezaam pehle se batana padega.",
-        "Do din ki rasmein hain to jod dekhein — 25-26 April ya 27-28 April lagataar lambi window dete hain.",
-        "Apne shehar ka time nikalwayein. Yeh sab time New Delhi ke hain; doosre shehar mein sooryoday badalne se window thodi aage-peeche hoti hai.",
-        "2-3 tarikh shortlist karke family pandit ke paas le jaayein. Woh dono kundli dekhkar lagna shuddhi karenge aur ek tarikh final karenge. Uske baad hi hall aur caterer book karein.",
+        "Milan se shuruaat karein. Dono ki janam detail [free kundli matching](/matching) mein daalkar aath kooton ka breakdown nikaalein. Kam score ko faisla mat samjhiye — bands aur parihar [kitne gun milne chahiye](/blog/kitne-gun-milne-chahiye) mein khol kar rakhe gaye hain.",
+        "Manglik ki ginti aath kooton se bahar hoti hai, isliye [Manglik check](/manglik) dono ke liye alag se chalana padta hai.",
+        "Vidhi ke hisaab se chhantein. Dopahar ki shaadi: 18 aur 28 April. Shaam se raat tak ke phere: 19, 21 aur 25 April. Subah ya bhor ki chhoti rasm: 23, 24, 26 aur 27 April.",
+        "Mehmaanon ki chhutti ka hisaab bhi lagaayein. Weekend sirf 18, 24 aur 25 April par aata hai, aur 24 April ki window itni tang hai ki weekend hona bhi kaam nahi aata.",
+        "Rasmein do dinon mein hain to jod uthaaiye — 25-26 April aur 27-28 April lagataar lambi window dete hain.",
+        "Apne shehar ka time alag se nikalwayein, khaas kar bhor waali dates par — yahan sab kuch New Delhi ke sooryoday par tika hai.",
+        "Ek nahi, do tarikh purohit ke saamne rakhein. Is mahine pehli pasand ka hall na milna aam baat hai, aur lagna shuddhi ke baad bhi date khisak sakti hai.",
       ],
     },
     {
       type: "h2",
-      text: "Pehle milan, phir muhurat",
+      text: "Season khulte hi booking: pehle milan, phir paisa",
     },
     {
       type: "p",
-      text: "Kai parivaar ulta kar dete hain: pehle hall book, phir kundli. Agar baad mein Nadi ya Bhakoot mein zero nikle, ya Manglik ki baat uthe, to booking aur rishta dono par dabaav aa jaata hai. Kundli milan sirf kuch minute ka kaam hai, isliye date pakki karne se pehle [kundli matching](/matching) kar lein, aur dono ki [free kundli](/kundli) bana kar chart bhi saath rakh lein — pandit ke saamne baat tezi se aage badhti hai.",
+      text: "Season khulne ki jaldbaazi mein kram ulta ho jaata hai: advance pehle, kundli baad mein. Phir agar Nadi ya Bhakoot zero par nikle ya Manglik ka sawaal khada ho jaaye, to gyaarah din ki tangi mein doosri date dhoondhna aasaan nahi rehta. [Kundli matching](/matching) mein paanch minute lagte hain, aur dono ki [free kundli](/kundli) bhi saath bana lena behtar hai — purohit ke saamne baat tezi se aage badhti hai.",
     },
     {
       type: "p",
@@ -9668,31 +9711,35 @@ const april2027ShaadiMuhurat: Post = {
     },
     {
       type: "h2",
-      text: "Kya avoid karein",
+      text: "Chhah galtiyan jo season khulte hi hoti hain",
     },
     {
       type: "ul",
       items: [
-        "Ek list se tarikh aur doosri se time mila dena. Ek panchang chunein aur usi par tike rahein — is page ki table Drik ke New Delhi time par hai.",
-        "Bhor wali window (23, 24 aur 27 April) ko agle calendar din ki date samajh kar card chhapwa dena. Panchang din sooryoday se sooryoday tak hota hai.",
-        "1 se 17 April mein koi 'achha din' khud chun lena yeh soch kar ki Kharmas 14 April ko khatam ho jaata hai. 15, 16 aur 17 April par panchang ko nakshatra aur karana nahi milte.",
-        "24 April ki 1 ghante 9 minute wali window par poori vidhi fit karne ki koshish karna.",
-        "New Delhi ka time apne shehar mein seedha utha lena, khaas kar jab window bhor mein ho.",
-        "Pandit se baat karne se pehle hall, caterer aur band ka advance de dena. Lagna shuddhi ke baad tarikh badal sakti hai.",
+        "Ek almanac se tarikh aur doosre se ghadi uthaa lena. Is page ki table poori tarah Drik ke New Delhi aankdon par bani hai.",
+        "23, 24 aur 27 April ki bhor waali windows ko agle calendar din ke naam par chhapwa dena, jabki panchang ka din sooryoday se ginnaa jaata hai.",
+        "1 se 17 April mein se koi din khud 'achha' maan lena, yeh soch kar ki Kharmas to 14 April ko khatam ho hi gaya. 15, 16 aur 17 April par panchang ko nakshatra aur karana nahi milte.",
+        "24 April ke ek ghante nau minute mein poori vidhi thoons dena.",
+        "Bina backup date ke gyaarah din ki bheed mein utar jaana; pehli pasand ka hall is hafte aksar pehle hi bik chuka hota hai.",
+        "Lagna shuddhi se pehle hi caterer aur band ka token bhar dena, jabki uske baad tarikh aage-peeche ho sakti hai.",
       ],
     },
     {
       type: "h2",
-      text: "City aur time zone ka dhyaan rakhein",
+      text: "Bhor wali windows aur shehar ka sooryoday",
+    },
+    {
+      type: "p",
+      text: "April ki aadhi list bhor ke aas-paas khulti ya band hoti hai — 23 April ki doosri window 04:20 par shuru hoti hai, 24 April ki 06:56 par khatam, aur 28 April ki 05:43 se chalti hai. Yeh saare kinare sooryoday se bandhe hain, aur sooryoday hi woh cheez hai jo shehar badalne par sabse pehle khisakti hai. Isliye is mahine Delhi ka time apne shehar mein utha lena sirf approximation nahi, galti ban jaata hai.",
     },
     {
       type: "ul",
       items: [
-        "Is page ke sab time New Delhi aur IST mein hain. Sooryoday poorab-paschim ke hisaab se badalta hai, isliye Kolkata, Ahmedabad, Mumbai ya Chennai mein window thodi aage-peeche ho sakti hai.",
-        "Tarikh aksar poore North India mein same rehti hai, par clock time apne shehar ke hisaab se nikalwana chahiye.",
-        "Mesha Sankranti ka moment (14 April, 03:33 PM) poore India mein ek hi rehta hai, kyunki woh ek khagolik ghatna hai. Sooryoday se judi windows shehar ke hisaab se badalti hain.",
-        "Videsh mein shaadi ho to local time zone ke hisaab se muhurat pandit se dobara nikalwayein; IST time seedha mat utha lein.",
-        "Ek personal kundli match zaroor karwayein. Panchang sab ke liye ek jaisa hai; aapki kundli nahi.",
+        "Yeh saare aankde raajdhani ke sooryoday par khade hain — aur sooryoday hi woh cheez hai jo shehar badalte hi sabse pehle sarakti hai.",
+        "Tarikh poore ilaake mein apni jagah rehti hai. Jo badalta hai woh ghadi ka number hai, aur wahi apne shehar ke liye poochhna hota hai.",
+        "Mesha Sankranti ka moment, 14 April dopahar 03:33, poore desh ke liye ek hi hai; woh aakash ki ghatna hai. Par usse aage ki saari windows sooryoday par tiki hain, aur wahi shehar ke saath sarakta hai.",
+        "Videsh mein shaadi ho to IST ke number wahan chalte hi nahi; muhurat us mulk ke time zone par dobara banwana padta hai.",
+        "Ek panchang poore mohalle ke liye chalta hai, par kundli har jodi ki alag hoti hai. Uska koi shortcut nahi hai.",
       ],
     },
     {
@@ -9701,7 +9748,7 @@ const april2027ShaadiMuhurat: Post = {
     },
     {
       type: "p",
-      text: "April ke aakhir se season poori raftaar pakad leta hai. May 2027 saal ka sabse khula mahina hai jisme 18 tarikh hain, aur 9 May ko Akshaya Tritiya bhi usi list mein hai. June mein 16 tarikh hain. Yani agar April ki nau mein se koi date fit nahi baith rahi, to agle do mahine mein choice kaafi zyada hai. Mahine-dar-mahine poori list [Vivah Muhurat 2027](/blog/vivah-muhurat-2027) mein hai.",
+      text: "April ke aakhir se season poori raftaar pakad leta hai. May 2027 saal ka sabse khula mahina hai jisme 18 tarikh hain, aur 9 May ko Akshaya Tritiya bhi usi list mein hai. June mein 16 tarikh hain. Yani agar April ki nau mein se koi date fit nahi baith rahi, to agle do mahine mein choice kaafi zyada hai. Baaki mahinon ki tarikhein ek hi jagah [Vivah Muhurat 2027](/blog/vivah-muhurat-2027) par mil jaati hain.",
     },
     {
       type: "p",
@@ -9709,11 +9756,11 @@ const april2027ShaadiMuhurat: Post = {
     },
     {
       type: "h2",
-      text: "Bottom line",
+      text: "Samet kar ek jagah",
     },
     {
       type: "p",
-      text: "April 2027 mein shaadi ki 9 shubh tarikh hain — 18, 19, 21, 23, 24, 25, 26, 27 aur 28 April — aur saari mahine ke aakhri do hafton mein hain. 1 se 14 April tak Meena Kharmas chalta hai, aur 15 se 17 April par nakshatra aur karana ki shart poori nahi hoti, isliye season Sunday 18 April se khulta hai. Sabse lambi window 18 April ki hai (lagbhag 15 ghante 53 minute), sabse chhoti 24 April ki (1 ghanta 9 minute), aur weekend par teen dates hain: 18, 24 aur 25 April. Yeh list panchang shuddhi hai, lagna shuddhi nahi — isliye pehle [kundli milan](/matching) karein, phir 2-3 tarikh shortlist karke apne pandit se apne shehar ka time aur lagna shuddhi confirm karwayein.",
+      text: "April woh mahina hai jisme season chaar hafte band rehne ke baad dobara khulta hai, aur poori list gyaarah dinon mein simti hui hai: 18, 19, 21, 23, 24, 25, 26, 27 aur 28 April. Meena Kharmas 14 April tak chalta hai, aur 15 se 17 April par nakshatra aur karana ki shart poori nahi hoti, isliye pehli tarikh Sunday 18 April ban jaati hai — jo mahine ki sabse khuli window bhi hai. Sabse tang 24 April hai, sirf ek ghanta nau minute. Weekend teen baar aata hai, par unme se do ki window seedhi nahi hai. Is mahine ki do khaas saawdhaaniyan: aadhi raat paar karti windows ko card par theek likhna, aur gyaarah din ki bheed mein ek backup date rakhna. Panchang sirf din shuddh karta hai, lagna nahi — isliye [kundli milan](/matching) pehle, shortlist baad mein, aur advance purohit ki haan ke baad.",
     },
   ],
   faqs: [
@@ -9746,8 +9793,8 @@ const april2027ShaadiMuhurat: Post = {
       a: "Haan. Yeh list panchang shuddhi hai — isme tithi, nakshatra, yoga, karana aur saur maas dekhe jaate hain, lekin na lagna shuddhi hoti hai aur na ladka-ladki ki kundli. Isliye date shortlist karne se pehle [kundli matching](/matching) karein, [kitne gun milne chahiye](/blog/kitne-gun-milne-chahiye) padh lein, aur final tarikh apne purohit se confirm karwayein.",
     },
     {
-      q: "Kya yeh time mere shehar ke liye bhi same hai?",
-      a: "Nahi. Yeh time New Delhi, IST ke hain. Sooryoday shehar ke hisaab se badalta hai, isliye doosre shehar mein window thodi aage-peeche hogi. Apne shehar ka exact time aur dono ki kundli ke hisaab se lagna shuddhi apne pandit se karwayein.",
+      q: "Kya April ki yeh windows mere shehar mein bhi wahi rahengi?",
+      a: "Din wahi rehta hai; khisakta sirf ghadi ka time hai. Yahan ke aankde New Delhi ke sooryoday par tike hain, aur sooryoday shehar ke saath khisakta hai. 24 April par window sirf ek ghanta nau minute ki hai, isliye wahan yeh farak sabse zyada maayne rakhta hai — apne shehar ka time aur lagna shuddhi dono purohit se karwa lein.",
     },
   ],
 };

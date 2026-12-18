@@ -9,6 +9,7 @@
     "typecheck": "next typegen && tsc --noEmit"
   },
   "dependencies": {
+    "@astrojanta/astro": "*",
     "@astrojanta/shared": "*",
     "@tanstack/react-query": "^5.104.1",
     "clsx": "^2.1.1",
