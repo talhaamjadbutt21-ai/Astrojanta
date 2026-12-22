@@ -2171,9 +2171,9 @@ const rashifal2027: Post = {
     "Mesh se Meen tak varshik rashifal 2027: Guru Kark (25 Jan–26 Jun), Shani Mesh (3 Jun). Har rashi ka career, shaadi, dhan, Sade Sati, upay.",
   keyword: "rashifal 2027",
   published: "2026-11-05",
-  updated: "2026-12-18",
+  updated: "2026-12-22",
   intro:
-    "Yeh Mesh se Meen tak ka varshik rashifal 2027 yearbook hai — har rashi ke liye career, shaadi, dhan, health aur short upay. Saal ke do bade gochar yahan bhi hain (Guru 25 January–26 June Kark uchch; Shani 3 June ko Mesh), lekin life areas ka overview [Saal 2027 kaisa rahega](/blog/saal-2027-kaisa-rahega) mein alag se padha gaya hai. Apni Chandra rashi chuniye; neeche har rashi ka section hai. Vedic (sidereal, Lahiri).",
+    "Yeh Mesh se Meen tak ka varshik rashifal 2027 yearbook hai — har rashi ke liye career, shaadi, dhan, health aur short upay. Saal ke do bade gochar yahan bhi hain (Guru 25 January–26 June Kark uchch; Shani 3 June ko Mesh), lekin life areas ka overview [Saal 2027 kaisa rahega](/blog/saal-2027-kaisa-rahega) mein alag se padha gaya hai. Mahine ka pehla detailed padhaav [January 2027 rashifal](/blog/january-2027-rashifal) mein hai. Apni Chandra rashi chuniye; neeche har rashi ka section hai. Vedic (sidereal, Lahiri).",
   body: [
     {
       type: "p",
@@ -2182,7 +2182,7 @@ const rashifal2027: Post = {
     { type: "h2", text: "Horoscope 2027 India (Vedic) quick summary" },
     {
       type: "p",
-      text: "In the Vedic (sidereal) zodiac, Jupiter is exalted in Cancer from 25 January to 26 June 2027, and Saturn enters Aries on 3 June before returning to Pisces on 20 October. Find your Vedic moon sign first, then read your sign below.",
+      text: "In the Vedic (sidereal) zodiac, Jupiter is exalted in Cancer from 25 January to 26 June 2027, and Saturn enters Aries on 3 June before returning to Pisces on 20 October. Find your Vedic moon sign first, then read your sign below. For January’s gochar (Mangal vakri, Guru into Kark, [Makar Sankranti 2027](/blog/makar-sankranti-2027)) see the [January 2027 rashifal](/blog/january-2027-rashifal).",
     },
     {
       type: "p",
@@ -2191,7 +2191,7 @@ const rashifal2027: Post = {
     { type: "h2", text: "Is yearbook mein kya-kya hai (aur kya alag page par hai)" },
     {
       type: "p",
-      text: "Yeh page 12 rashi ka yearbook hai. Saal ke life-area overview — career, paisa, shaadi, sehat aur do daur — [Saal 2027 kaisa rahega](/blog/saal-2027-kaisa-rahega) mein alag se hai. Yearbook slow planets par tikta hai: Saturn (~2.5 years/sign), Jupiter (~1 year/sign) aur Rahu–Ketu (~18 months/sign pair). 2027 mein yeh sab active hain:",
+      text: "Yeh page 12 rashi ka yearbook hai. Saal ke life-area overview — career, paisa, shaadi, sehat aur do daur — [Saal 2027 kaisa rahega](/blog/saal-2027-kaisa-rahega) mein alag se hai. January ka masik breakdown — har rashi ke liye career, paisa, rishte aur upay — [January 2027 rashifal](/blog/january-2027-rashifal) mein hai. Yearbook slow planets par tikta hai: Saturn (~2.5 years/sign), Jupiter (~1 year/sign) aur Rahu–Ketu (~18 months/sign pair). 2027 mein yeh sab active hain:",
     },
     {
       type: "ul",
@@ -2224,7 +2224,11 @@ const rashifal2027: Post = {
         ],
         ["Guru (Jupiter) turns vakri", "Sunday 13 December 2026, ~6:00 AM", "about 2°47′ Simha"],
         ["Mangal (Mars) turns vakri", "Sunday 10 January 2027, ~6:30 PM", "about 16°11′ Simha"],
-        ["Guru re-enters Kark (vakri, exalted)", "Monday 25 January 2027, ~1:00–1:30 AM", "Kark (Cancer)"],
+        [
+          "Guru re-enters Kark (vakri, exalted)",
+          "Monday 25 January 2027, 12:52 AM (Drik Panchang, New Delhi)",
+          "Kark (Cancer)",
+        ],
         ["Mangal re-enters Kark (vakri)", "Wednesday 10 March 2027, ~12:30 AM", "Kark (Cancer)"],
         ["Mangal turns margi", "Thursday 1 April 2027, ~7:30 PM", "about 26°41′ Kark"],
         ["Guru turns margi", "Tuesday 13 April 2027, ~8:00 AM", "about 22°45′ Kark"],
@@ -2498,7 +2502,7 @@ const rashifal2027: Post = {
     { type: "h2", text: "Shaadi and vivah yog 2027" },
     {
       type: "p",
-      text: "Jupiter is the main karaka for marriage, so the strongest shaadi windows of 2027 are when Jupiter is exalted (25 January – 26 June) — especially for Kark, Makar, Meen and Vrishchik Moon signs. Many families also avoid fixing wedding muhurats while Jupiter is combust (asta), which is roughly 16 August to 15 September 2027, and during Kharmas (Sun in Dhanu, mid-December to mid-January). Before any rishta is finalised, match both kundlis with the free [kundli milan tool](/matching) and read our [guide to kundli milan online](/blog/kundli-milan-online-free). If Mangal dosha comes up, check your [Manglik status](/manglik) and read what [Manglik dosha really means](/blog/manglik-dosha-meaning) — it is often cancelled.",
+      text: "Jupiter is the main karaka for marriage, so the strongest shaadi windows of 2027 are when Jupiter is exalted (25 January – 26 June) — especially for Kark, Makar, Meen and Vrishchik Moon signs. Many families also avoid fixing wedding muhurats while Jupiter is combust (asta), which is roughly 16 August to 15 September 2027, and during Kharmas (Sun in Dhanu, mid-December to mid-January; Kharmas ends at [Makar Sankranti 2027](/blog/makar-sankranti-2027)). Before any rishta is finalised, match both kundlis with the free [kundli milan tool](/matching) and read our [guide to kundli milan online](/blog/kundli-milan-online-free). If Mangal dosha comes up, check your [Manglik status](/manglik) and read what [Manglik dosha really means](/blog/manglik-dosha-meaning) — it is often cancelled.",
     },
 
     { type: "h2", text: "Rashi anusar upay 2027 (simple remedies)" },
@@ -5007,7 +5011,7 @@ const saal2027KaisaRahega: Post = {
     "Saal 2027 career, paisa, shaadi aur sehat ke hisaab se kaisa? Jan–June Guru uchch, 3 June se Shani Mesh — do daur, life areas, phir rashi notes.",
   keyword: "saal 2027 kaisa rahega",
   published: "2026-11-17",
-  updated: "2026-12-18",
+  updated: "2026-12-22",
   intro:
     "Yeh page saal 2027 ko life areas se padhta hai — naukri, paisa, shaadi, sehat — aur dikhata hai ki saal do dauron mein kyun bat'ta hai: January se June tak Guru Kark mein uchch, aur 3 June se Shani Mesh mein. Har rashi ke short notes yahan hain, lekin rashi-by-rashi poora varshik yearbook [Rashifal 2027](/blog/rashifal-2027) mein hai. Pehle gochar ki IST dates, phir life-area framing, phir Mesh se Meen tak short notes. Sab Vedic (sidereal, Lahiri) system mein.",
   body: [
@@ -5367,7 +5371,7 @@ const saal2027KaisaRahega: Post = {
     {
       type: "ul",
       items: [
-        "January: 10 January se Mangal vakri — jaldi mein property, gaadi ya court ka faisla na lein. 25 January se uchch Guru ka daur shuru.",
+        "January: 10 January se Mangal vakri — jaldi mein property, gaadi ya court ka faisla na lein. 14–15 January par [Makar Sankranti 2027](/blog/makar-sankranti-2027); 25 January se uchch Guru. Poora masik padhaav [January 2027 rashifal](/blog/january-2027-rashifal) mein.",
         "February–March: Guru ke sahare padhai, admission aur rishte ki baat ke liye achha. Mangal 10 March ko Kark mein lautta hai, isliye gusse aur jaldbazi par lagaam.",
         "April: 1 April ko Mangal margi aur 13 April ko Guru margi — ruke kaam aage badhne lagte hain.",
         "May: June se pehle ka aakhri pura mahina; zaroori shuruaat aur bade documents isi mein poore karna samajhdaari hai.",
@@ -8154,7 +8158,7 @@ const january2027ShaadiMuhurat: Post = {
     "January 2027 mein shaadi ki 8 shubh tarikh (15–31 Jan): har din ka muhurat time, nakshatra, tithi. 1–14 Jan kyun band, 24 Jan ka sach, date kaise chunein.",
   keyword: "january 2027 shaadi muhurat",
   published: "2026-12-01",
-  updated: "2026-12-18",
+  updated: "2026-12-22",
   intro:
     "Rishta pakka ho gaya hai aur ghar mein sawaal hai: January 2027 mein shaadi ki shubh tarikh kaunsi hai? Seedha jawab — January mein shaadi ka season 15 tarikh ko khulta hai, aur 15 se 31 January ke beech 8 tarikh aisi hain jin par do alag panchang, Drik Panchang (New Delhi) aur GaneshaSpeaks, dono sehmat hain. Is guide mein har tarikh ka muhurat time, nakshatra aur tithi ek table mein hai, saath mein yeh bhi ki 1 se 14 January band kyun hai, beech ki tarikh kyun chhooti, 24 January sirf ek panchang par kyun hai, aur 8 mein se apne parivaar ke liye sahi date kaise chunein. Poore saal ki list hamare [Vivah Muhurat 2027](/blog/vivah-muhurat-2027) page par hai.",
   body: [
@@ -8164,7 +8168,7 @@ const january2027ShaadiMuhurat: Post = {
     },
     {
       type: "p",
-      text: "Aath — 15, 18, 19, 20, 26, 27, 30 aur 31 January. Yeh woh din hain jo Drik Panchang (New Delhi) aur GaneshaSpeaks, dono ki list mein aate hain. Mahine ka pehla pakhwaada poora khaali jaata hai, kyunki Kharmas 14 January tak chalta hai. Ek nauvi date, 24 January, sirf Drik par milti hai, isliye woh main table se bahar rakhi gayi hai. Clock time har haal mein apne purohit se milwa lein.",
+      text: "Aath — 15, 18, 19, 20, 26, 27, 30 aur 31 January. Yeh woh din hain jo Drik Panchang (New Delhi) aur GaneshaSpeaks, dono ki list mein aate hain. Mahine ka pehla pakhwaada poora khaali jaata hai, kyunki Kharmas 14 January tak chalta hai. Ek nauvi date, 24 January, sirf Drik par milti hai, isliye woh main table se bahar rakhi gayi hai. Clock time har haal mein apne purohit se milwa lein. Mahine ke gochar aur 12 rashi ka padhaav [January 2027 rashifal](/blog/january-2027-rashifal) mein alag se hai.",
     },
     {
       type: "h2",
@@ -9278,7 +9282,7 @@ const makarSankranti2027: Post = {
     "Makar Sankranti 2027 Friday 15 January ko hai — Surya 14 January raat 09:14 PM par Makar mein jaata hai. Delhi punya kaal 07:15 AM se 05:46 PM, city-wise time.",
   keyword: "makar sankranti 2027",
   published: "2026-12-13",
-  updated: "2026-12-13",
+  updated: "2026-12-22",
   intro:
     "Makar Sankranti 2027 India mein Friday, 15 January 2027 ko manai jaayegi. Wajah seedhi hai: Surya sidereal Makar rashi mein Thursday, 14 January 2027 ko raat 09:14 PM IST par pravesh karta hai — yani sooryast ke baad — aur panchang ka niyam hai ki aise mein snan, Surya arghya aur daan ka punya kaal agli subah liya jaata hai. New Delhi ke liye 15 January ka punya kaal 07:15 AM se 05:46 PM tak hai (10 ghante 31 minute) aur maha punya kaal 07:15 AM se 09:00 AM tak (1 ghanta 45 minute). Neeche paanch shehar ka time ek table mein hai, punya kaal aur maha punya kaal ka saaf matlab, ghar par karne wali saral rasmein, aur yeh ki Makar Sankranti ke saath [Kharmas 2026](/blog/kharmas-2026) khatam hone par January 2027 mein shubh kaam kab se shuru ho jaate hain.",
   body: [
@@ -9428,7 +9432,7 @@ const makarSankranti2027: Post = {
     },
     {
       type: "p",
-      text: "Naye ghar mein jaane ki soch rahe hain to griha pravesh ka hisaab thoda alag chalta hai — uske liye chandra maas, nakshatra, tithi aur vaar dekhe jaate hain, aur 2027 ki poori list [Griha Pravesh Muhurat 2027](/blog/griha-pravesh-muhurat-2027) mein hai. Shaadi ki baat chal rahi hai to date shortlist karne se pehle dono ki [kundli milan](/matching) kar lena sabse samajhdari ka kram hai, kyunki hall aur pandit ki booking ke baad baat badalna mushkil ho jaata hai.",
+      text: "Naye ghar mein jaane ki soch rahe hain to griha pravesh ka hisaab thoda alag chalta hai — uske liye chandra maas, nakshatra, tithi aur vaar dekhe jaate hain, aur 2027 ki poori list [Griha Pravesh Muhurat 2027](/blog/griha-pravesh-muhurat-2027) mein hai. Shaadi ki baat chal rahi hai to date shortlist karne se pehle dono ki [kundli milan](/matching) kar lena sabse samajhdari ka kram hai, kyunki hall aur pandit ki booking ke baad baat badalna mushkil ho jaata hai. Sankranti ke aas-paas mahine ka gochar aur 12 rashi ka padhaav [January 2027 rashifal](/blog/january-2027-rashifal) mein hai.",
     },
 
     { type: "h2", text: "Yeh timings kahan se aayi: source aur cross-check" },
@@ -9512,6 +9516,446 @@ const makarSankranti2027: Post = {
     {
       q: "Kya yeh time mere shehar ke liye bhi same hai?",
       a: "Sankranti ka moment (14 January, 09:14 PM) poore India mein same hai, par punya kaal aur maha punya kaal sooryoday-sooryast se bante hain, isliye woh shehar ke hisaab se badalte hain. Upar paanch shehron ki table hai; baaki shehar ka exact time apne panchang ya purohit se confirm kar lein.",
+    },
+  ],
+};
+
+const january2027Rashifal: Post = {
+  slug: "january-2027-rashifal",
+  title: "January 2027 Rashifal: Mesh se Meen, 12 Rashi",
+  h1: "January 2027 Rashifal – Mesh se Meen Tak 12 Rashiyon Ka Masik Rashifal",
+  description:
+    "January 2027 rashifal, Mesh se Meen: 25 Jan Guru Kark mein uchch, 10 Jan se Mangal vakri. Har rashi ka career, paisa, rishte, sehat aur saral upay.",
+  keyword: "january 2027 rashifal",
+  published: "2026-12-22",
+  updated: "2026-12-22",
+  shortAnswer: {
+    heading: "Seedha jawab: January 2027 kaisa rahega?",
+    text: "January 2027 rashifal ka sabse bada gochar 25 January ka hai: vakri Guru Simha se wapas Kark mein aata hai, jahan woh uchch maana jaata hai. 10 January se Mangal Simha mein vakri hota hai, isliye property, gaadi aur court ke faislon mein jaldbazi se bachein. 14 January raat Surya Makar mein jaata hai. Apni Chandra rashi chunein aur padhein. Yeh masik rashifal Chandra rashi (Vedic moon sign) se padha jaata hai — sun sign se nahi.",
+  },
+  intro:
+    "Yeh January 2027 ka masik rashifal hai — Mesh se Meen tak har Chandra rashi ke liye career, paisa, rishte, sehat aur ek saral upay. Mahine ke do slow gochar yahan khol kar rakhe gaye hain: 10 January se Mangal vakri, aur 25 January (raat 12:52 AM) se Guru Kark mein uchch. Poora varshik yearbook [Rashifal 2027](/blog/rashifal-2027) mein hai, aur saal ke life-area overview [saal 2027 kaisa rahega](/blog/saal-2027-kaisa-rahega) mein. Pehle gochar, phir apni rashi. Vedic (sidereal, Lahiri), IST, New Delhi.",
+  body: [
+    { type: "h2", text: "January 2027 ke grah gochar" },
+    {
+      type: "p",
+      text: "Neeche timings Drik Panchang (New Delhi, IST) se hain — round nahi kiye gaye. Slow grah (Guru, Shani, Rahu–Ketu, Mangal) masik mood banate hain; Budh aur Shukra tez chalte hain, isliye unhein table mein dikhaya gaya hai par rashi sections slow grahon par tikte hain.",
+    },
+    {
+      type: "table",
+      head: ["Gochar", "Tarikh aur samay (IST, New Delhi)", "Rashi / note"],
+      rows: [
+        [
+          "Mahine ki shuruaat",
+          "1 Jan 2027",
+          "Surya Dhanu, Budha Dhanu, Shukra Tula, Mangal Simha, Guru Simha (vakri 13 Dec 2026 se), Shani Meena, Rahu Makar, Ketu Kark",
+        ],
+        ["Shukra Vrishchika mein", "Fri 1 Jan, 11:27 PM", "Shukra Tula se Vrishchika"],
+        ["Budha Makara mein", "Sun 10 Jan, 12:39 AM", "Budha Dhanu se Makar"],
+        ["Mangal vakri (Simha)", "Sun 10 Jan, 6:28 PM", "Vakri 1 Apr 2027, 7:36 PM tak"],
+        ["Surya Makara mein", "Thu 14 Jan, 9:14 PM", "Makar Sankranti parv Fri 15 Jan"],
+        ["Guru Karka mein (vakri, uchch)", "Mon 25 Jan, 12:52 AM", "Uchch 26 Jun 2027 tak"],
+        ["Budha Kumbha mein", "Thu 28 Jan, 3:36 AM", "Budha Makar se Kumbh"],
+        ["Shukra Dhanu mein", "Fri 29 Jan, 6:45 PM", "Shukra Vrishchika se Dhanu"],
+      ],
+    },
+    {
+      type: "h3",
+      text: "25 January: Guru vakri hokar Kark mein, uchch",
+    },
+    {
+      type: "p",
+      text: "25 January 2027, raat 12:52 AM IST par Guru (vakri) Simha se wapas Kark mein aata hai. Kark mein Guru uchch maana jaata hai — yeh January ka sabse bada gochar hai, aur 26 June 2027 tak chalta hai. Padhai, santaan, shaadi ki baat aur naye shubh shuruaaton ke liye classical support yahin se shuru hota hai. Pehle 24 din Guru Simha mein vakri tha; 25 January ke baad har rashi ke liye Guru ka ghar ek number peeche shift hota hai (neeche har H3 mein dono phases likhe hain).",
+    },
+    {
+      type: "h3",
+      text: "10 January: Mangal vakri Simha mein (1 April tak)",
+    },
+    {
+      type: "p",
+      text: "10 January 2027, 6:28 PM IST se Mangal Simha mein vakri hota hai aur 1 April 2027, 7:36 PM IST tak vakri rehta hai. Classical salaah seedhi hai: property, gaadi, court aur jaldi gusse wale faisle mein ek baar ruk kar sochein. Kaam rukta nahi — bas haste signature se bachein.",
+    },
+    {
+      type: "h3",
+      text: "14–15 January: Surya Makar mein, Makar Sankranti, Kharmas khatam",
+    },
+    {
+      type: "p",
+      text: "14 January 2027, 9:14 PM IST par Surya Makar mein jaata hai — isi moment par Dhanu [Kharmas 2026](/blog/kharmas-2026) khatam hota hai. Sankranti raat mein hone ki wajah se snan-daan ka parv agle din, Friday 15 January, manaaya jaata hai. Punya kaal, city-wise time aur rasm ka detail [Makar Sankranti 2027](/blog/makar-sankranti-2027) mein hai. Isi subah se vivah muhurat ka season bhi khulta hai.",
+    },
+    {
+      type: "p",
+      text: "January 2027 mein Sade Sati (Shani Meena mein): Kumbh aakhri charan, Meen beech ka charan, Mesh pehla charan. Simha par Ashtama Shani, Dhanu par Kantak Shani. Phase-wise detail [Sade Sati 2027](/blog/sade-sati-2027) mein hai.",
+    },
+
+    { type: "h2", text: "Pehle apni sahi rashi jaanein" },
+    {
+      type: "p",
+      text: "Yeh rashifal Chandra rashi se padha jaata hai — janam ke samay Chandrama jis rashi mein tha. Western sun sign (magazine wala star sign) aur naam ke pehle akshar wali rashi aksar alag hoti hai. Galat rashi padhne se poora mahina ulta lagta hai.",
+    },
+    {
+      type: "p",
+      text: "Apni Chandra rashi aur nakshatra free [Chandra rashi calculator](/moon-sign) se ek minute mein dekh lein. DOB se step-by-step tarika [rashi kaise pata kare](/blog/rashi-kaise-pata-kare) mein hai. Poori chart chahiye to [free Kundli](/kundli) banayein.",
+    },
+
+    { type: "h2", text: "Mesh se Meen: 12 rashi ka January 2027 rashifal" },
+    {
+      type: "p",
+      text: "Har section slow grahon ke ghar (Chandra rashi se) par tikta hai. Guru ke liye do figures hain: 1–24 January (Simha) / 25–31 January (Kark). Shani, Mangal, Rahu aur Ketu January bhar same ghar mein rehte hain. Yeh weather hai, destiny nahi — aapki dasha timing badal sakti hai.",
+    },
+    {
+      type: "p",
+      text: "Seedha jump: [Mesh](#mesh-rashifal-january-2027) · [Vrishabh](#vrishabh-rashifal-january-2027) · [Mithun](#mithun-rashifal-january-2027) · [Kark](#kark-rashifal-january-2027) · [Simha](#simha-rashifal-january-2027) · [Kanya](#kanya-rashifal-january-2027) · [Tula](#tula-rashifal-january-2027) · [Vrishchik](#vrishchik-rashifal-january-2027) · [Dhanu](#dhanu-rashifal-january-2027) · [Makar](#makar-rashifal-january-2027) · [Kumbh](#kumbh-rashifal-january-2027) · [Meen](#meen-rashifal-january-2027)",
+    },
+
+    {
+      type: "h3",
+      text: "Mesh rashifal January 2027 (Aries horoscope January 2027)",
+      id: "mesh-rashifal-january-2027",
+    },
+    {
+      type: "p",
+      text: "January mein Mesh Chandra rashi par Shani 12th bhaav mein hai (Sade Sati ka pehla charan), Mangal 5th mein vakri, Rahu 10th aur Ketu 4th mein. Guru 1–24 January 5th mein, 25 January se 4th mein shift hota hai.",
+    },
+    {
+      type: "ul",
+      items: [
+        "Career / naukri: Rahu 10th mein ambition aur public-facing kaam laata hai — presentation, sales, tech launch. Mangal vakri 5th mein creativity aur interview ke results mein deri ho sakti hai; follow-up polite rakhein, pressure nahi.",
+        "Paisa: Shani 12th mein kharche (travel, hospital, parent care) dikhata hai. Bada loan ya speculative trade January mein na kholein; chhote bills pehle clear karein.",
+        "Rishte / parivaar: 25 January ke baad Guru 4th mein ghar aur maa se judi baaton ko narmi deta hai. Bachchon ya romance (5th) mein pehle 24 din thodi bechaini normal hai — sun kar jawab dein.",
+        "Sehat: neend aur stress pehle charan mein common hain. Raat ka screen kam, subah ki halki walk zyada kaam aati hai.",
+        "Saral upay: hafte mein ek baar kisi zaroorat-mand ki chupchaap madad, aur property/gaadi ke papers do baar padhein.",
+      ],
+    },
+    {
+      type: "p",
+      text: "[Mesh ka poora rashifal 2027](/blog/rashifal-2027#mesh-rashifal-2027)",
+    },
+
+    {
+      type: "h3",
+      text: "Vrishabh rashifal January 2027 (Taurus horoscope January 2027)",
+      id: "vrishabh-rashifal-january-2027",
+    },
+    {
+      type: "p",
+      text: "Shani 11th bhaav mein (labh ke liye classical support), Mangal 4th mein vakri, Rahu 9th, Ketu 3rd. Guru 1–24 January 4th mein, 25 January se 3rd mein.",
+    },
+    {
+      type: "ul",
+      items: [
+        "Career / naukri: Shani 11th mein network, seniors aur long-term gains ka mahina hai. Jo proposal January mein aaye, usko document karke aage badhayein — haste haan mat karein (Mangal vakri).",
+        "Paisa: 11th se income ke yog achhe; ghar, vehicle ya mother se jude kharche (Mangal 4th vakri) pehle budget mein rakhein. EMI naya mat jodein bina buffer ke.",
+        "Rishte / parivaar: Guru pehle ghar (4th) par, phir courage aur short travel (3rd) par shift hota hai. Family meeting 25 January ke baad zyada constructive lag sakti hai.",
+        "Sehat: chest, sleep routine aur overeating se bachein. Thand mein garam pani aur fixed meal time kaafi hai.",
+        "Saral upay: ek written weekly money list, aur gurus/elders se ek clear baat — Rahu 9th mein shortcut se door.",
+      ],
+    },
+    {
+      type: "p",
+      text: "[Vrishabh ka poora rashifal 2027](/blog/rashifal-2027#vrishabh-rashifal-2027)",
+    },
+
+    {
+      type: "h3",
+      text: "Mithun rashifal January 2027 (Gemini horoscope January 2027)",
+      id: "mithun-rashifal-january-2027",
+    },
+    {
+      type: "p",
+      text: "Shani 10th mein (kaam ka bojh aur izzat), Mangal 3rd mein vakri, Rahu 8th, Ketu 2nd. Guru 1–24 January 3rd mein, 25 January se 2nd (dhan/family speech) mein.",
+    },
+    {
+      type: "ul",
+      items: [
+        "Career / naukri: Shani 10th mein responsibility badhati hai — deadline pehle se set karein. Mangal vakri 3rd mein emails aur sibling/team talks mein double-check; send se pehle ek minute rukna kaafi hai.",
+        "Paisa: 25 January ke baad Guru 2nd mein savings aur family budget ko sahara deta hai. Rahu 8th mein speculative schemes, crypto-jaisi jaldi daulat aur chhupe deals se door rahein.",
+        "Rishte / parivaar: Ketu 2nd mein bolchaal rukhi lag sakti hai — naram shabd, clear agenda. Family money talks 25 January ke baad behtar window mein aati hain.",
+        "Sehat: driving, tools aur sudden strain se savdhaani (Rahu 8th). Chhote symptoms ignore mat karein.",
+        "Saral upay: har important message ko ek baar out-loud padhein, aur weekly savings auto-transfer chalu rakhein.",
+      ],
+    },
+    {
+      type: "p",
+      text: "[Mithun ka poora rashifal 2027](/blog/rashifal-2027#mithun-rashifal-2027)",
+    },
+
+    {
+      type: "h3",
+      text: "Kark rashifal January 2027 (Cancer horoscope January 2027)",
+      id: "kark-rashifal-january-2027",
+    },
+    {
+      type: "p",
+      text: "Shani 9th mein, Mangal 2nd mein vakri, Rahu 7th, Ketu 1st (aapki rashi par). Guru 1–24 January 2nd mein, 25 January se seedha 1st par — uchch Guru Moon sign par, mahine ki headline.",
+    },
+    {
+      type: "ul",
+      items: [
+        "Career / naukri: 25 January ke baad advice, teaching, mentoring aur public trust wale roles strong hote hain. Pehle 24 din family-finance focus (Guru 2nd); uske baad personal brand clear karein.",
+        "Paisa: Guru 2nd phir Lagna — savings aur self-worth dono improve ho sakte hain. Mangal vakri 2nd mein shopping impulse se bachein; bada purchase list pe likhein.",
+        "Rishte / parivaar: Rahu 7th mein rishta ya partnership careful check maangta hai — facts, milan, timeline. Jaldbazi wali haan January mein avoid karein.",
+        "Sehat: Ketu Lagna par restlessness de sakta hai. Sleep time fix, thodi meditation ya quiet morning — kaafi.",
+        "Saral upay: partner/client se likhit clear expectation, aur 25 January ke baad ek naya learning habit (15 minute roz).",
+      ],
+    },
+    {
+      type: "p",
+      text: "[Kark ka poora rashifal 2027](/blog/rashifal-2027#kark-rashifal-2027)",
+    },
+
+    {
+      type: "h3",
+      text: "Simha rashifal January 2027 (Leo horoscope January 2027)",
+      id: "simha-rashifal-january-2027",
+    },
+    {
+      type: "p",
+      text: "Shani 8th mein (Ashtama Shani), Mangal 1st mein vakri (aapki rashi par), Rahu 6th, Ketu 12th. Guru 1–24 January 1st mein, 25 January se 12th mein.",
+    },
+    {
+      type: "ul",
+      items: [
+        "Career / naukri: Rahu 6th mein competition, exams aur daily grind mein edge milta hai — consistent effort. Mangal vakri Lagna par ego clashes avoid karein; feedback ko personal mat banaayein.",
+        "Paisa: Shani 8th mein insurance, tax, shared money aur emergency fund check karne ka mahina hai. 25 January ke baad Guru 12th mein travel/spiritual expense plan karke rakhein.",
+        "Rishte / parivaar: pehle 24 din Guru Lagna par confidence deta hai; baad mein space aur alone time zaroori lag sakta hai — partner ko pehle bata dein.",
+        "Sehat: Ashtama daur mein sleep, chronic issues aur driving par nazar. Overtraining mat karein; recovery day rakhein.",
+        "Saral upay: ek emergency folder (documents + small fund), aur Tuesday ko short walk bina phone ke.",
+      ],
+    },
+    {
+      type: "p",
+      text: "[Simha ka poora rashifal 2027](/blog/rashifal-2027#singh-rashifal-2027)",
+    },
+
+    {
+      type: "h3",
+      text: "Kanya rashifal January 2027 (Virgo horoscope January 2027)",
+      id: "kanya-rashifal-january-2027",
+    },
+    {
+      type: "p",
+      text: "Shani 7th mein, Mangal 12th mein vakri, Rahu 5th, Ketu 11th. Guru 1–24 January 12th mein, 25 January se 11th (labh) mein.",
+    },
+    {
+      type: "ul",
+      items: [
+        "Career / naukri: Shani 7th mein clients, partnerships aur marriage-of-work serious bante hain — contracts padhein. 25 January ke baad Guru 11th mein gains aur helpful people visible hote hain; networking plan likhein.",
+        "Paisa: Ketu 11th mein income irregular feel ho sakti hai — buffer rakhein. Rahu 5th mein stock tips aur speculative bets se door; SIP jaisa boring route better.",
+        "Rishte / parivaar: partner se baat dheeraj se. Romance/children themes (5th) mein clarity chahiye, drama nahi. Mangal 12th vakri — hidden resentment nikal kar shaant baat karein.",
+        "Sehat: sleep schedule, digestion aur overthinking. Raat ko kaam band karne ka fixed time set karein.",
+        "Saral upay: har partnership email ko next-day reply (Mangal vakri), aur 25 January ke baad ek measurable monthly goal.",
+      ],
+    },
+    {
+      type: "p",
+      text: "[Kanya ka poora rashifal 2027](/blog/rashifal-2027#kanya-rashifal-2027)",
+    },
+
+    {
+      type: "h3",
+      text: "Tula rashifal January 2027 (Libra horoscope January 2027)",
+      id: "tula-rashifal-january-2027",
+    },
+    {
+      type: "p",
+      text: "Shani 6th mein (classical strong house), Mangal 11th mein vakri, Rahu 4th, Ketu 10th. Guru 1–24 January 11th mein, 25 January se 10th mein.",
+    },
+    {
+      type: "ul",
+      items: [
+        "Career / naukri: Shani 6th mein mehnat ka seedha phal — backlog clear karein, health/work systems set karein. 25 January ke baad Guru 10th mein visibility badhti hai; portfolio update useful hai.",
+        "Paisa: Guru pehle 11th (gains), phir 10th (career income). Mangal vakri 11th mein friend-circle spending control karein. Rahu 4th mein property haste deal avoid.",
+        "Rishte / parivaar: ghar aur mother themes (4th) sensitive ho sakte hain — listening pehle, advice baad mein. Ketu 10th mein office politics se n detachment rakhein.",
+        "Sehat: routine, gut health aur desk posture. Daily short stretch January mein consistent rakhein.",
+        "Saral upay: ek debt/bill repayment mini-plan, aur weekend par ghar ka ek corner declutter.",
+      ],
+    },
+    {
+      type: "p",
+      text: "[Tula ka poora rashifal 2027](/blog/rashifal-2027#tula-rashifal-2027)",
+    },
+
+    {
+      type: "h3",
+      text: "Vrishchik rashifal January 2027 (Scorpio horoscope January 2027)",
+      id: "vrishchik-rashifal-january-2027",
+    },
+    {
+      type: "p",
+      text: "Shani 5th mein, Mangal 10th mein vakri, Rahu 3rd, Ketu 9th. Guru 1–24 January 10th mein, 25 January se 9th (bhagya/teachers) mein — January Vrishchik ke liye supportive mahina hai.",
+    },
+    {
+      type: "ul",
+      items: [
+        "Career / naukri: Guru pehle 10th, phir 9th — skill, mentors aur long-term direction clear karne ka time. Mangal vakri 10th mein boss/authority se tone soft rakhein; results ke liye document everything.",
+        "Paisa: Rahu 3rd mein side hustle aur communication income possible hai, par contracts padhein. Speculative shortcuts mat chuniye.",
+        "Rishte / parivaar: Shani 5th mein romance aur children themes seriousness maangte hain — consistency > grand gestures. Family blessings (9th) 25 January ke baad zyada feel ho sakte hain.",
+        "Sehat: energy high par overexertion se bachein. Hydration aur sleep non-negotiable rakhein.",
+        "Saral upay: ek skill course ya mentor call schedule karein, aur har week ek courage task (short trip, hard email) complete karein.",
+      ],
+    },
+    {
+      type: "p",
+      text: "[Vrishchik ka poora rashifal 2027](/blog/rashifal-2027#vrishchik-rashifal-2027)",
+    },
+
+    {
+      type: "h3",
+      text: "Dhanu rashifal January 2027 (Sagittarius horoscope January 2027)",
+      id: "dhanu-rashifal-january-2027",
+    },
+    {
+      type: "p",
+      text: "Shani 4th mein (Kantak Shani), Mangal 9th mein vakri, Rahu 2nd, Ketu 8th. Guru 1–24 January 9th mein, 25 January se 8th mein.",
+    },
+    {
+      type: "ul",
+      items: [
+        "Career / naukri: pehle 24 din Guru 9th mein learning aur long plans ke liye achha. 25 January ke baad research, taxes, shared resources (8th) pe focus — paperwork pehle, expansion baad mein.",
+        "Paisa: Rahu 2nd mein income ke naye sources dikhte hain, par loose spending bhi. Budget likhein. Ketu 8th mein insurance/loan papers review useful hai.",
+        "Rishte / parivaar: Shani 4th mein ghar, mother aur peace at home pe dheeraj. Travel/dharma (Mangal 9th vakri) plans double-check — tickets last minute mat kaatein.",
+        "Sehat: chest, stress eating aur sleep. Ghar ka routine stabilize karna hi upay hai.",
+        "Saral upay: ghar ke ek pending repair/chore ko January mein khatam karein, aur weekly family meal bina phones ke.",
+      ],
+    },
+    {
+      type: "p",
+      text: "[Dhanu ka poora rashifal 2027](/blog/rashifal-2027#dhanu-rashifal-2027)",
+    },
+
+    {
+      type: "h3",
+      text: "Makar rashifal January 2027 (Capricorn horoscope January 2027)",
+      id: "makar-rashifal-january-2027",
+    },
+    {
+      type: "p",
+      text: "Shani 3rd mein (effort ke liye strong), Mangal 8th mein vakri, Rahu Lagna (1st) par, Ketu 7th mein. Guru 1–24 January 8th mein, 25 January se 7th mein — shaadi/partnership window mahine ke aakhir mein khulti hai.",
+    },
+    {
+      type: "ul",
+      items: [
+        "Career / naukri: Shani 3rd mein baar-baar koshish aur communication skills kaam aate hain. Rahu Lagna par ambition high — ethics aur realistic milestones rakhein, hype nahi.",
+        "Paisa: Mangal vakri 8th mein joint money, tax aur sudden expense — contingency fund chhootein mat. 25 January ke baad Guru 7th mein business partner talks constructive ho sakti hain.",
+        "Rishte / parivaar: Ketu 7th mein emotionally present rehna zaroori hai. Listening pehle; advice baad mein. Engagement talks month-end better than rushed early-Jan.",
+        "Sehat: overthinking aur screen fatigue (Rahu Lagna). Night cutoff time set karein.",
+        "Saral upay: daily short walk + one honest check-in with partner/close friend, bina phone ke.",
+      ],
+    },
+    {
+      type: "p",
+      text: "[Makar ka poora rashifal 2027](/blog/rashifal-2027#makar-rashifal-2027)",
+    },
+
+    {
+      type: "h3",
+      text: "Kumbh rashifal January 2027 (Aquarius horoscope January 2027)",
+      id: "kumbh-rashifal-january-2027",
+    },
+    {
+      type: "p",
+      text: "Shani 2nd mein (Sade Sati ka aakhri charan), Mangal 7th mein vakri, Rahu 12th, Ketu 6th. Guru 1–24 January 7th mein, 25 January se 6th mein.",
+    },
+    {
+      type: "ul",
+      items: [
+        "Career / naukri: Ketu 6th mein daily work aur competition mein steady edge. Guru pehle partnership (7th), phir service/health systems (6th) — client work pehle half mein, process cleanup baad mein.",
+        "Paisa: Shani 2nd mein family budget discipline maangta hai — kam kharch, clear priorities. Rahu 12th mein foreign/travel/subscription leaks check karein.",
+        "Rishte / parivaar: Mangal vakri 7th mein arguments jaldi garam ho sakte hain; cool-off rule useful hai. Pehle 24 din Guru 7th support deta hai agar aap sunte hain.",
+        "Sehat: sleep, eyes aur overwork. Sade Sati ke aakhri charan mein rest guilt-free lein.",
+        "Saral upay: ek written monthly budget, aur Saturday ko ek small act of service (time, not money drama).",
+      ],
+    },
+    {
+      type: "p",
+      text: "[Kumbh ka poora rashifal 2027](/blog/rashifal-2027#kumbh-rashifal-2027)",
+    },
+
+    {
+      type: "h3",
+      text: "Meen rashifal January 2027 (Pisces horoscope January 2027)",
+      id: "meen-rashifal-january-2027",
+    },
+    {
+      type: "p",
+      text: "Shani Lagna (1st) par — Sade Sati ka beech ka charan — Mangal 6th mein vakri, Rahu 11th, Ketu 5th. Guru 1–24 January 6th mein, 25 January se 5th (santaan/creativity/romance) mein uchch support.",
+    },
+    {
+      type: "ul",
+      items: [
+        "Career / naukri: Shani Lagna par consistency aur reputation pe kaam. Rahu 11th mein network aur gains — useful contacts follow up karein. 25 January ke baad creative projects (Guru 5th) momentum pakad sakte hain.",
+        "Paisa: gains possible (11th), par Lagna Shani kehata hai ki lifestyle inflate mat karein. Emergency fund pehle.",
+        "Rishte / parivaar: Ketu 5th mein romance/children themes mein clarity chahiye, confusion nahi. Month-end Guru 5th warmth laata hai agar expectations realistic hain.",
+        "Sehat: fatigue aur feet/joints — slow start to workouts. Mangal 6th vakri mein overdoing chores se strain avoid.",
+        "Saral upay: fixed sleep + one creative 20-minute slot after 25 January, bina social media ke.",
+      ],
+    },
+    {
+      type: "p",
+      text: "[Meen ka poora rashifal 2027](/blog/rashifal-2027#meen-rashifal-2027)",
+    },
+
+    { type: "h2", text: "January 2027 ke vrat aur tyohaar" },
+    {
+      type: "p",
+      text: "Short list, Drik Panchang (New Delhi). Yeh calendar note hai — kisi rashi ke liye 'must' nahi:",
+    },
+    {
+      type: "table",
+      head: ["Tarikh", "Parv / vrat"],
+      rows: [
+        ["3 Jan 2027 (Sun)", "Saphala Ekadashi"],
+        ["7 Jan 2027 (Thu)", "Pausha Amavasya"],
+        ["14–15 Jan 2027", "Surya Makar 14 Jan 9:14 PM; Makar Sankranti 15 Jan"],
+        ["18 Jan 2027 (Mon)", "Pausha Putrada Ekadashi (Gauna 19 Jan)"],
+        ["22 Jan 2027 (Fri)", "Pausha Purnima"],
+        ["25 Jan 2027 (Mon)", "Sakat Chauth (moonrise 9:16 PM)"],
+      ],
+    },
+
+    { type: "h2", text: "January 2027 mein shaadi?" },
+    {
+      type: "p",
+      text: "Kharmas 14 January raat tak chalta hai, isliye vivah season 15 January se khulta hai. 15 se 31 January ke beech 8 tarikh aisi hain jin par Drik Panchang aur GaneshaSpeaks dono sehmat hain — poori table, time aur nakshatra [January 2027 shaadi muhurat](/blog/january-2027-shaadi-muhurat) mein hain.",
+    },
+
+    { type: "h2", text: "January ke baad: February 2027 aur poora saal" },
+    {
+      type: "p",
+      text: "January ke baad bhi uchch Guru (25 Jan–26 Jun) aur baaki gochar saal bhar chalte hain. Har rashi ka poora varshik padhaav [Rashifal 2027](/blog/rashifal-2027) mein hai. Career, paisa, shaadi aur sehat ke do daur — pehla hissa vs June ke baad — [saal 2027 kaisa rahega](/blog/saal-2027-kaisa-rahega) mein life-area framing ke saath padhein.",
+    },
+
+    { type: "h2", text: "Apna personal January kaise dekhein" },
+    {
+      type: "p",
+      text: "Masik Chandra-rashi rashifal shuruaat hai. Aapka personal January Lagna, grahon ki janam ki strength aur chal rahi Vimshottari dasha se tay hota hai. Astrojanta par [free Kundli](/kundli) banayein — usmein dikhega ki January ke gochar aapke kis bhaav se guzar rahe hain. Dasha ka hisaab [mahadasha kaise nikalein](/blog/vimshottari-mahadasha) mein hai. Phir [AI astrologer](/ai-astrologer) se Hindi ya English mein seedha poochein: “January mein job change theek hai?”, “Property deal rukwaoon?” ya “Shaadi ki baat kab aage badhayein?”.",
+    },
+  ],
+  faqs: [
+    {
+      q: "January 2027 rashifal kis rashi ke liye achha rahega?",
+      a: "Classical gochar se January mein Vrishabh (Shani 11th), Tula (Shani 6th), Vrishchik (Guru 10th phir 9th) aur Kark (25 January ke baad uchch Guru Lagna par) ko zyada sahara dikhta hai. Makar ke liye mahine ka aakhri hissa (Guru 7th) partnership ke liye behtar hai. Aapki dasha is list ko badal sakti hai — isliye yeh weather hai, guarantee nahi.",
+    },
+    {
+      q: "January 2027 mein Guru kab Kark mein aayega?",
+      a: "25 January 2027, 12:52 AM IST (Drik Panchang, New Delhi) par Guru vakri hokar Kark mein aata hai. Kark mein Guru uchch hota hai, aur yeh daur 26 June 2027 tak chalta hai.",
+    },
+    {
+      q: "Mangal vakri January 2027 mein kab se kab tak?",
+      a: "10 January 2027, 6:28 PM IST se 1 April 2027, 7:36 PM IST tak (Drik Panchang, New Delhi). Is daur mein property, gaadi aur court ke faislon mein jaldbazi se bachein.",
+    },
+    {
+      q: "January 2027 rashifal Chandra rashi se dekhna chahiye ya sun sign se?",
+      a: "Chandra rashi se. Vedic masik rashifal janam ke Moon sign se padha jaata hai, Western sun sign se nahi. Apni rashi [Chandra rashi calculator](/moon-sign) se confirm kar lein.",
+    },
+    {
+      q: "January 2027 mein Sade Sati kin rashiyon par hai?",
+      a: "Shani Meena mein hai, isliye Kumbh (aakhri charan), Meen (beech ka charan) aur Mesh (pehla charan) par Sade Sati hai. Simha par Ashtama Shani aur Dhanu par Kantak Shani bhi chal raha hai. Detail [Sade Sati 2027](/blog/sade-sati-2027) mein hai.",
+    },
+    {
+      q: "January 2027 mein shaadi ki shubh tarikh kaunsi hain?",
+      a: "Kharmas ke baad 15 se 31 January ke beech 8 tarikh hain jin par Drik Panchang aur GaneshaSpeaks dono sehmat hain. Poori list, time aur nakshatra [January 2027 shaadi muhurat](/blog/january-2027-shaadi-muhurat) mein hain.",
     },
   ],
 };
@@ -9800,6 +10244,7 @@ const april2027ShaadiMuhurat: Post = {
 };
 
 export const POSTS: Post[] = [
+  january2027Rashifal,
   april2027ShaadiMuhurat,
   makarSankranti2027,
   march2027ShaadiMuhurat,

@@ -38,6 +38,7 @@ export const CLUSTERS: Cluster[] = [
     slugs: [
       "saal-2027-kaisa-rahega",
       "rashifal-2027",
+      "january-2027-rashifal",
       "vivah-muhurat-2027",
       "january-2027-shaadi-muhurat",
       "february-2027-shaadi-muhurat",
@@ -59,6 +60,7 @@ export const CLUSTERS: Cluster[] = [
       "shani-sade-sati-2026",
       "sade-sati-2027",
       "rashifal-2027",
+      "january-2027-rashifal",
       "mercury-retrograde-2026",
       "janmakshar-matching",
     ],
