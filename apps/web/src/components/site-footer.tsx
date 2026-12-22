@@ -5,10 +5,13 @@ import { Logo } from "./logo";
 import { ProductHuntBadge } from "./product-hunt-badge";
 
 const TOOLS = [
+  { href: "/tools", label: "All tools" },
   { href: "/kundli", label: "Free Janam Kundli" },
   { href: "/matching", label: "Kundli matching" },
   { href: "/manglik", label: "Manglik calculator" },
   { href: "/moon-sign", label: "Moon sign & Nakshatra" },
+  { href: "/sade-sati", label: "Sade Sati" },
+  { href: "/mahadasha", label: "Mahadasha" },
   { href: "/ai-astrologer", label: "AI Astrologer chat" },
 ];
 

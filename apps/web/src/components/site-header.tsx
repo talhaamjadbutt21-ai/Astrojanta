@@ -15,6 +15,7 @@ const NAV = [
   { href: "/matching", label: "Matching" },
   { href: "/manglik", label: "Manglik" },
   { href: "/moon-sign", label: "Moon Sign" },
+  { href: "/tools", label: "Tools" },
   { href: "/blog", label: "Blog" },
   { href: "/pricing", label: "Pro" },
 ];

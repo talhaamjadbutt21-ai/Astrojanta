@@ -1,5 +1,6 @@
 import type { Metadata } from "next";
 import Link from "next/link";
+import { DataTable } from "@/components/data-table";
 import { JsonLd } from "@/components/json-ld";
 import { LegalArticle } from "@/components/legal-article";
 import { absoluteUrl, FOUNDER, FOUNDER_ID, founderJsonLd, ORGANIZATION_ID, pageOpenGraph } from "@/lib/site";
@@ -22,7 +23,7 @@ export default function MethodologyPage() {
     <LegalArticle
       eyebrow="Company"
       title="About Astrojanta & our methodology"
-      updated="2 November 2026"
+      updated="22 December 2026"
       breadcrumb={{
         current: "Methodology",
         trail: [
@@ -129,6 +130,36 @@ export default function MethodologyPage() {
         J2000, the Sun entering sidereal Capricorn at Makar Sankranti, the ascendant at sunrise, historical Indian time
         zones and the well-known chart for Indian Independence (15 August 1947, midnight, Delhi).
       </p>
+
+      <h2>Reference checks</h2>
+      <p>
+        The table below lists checks that are either asserted in the engine&rsquo;s automated tests or verified against
+        Drik Panchang (New Delhi) for published guide dates. We do not invent test runs or round published times.
+      </p>
+      <DataTable
+        head={["What was checked", "Reference", "Date checked", "Result"]}
+        rows={[
+          [
+            "Lahiri (Chitrapaksha) ayanamsa at J2000",
+            "Engine test (`packages/astro/test/engine.test.ts`) vs Indian Ephemeris / Swiss Ephemeris SIDM_LAHIRI convention",
+            "Ongoing (CI)",
+            "Matches ~23.857° (about 23°51′) at 2000-01-01 12:00 UTC",
+          ],
+          [
+            "Makar Sankranti 2027 — Sun enters sidereal Makara",
+            "Drik Panchang, New Delhi, IST",
+            "2026-12-22",
+            "14 January 2027, 9:14 PM IST (parv / punya kaal on 15 January)",
+          ],
+          ["Shani turns margi", "Drik Panchang, New Delhi, IST", "2026-12-22", "11 December 2026, 5:00 AM IST"],
+          [
+            "Guru re-enters Karka (vakri, uchch)",
+            "Drik Panchang, New Delhi, IST",
+            "2026-12-22",
+            "25 January 2027, 12:52 AM IST",
+          ],
+        ]}
+      />
 
       <p>
         How the written guides on this site are sourced, reviewed and updated — which panchang the muhurat dates come

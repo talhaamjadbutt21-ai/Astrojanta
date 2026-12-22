@@ -6,6 +6,11 @@ export const dynamic = "force-static";
 /** Live tools, in the order a reader meets them on the site. Keep this list to pages that exist. */
 const TOOLS: { path: string; name: string; text: string }[] = [
   {
+    path: "/tools",
+    name: "Tools hub",
+    text: "Index of every free Vedic calculator and timing hub on Astrojanta.",
+  },
+  {
     path: "/kundli",
     name: "Free Janam Kundli",
     text: "Birth chart from date, time and place: Lagna, Rashi, Nakshatra, planetary table, Navamsa (D9), Vimshottari dasha, Manglik and Sade Sati. No sign-up.",
@@ -24,6 +29,16 @@ const TOOLS: { path: string; name: string; text: string }[] = [
     path: "/moon-sign",
     name: "Moon sign and Nakshatra calculator",
     text: "Vedic Chandra rashi, birth nakshatra and pada, plus a Vedic vs Western sign comparison. No sign-up.",
+  },
+  {
+    path: "/sade-sati",
+    name: "Sade Sati",
+    text: "What Sade Sati is, how it is counted from the Moon sign, and how to check your phase on a free Kundli.",
+  },
+  {
+    path: "/mahadasha",
+    name: "Vimshottari Mahadasha",
+    text: "What mahadasha and antardasha are, and how to read your periods on a free Kundli.",
   },
   {
     path: "/ai-astrologer",

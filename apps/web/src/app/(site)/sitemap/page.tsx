@@ -20,6 +20,7 @@ export const metadata: Metadata = {
 };
 
 const TOOLS = [
+  { href: "/tools", label: "Tools hub", text: "Every free calculator and timing hub in one list." },
   {
     href: "/kundli",
     label: "Free Janam Kundli",
@@ -32,6 +33,8 @@ const TOOLS = [
     text: "Mars from the Lagna and the Moon, with cancellations.",
   },
   { href: "/moon-sign", label: "Moon sign & Nakshatra finder", text: "Your Vedic Rashi, birth star and pada." },
+  { href: "/sade-sati", label: "Sade Sati", text: "What it is and how to check your phase on Kundli." },
+  { href: "/mahadasha", label: "Mahadasha", text: "Vimshottari periods explained, with a CTA to Kundli." },
   { href: "/ai-astrologer", label: "AI astrologer", text: "Ask about your own chart in Hindi, Hinglish or English." },
 ];
 

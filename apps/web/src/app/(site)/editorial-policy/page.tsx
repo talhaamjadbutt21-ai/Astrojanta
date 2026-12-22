@@ -7,7 +7,7 @@ import { absoluteUrl, breadcrumbJsonLd, FOUNDER, FOUNDER_ID, ORGANIZATION_ID, pa
 const PATH = "/editorial-policy";
 const TITLE = "Editorial Policy: How Astrojanta Writes Its Guides";
 const DESCRIPTION =
-  "Who writes Astrojanta, which sources every panchang date and transit time is checked against, how guides are reviewed and updated, and where AI is and is not used.";
+  "Who writes Astrojanta guides, which sources panchang dates and transit times are checked against, how pages are reviewed, and where AI is used.";
 
 export const metadata: Metadata = {
   // Absolute: the brand is already in the title, so skip the "· Astrojanta" template suffix.

@@ -91,6 +91,8 @@ export const kundliGuide: ToolGuide = {
     },
     { href: "/manglik", label: "Manglik Dosha Calculator", text: "check Mars placement from Lagna and Moon." },
     { href: "/moon-sign", label: "Moon Sign & Nakshatra Calculator", text: "find your Rashi, Nakshatra and pada." },
+    { href: "/sade-sati", label: "Sade Sati", text: "what it is and how to check your phase on this Kundli." },
+    { href: "/mahadasha", label: "Mahadasha", text: "how Vimshottari periods relate to the dasha table above." },
     { href: "/ai-astrologer", label: "AI Astrologer", text: "ask questions about your Kundli in Hindi or English." },
     {
       href: "/blog/free-ai-kundli-online",
@@ -394,7 +396,7 @@ export const moonSignGuide: ToolGuide = {
   path: "/moon-sign",
   appName: "Astrojanta Moon Sign & Nakshatra Calculator",
   heading: "Moon sign (Rashi) and Nakshatra explained",
-  updated: "2026-12-04",
+  updated: "2026-12-22",
   lead: {
     heading: "Chandra rashi (Moon sign) kya hai?",
     text: "Chandra rashi (Moon sign) woh rashi hai jismein janm ke samay Chandrama tha. Janam tithi, samay aur jagah daalkar apni Chandra rashi, nakshatra aur pada free mein jaanein - Vedic (Lahiri) calculation, sign-up ki zaroorat nahi. Find your Vedic moon sign by date of birth: this is the sign used for rashifal, Sade Sati and kundli matching in India, and it is different from your Western sun sign.",
@@ -434,7 +436,7 @@ export const moonSignGuide: ToolGuide = {
     {
       title: "Moon sign, not Sun sign",
       paragraphs: [
-        "One thing the table cannot do is give you your Rashi. In India “meri rashi” means the Moon sign, and the Moon moves about one sign every two and a half days, so it has to be calculated from your date, time and place of birth — there are no fixed calendar dates for it. Near a sign boundary the birth time decides it. Step-by-step help is in [rashi kaise pata kare](/blog/rashi-kaise-pata-kare).",
+        "One thing the table cannot do is give you your Rashi. In India “meri rashi” means the Moon sign, and the Moon moves about one sign every two and a half days, so it has to be calculated from your date, time and place of birth — there are no fixed calendar dates for it. Near a sign boundary the birth time decides it. Step-by-step help is in [rashi kaise pata kare](/blog/rashi-kaise-pata-kare). For an English explainer of sidereal Moon vs tropical Sun, read [Vedic moon sign (Chandra rashi)](/blog/vedic-moon-sign-chandra-rashi).",
       ],
     },
     {
@@ -462,6 +464,7 @@ export const moonSignGuide: ToolGuide = {
     intro: "Apni Chandra rashi jaan li? Ab yeh padhein:",
     slugs: [
       "rashi-kaise-pata-kare",
+      "vedic-moon-sign-chandra-rashi",
       "janmakshar-matching",
       "shani-sade-sati-2026",
       "sade-sati-2027",

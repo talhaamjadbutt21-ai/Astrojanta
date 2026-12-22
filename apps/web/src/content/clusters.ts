@@ -38,6 +38,7 @@ export const CLUSTERS: Cluster[] = [
     slugs: [
       "saal-2027-kaisa-rahega",
       "rashifal-2027",
+      "january-2027-rashifal",
       "vivah-muhurat-2027",
       "january-2027-shaadi-muhurat",
       "february-2027-shaadi-muhurat",
@@ -56,9 +57,11 @@ export const CLUSTERS: Cluster[] = [
     label: "Rashi, Shani aur gochar",
     slugs: [
       "rashi-kaise-pata-kare",
+      "vedic-moon-sign-chandra-rashi",
       "shani-sade-sati-2026",
       "sade-sati-2027",
       "rashifal-2027",
+      "january-2027-rashifal",
       "mercury-retrograde-2026",
       "janmakshar-matching",
     ],
@@ -75,6 +78,7 @@ export const CLUSTERS: Cluster[] = [
       "manglik-dosha-meaning",
       "ai-astrologer-free-hindi",
       "ask-astrologer-free",
+      "vedic-moon-sign-chandra-rashi",
     ],
   },
 ];

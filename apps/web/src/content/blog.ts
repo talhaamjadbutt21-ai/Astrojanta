@@ -2,35 +2,12 @@
  * Blog posts as typed data. Inline links use [text](/path) syntax inside paragraph/list strings.
  * Add a new post by appending to POSTS; the index, sitemap and [slug] route pick it up automatically.
  */
-export type Block =
-  | { type: "p"; text: string }
-  | { type: "h2"; text: string; id?: string }
-  | { type: "h3"; text: string; id?: string }
-  | { type: "ul"; items: string[] }
-  | { type: "table"; head: string[]; rows: string[][] }
-  /**
-   * A worked example rendered live by `@astrojanta/astro` (see components/worked-example.tsx).
-   * The figures are the engine's own output, so a post never hard-codes chart numbers.
-   */
-  | { type: "example"; example: "kundli" | "gunMilan"; heading?: string };
 
-export type Post = {
-  slug: string;
-  title: string;
-  h1: string;
-  description: string;
-  keyword: string;
-  published: string; // ISO date
-  updated: string;
-  /**
-   * Answer-first block rendered above the intro, for guides whose intro opens with a story.
-   * Use it instead of a "Short answer" heading inside `body`, so the answer is the first thing read.
-   */
-  shortAnswer?: { heading: string; text: string };
-  intro: string;
-  body: Block[];
-  faqs: { q: string; a: string }[];
-};
+import type { Post } from "./post-types";
+import { january2027Rashifal } from "./posts/january-2027-rashifal";
+import { vedicMoonSignChandraRashi } from "./posts/vedic-moon-sign-chandra-rashi";
+
+export type { Block, Post } from "./post-types";
 
 const mercuryRetrograde2026: Post = {
   slug: "mercury-retrograde-2026",
@@ -2171,9 +2148,9 @@ const rashifal2027: Post = {
     "Mesh se Meen tak varshik rashifal 2027: Guru Kark (25 Jan–26 Jun), Shani Mesh (3 Jun). Har rashi ka career, shaadi, dhan, Sade Sati, upay.",
   keyword: "rashifal 2027",
   published: "2026-11-05",
-  updated: "2026-12-18",
+  updated: "2026-12-22",
   intro:
-    "Yeh Mesh se Meen tak ka varshik rashifal 2027 yearbook hai — har rashi ke liye career, shaadi, dhan, health aur short upay. Saal ke do bade gochar yahan bhi hain (Guru 25 January–26 June Kark uchch; Shani 3 June ko Mesh), lekin life areas ka overview [Saal 2027 kaisa rahega](/blog/saal-2027-kaisa-rahega) mein alag se padha gaya hai. Apni Chandra rashi chuniye; neeche har rashi ka section hai. Vedic (sidereal, Lahiri).",
+    "Yeh Mesh se Meen tak ka varshik rashifal 2027 yearbook hai — har rashi ke liye career, shaadi, dhan, health aur short upay. Saal ke do bade gochar yahan bhi hain (Guru 25 January–26 June Kark uchch; Shani 3 June ko Mesh), lekin life areas ka overview [Saal 2027 kaisa rahega](/blog/saal-2027-kaisa-rahega) mein alag se padha gaya hai. Mahine ka pehla deep dive: [January 2027 rashifal](/blog/january-2027-rashifal). Apni Chandra rashi chuniye; neeche har rashi ka section hai. Vedic (sidereal, Lahiri).",
   body: [
     {
       type: "p",
@@ -2191,7 +2168,7 @@ const rashifal2027: Post = {
     { type: "h2", text: "Is yearbook mein kya-kya hai (aur kya alag page par hai)" },
     {
       type: "p",
-      text: "Yeh page 12 rashi ka yearbook hai. Saal ke life-area overview — career, paisa, shaadi, sehat aur do daur — [Saal 2027 kaisa rahega](/blog/saal-2027-kaisa-rahega) mein alag se hai. Yearbook slow planets par tikta hai: Saturn (~2.5 years/sign), Jupiter (~1 year/sign) aur Rahu–Ketu (~18 months/sign pair). 2027 mein yeh sab active hain:",
+      text: "Yeh page 12 rashi ka yearbook hai. Saal ke life-area overview — career, paisa, shaadi, sehat aur do daur — [Saal 2027 kaisa rahega](/blog/saal-2027-kaisa-rahega) mein alag se hai. January ka masik padhaav — gochar table, vrat aur 12 rashi ke short notes — [January 2027 rashifal](/blog/january-2027-rashifal) mein hai. Yearbook slow planets par tikta hai: Saturn (~2.5 years/sign), Jupiter (~1 year/sign) aur Rahu–Ketu (~18 months/sign pair). 2027 mein yeh sab active hain:",
     },
     {
       type: "ul",
@@ -2224,7 +2201,11 @@ const rashifal2027: Post = {
         ],
         ["Guru (Jupiter) turns vakri", "Sunday 13 December 2026, ~6:00 AM", "about 2°47′ Simha"],
         ["Mangal (Mars) turns vakri", "Sunday 10 January 2027, ~6:30 PM", "about 16°11′ Simha"],
-        ["Guru re-enters Kark (vakri, exalted)", "Monday 25 January 2027, ~1:00–1:30 AM", "Kark (Cancer)"],
+        [
+          "Guru re-enters Kark (vakri, exalted)",
+          "Monday 25 January 2027, 12:52 AM (Drik Panchang, New Delhi)",
+          "Kark (Cancer)",
+        ],
         ["Mangal re-enters Kark (vakri)", "Wednesday 10 March 2027, ~12:30 AM", "Kark (Cancer)"],
         ["Mangal turns margi", "Thursday 1 April 2027, ~7:30 PM", "about 26°41′ Kark"],
         ["Guru turns margi", "Tuesday 13 April 2027, ~8:00 AM", "about 22°45′ Kark"],
@@ -2498,7 +2479,7 @@ const rashifal2027: Post = {
     { type: "h2", text: "Shaadi and vivah yog 2027" },
     {
       type: "p",
-      text: "Jupiter is the main karaka for marriage, so the strongest shaadi windows of 2027 are when Jupiter is exalted (25 January – 26 June) — especially for Kark, Makar, Meen and Vrishchik Moon signs. Many families also avoid fixing wedding muhurats while Jupiter is combust (asta), which is roughly 16 August to 15 September 2027, and during Kharmas (Sun in Dhanu, mid-December to mid-January). Before any rishta is finalised, match both kundlis with the free [kundli milan tool](/matching) and read our [guide to kundli milan online](/blog/kundli-milan-online-free). If Mangal dosha comes up, check your [Manglik status](/manglik) and read what [Manglik dosha really means](/blog/manglik-dosha-meaning) — it is often cancelled.",
+      text: "Jupiter is the main karaka for marriage, so the strongest shaadi windows of 2027 are when Jupiter is exalted (25 January – 26 June) — especially for Kark, Makar, Meen and Vrishchik Moon signs. Many families also avoid fixing wedding muhurats while Jupiter is combust (asta), which is roughly 16 August to 15 September 2027, and during Kharmas (Sun in Dhanu, mid-December to mid-January) — Kharmas ends at [Makar Sankranti 2027](/blog/makar-sankranti-2027). Before any rishta is finalised, match both kundlis with the free [kundli milan tool](/matching) and read our [guide to kundli milan online](/blog/kundli-milan-online-free). If Mangal dosha comes up, check your [Manglik status](/manglik) and read what [Manglik dosha really means](/blog/manglik-dosha-meaning) — it is often cancelled.",
     },
 
     { type: "h2", text: "Rashi anusar upay 2027 (simple remedies)" },
@@ -5007,7 +4988,7 @@ const saal2027KaisaRahega: Post = {
     "Saal 2027 career, paisa, shaadi aur sehat ke hisaab se kaisa? Jan–June Guru uchch, 3 June se Shani Mesh — do daur, life areas, phir rashi notes.",
   keyword: "saal 2027 kaisa rahega",
   published: "2026-11-17",
-  updated: "2026-12-18",
+  updated: "2026-12-22",
   intro:
     "Yeh page saal 2027 ko life areas se padhta hai — naukri, paisa, shaadi, sehat — aur dikhata hai ki saal do dauron mein kyun bat'ta hai: January se June tak Guru Kark mein uchch, aur 3 June se Shani Mesh mein. Har rashi ke short notes yahan hain, lekin rashi-by-rashi poora varshik yearbook [Rashifal 2027](/blog/rashifal-2027) mein hai. Pehle gochar ki IST dates, phir life-area framing, phir Mesh se Meen tak short notes. Sab Vedic (sidereal, Lahiri) system mein.",
   body: [
@@ -5367,7 +5348,7 @@ const saal2027KaisaRahega: Post = {
     {
       type: "ul",
       items: [
-        "January: 10 January se Mangal vakri — jaldi mein property, gaadi ya court ka faisla na lein. 25 January se uchch Guru ka daur shuru.",
+        "January: 10 January se Mangal vakri — jaldi mein property, gaadi ya court ka faisla na lein. 25 January se uchch Guru ka daur shuru. Poora masik padhaav [January 2027 rashifal](/blog/january-2027-rashifal) mein hai; [Makar Sankranti 2027](/blog/makar-sankranti-2027) 15 January ko parv ke roop mein aati hai.",
         "February–March: Guru ke sahare padhai, admission aur rishte ki baat ke liye achha. Mangal 10 March ko Kark mein lautta hai, isliye gusse aur jaldbazi par lagaam.",
         "April: 1 April ko Mangal margi aur 13 April ko Guru margi — ruke kaam aage badhne lagte hain.",
         "May: June se pehle ka aakhri pura mahina; zaroori shuruaat aur bade documents isi mein poore karna samajhdaari hai.",
@@ -8154,7 +8135,7 @@ const january2027ShaadiMuhurat: Post = {
     "January 2027 mein shaadi ki 8 shubh tarikh (15–31 Jan): har din ka muhurat time, nakshatra, tithi. 1–14 Jan kyun band, 24 Jan ka sach, date kaise chunein.",
   keyword: "january 2027 shaadi muhurat",
   published: "2026-12-01",
-  updated: "2026-12-18",
+  updated: "2026-12-22",
   intro:
     "Rishta pakka ho gaya hai aur ghar mein sawaal hai: January 2027 mein shaadi ki shubh tarikh kaunsi hai? Seedha jawab — January mein shaadi ka season 15 tarikh ko khulta hai, aur 15 se 31 January ke beech 8 tarikh aisi hain jin par do alag panchang, Drik Panchang (New Delhi) aur GaneshaSpeaks, dono sehmat hain. Is guide mein har tarikh ka muhurat time, nakshatra aur tithi ek table mein hai, saath mein yeh bhi ki 1 se 14 January band kyun hai, beech ki tarikh kyun chhooti, 24 January sirf ek panchang par kyun hai, aur 8 mein se apne parivaar ke liye sahi date kaise chunein. Poore saal ki list hamare [Vivah Muhurat 2027](/blog/vivah-muhurat-2027) page par hai.",
   body: [
@@ -8373,7 +8354,7 @@ const january2027ShaadiMuhurat: Post = {
     },
     {
       type: "p",
-      text: "Saal ki shuruaat shaadi ke lihaaz se aadhi khaali hai: Kharmas 14 January tak chalta hai, aur season Makar Sankranti ke agle hi din, 15 January ki subah, khulta hai. Uske baad aath tarikh milti hain — 15, 18, 19, 20, 26, 27, 30 aur 31 January — jin par Drik Panchang aur GaneshaSpeaks dono ek jaisi baat kehte hain. Sabse khuli window 19 January ki hai aur sabse tang 18 January ki, sirf saat minute. 24 January ko sirf Drik muhurat deta hai, isliye woh date purohit ki haan ke baad hi uthaaiye. Kram wahi rakhein: [kundli milan](/matching) pehle, do-teen tarikh ki shortlist baad mein, aur hall ka advance sabse aakhir mein.",
+      text: "Saal ki shuruaat shaadi ke lihaaz se aadhi khaali hai: Kharmas 14 January tak chalta hai, aur season Makar Sankranti ke agle hi din, 15 January ki subah, khulta hai. Uske baad aath tarikh milti hain — 15, 18, 19, 20, 26, 27, 30 aur 31 January — jin par Drik Panchang aur GaneshaSpeaks dono ek jaisi baat kehte hain. Sabse khuli window 19 January ki hai aur sabse tang 18 January ki, sirf saat minute. 24 January ko sirf Drik muhurat deta hai, isliye woh date purohit ki haan ke baad hi uthaaiye. Tarikh ke saath-saath January ke gochar aur 12 rashi ka masik padhaav [January 2027 rashifal](/blog/january-2027-rashifal) mein hai. Kram wahi rakhein: [kundli milan](/matching) pehle, do-teen tarikh ki shortlist baad mein, aur hall ka advance sabse aakhir mein.",
     },
   ],
   faqs: [
@@ -9278,7 +9259,7 @@ const makarSankranti2027: Post = {
     "Makar Sankranti 2027 Friday 15 January ko hai — Surya 14 January raat 09:14 PM par Makar mein jaata hai. Delhi punya kaal 07:15 AM se 05:46 PM, city-wise time.",
   keyword: "makar sankranti 2027",
   published: "2026-12-13",
-  updated: "2026-12-13",
+  updated: "2026-12-22",
   intro:
     "Makar Sankranti 2027 India mein Friday, 15 January 2027 ko manai jaayegi. Wajah seedhi hai: Surya sidereal Makar rashi mein Thursday, 14 January 2027 ko raat 09:14 PM IST par pravesh karta hai — yani sooryast ke baad — aur panchang ka niyam hai ki aise mein snan, Surya arghya aur daan ka punya kaal agli subah liya jaata hai. New Delhi ke liye 15 January ka punya kaal 07:15 AM se 05:46 PM tak hai (10 ghante 31 minute) aur maha punya kaal 07:15 AM se 09:00 AM tak (1 ghanta 45 minute). Neeche paanch shehar ka time ek table mein hai, punya kaal aur maha punya kaal ka saaf matlab, ghar par karne wali saral rasmein, aur yeh ki Makar Sankranti ke saath [Kharmas 2026](/blog/kharmas-2026) khatam hone par January 2027 mein shubh kaam kab se shuru ho jaate hain.",
   body: [
@@ -9477,7 +9458,7 @@ const makarSankranti2027: Post = {
     { type: "h2", text: "Bottom line" },
     {
       type: "p",
-      text: "Makar Sankranti 2027 Friday, 15 January 2027 ko hai, kyunki Surya Makar rashi mein Thursday 14 January ki raat 09:14 PM par — sooryast ke baad — pravesh karta hai. New Delhi mein punya kaal 07:15 AM se 05:46 PM aur maha punya kaal 07:15 AM se 09:00 AM hai; doosre shehron ka time upar ki table mein hai. Lohri ek raat pehle, 14 January ko hai, aur Pongal, Uttarayan aur Maghi 15 January ko. Rasm saral hai — subah snan, Surya ko jal se arghya, til-gud aur khichdi ka daan — aur isi din Kharmas ke baad saal ka pehla shubh muhurat bhi khulta hai. Agar ghar mein 2027 ki shaadi ya griha pravesh ki baat chal rahi hai, to [January 2027 shaadi muhurat](/blog/january-2027-shaadi-muhurat) se tarikh dekhein aur apni [free kundli](/kundli) bana kar apne pandit se aage ki baat karein.",
+      text: "Makar Sankranti 2027 Friday, 15 January 2027 ko hai, kyunki Surya Makar rashi mein Thursday 14 January ki raat 09:14 PM par — sooryast ke baad — pravesh karta hai. New Delhi mein punya kaal 07:15 AM se 05:46 PM aur maha punya kaal 07:15 AM se 09:00 AM hai; doosre shehron ka time upar ki table mein hai. Lohri ek raat pehle, 14 January ko hai, aur Pongal, Uttarayan aur Maghi 15 January ko. Rasm saral hai — subah snan, Surya ko jal se arghya, til-gud aur khichdi ka daan — aur isi din Kharmas ke baad saal ka pehla shubh muhurat bhi khulta hai. January ke gochar, Mangal vakri aur 12 rashi ka masik padhaav [January 2027 rashifal](/blog/january-2027-rashifal) mein hai. Agar ghar mein 2027 ki shaadi ya griha pravesh ki baat chal rahi hai, to [January 2027 shaadi muhurat](/blog/january-2027-shaadi-muhurat) se tarikh dekhein aur apni [free kundli](/kundli) bana kar apne pandit se aage ki baat karein.",
     },
   ],
   faqs: [
@@ -9800,6 +9781,8 @@ const april2027ShaadiMuhurat: Post = {
 };
 
 export const POSTS: Post[] = [
+  january2027Rashifal,
+  vedicMoonSignChandraRashi,
   april2027ShaadiMuhurat,
   makarSankranti2027,
   march2027ShaadiMuhurat,
