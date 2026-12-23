@@ -57,6 +57,7 @@ export const CLUSTERS: Cluster[] = [
     label: "Rashi, Shani aur gochar",
     slugs: [
       "rashi-kaise-pata-kare",
+      "vedic-moon-sign-chandra-rashi",
       "shani-sade-sati-2026",
       "sade-sati-2027",
       "rashifal-2027",

@@ -10243,7 +10243,169 @@ const april2027ShaadiMuhurat: Post = {
   ],
 };
 
+const vedicMoonSignChandraRashi: Post = {
+  slug: "vedic-moon-sign-chandra-rashi",
+  title: "Vedic Moon Sign: Chandra Rashi Explained",
+  h1: "Vedic Moon Sign (Chandra Rashi): What It Is, How It Differs from Sun Sign and Lagna, and Why Matching and Dasha Use It",
+  description:
+    "Chandra Rashi is your Vedic moon sign — not the Western sun sign. See how it differs from lagna, how birth details find it, and why gun milan and dasha use it.",
+  keyword: "vedic moon sign chandra rashi",
+  published: "2026-12-23",
+  updated: "2026-12-23",
+  shortAnswer: {
+    heading: "Short answer: what is Chandra Rashi?",
+    text: "Chandra Rashi is the sidereal (Vedic) sign the Moon occupied at your birth. In India this is usually what people mean by “meri rashi”: rashifal, Ashtakoot gun milan and Sade Sati are read from it. It is not your Western sun sign, and it is not your Lagna (ascendant). You find it from birth date, time and place; for the step-by-step method see [rashi kaise pata kare](/blog/rashi-kaise-pata-kare), or check in seconds with the free [Vedic moon sign calculator](/moon-sign).",
+  },
+  intro:
+    "Agar aapne kabhi magazine ka “star sign” aur pandit ji ki “rashi” milayi ho, to farak clear hoga — dono aksar match nahi karte. Yeh English guide Chandra Rashi (the Vedic moon sign) ko samjhati hai: what it is, how it differs from the Western sun sign and from Lagna, how birth date, time and place reveal it, and why kundli matching and Vimshottari dasha both start from the Moon. Calm, practical framing — no fear language, and no puja or gemstone pitches. Sidereal zodiac with the Lahiri ayanamsa, the system Indian panchangs use.",
+  body: [
+    { type: "h2", text: "What Chandra Rashi actually is" },
+    {
+      type: "p",
+      text: "In Jyotish, Chandra Rashi is simply the zodiac sign that held the Moon at the moment you were born. The Moon moves through one rashi in roughly two and a quarter days, so your moon sign is a birth fact, not a personality quiz you pick from a date range in a newspaper.",
+    },
+    {
+      type: "p",
+      text: "Classical Indian practice treats the Moon as the karaka of the mind (manas), emotional weather and daily comfort. That is why gochar (transit) rashifal in India is almost always cast from the Moon, and why family forms that ask for “rashi” almost always mean Chandra Rashi — not the tropical sun sign printed next to your birthday on a Western app.",
+    },
+    {
+      type: "p",
+      text: "Chandra Rashi sits in the sidereal (nirayana) zodiac. Astrojanta uses the Lahiri (Chitrapaksha) ayanamsa, the same reference most Indian panchangs and kundli software share. That choice is what keeps a Vedic moon sign aligned with the chart your family purohit is likely to use.",
+    },
+
+    { type: "h2", text: "Chandra Rashi vs Western sun sign vs Lagna" },
+    {
+      type: "p",
+      text: "Three labels get mixed up online. Keeping them separate saves a lot of wrong-rashi reading:",
+    },
+    {
+      type: "table",
+      head: ["Label", "What it marks", "What people usually use it for"],
+      rows: [
+        [
+          "Chandra Rashi (Vedic moon sign)",
+          "Sidereal sign of the Moon at birth",
+          "Indian rashifal, gun milan, Sade Sati, naamakshar from birth nakshatra",
+        ],
+        [
+          "Western sun sign",
+          "Tropical sign of the Sun at birth",
+          "Magazine horoscopes and many global astrology apps",
+        ],
+        [
+          "Lagna (ascendant)",
+          "Sidereal sign rising on the eastern horizon at birth",
+          "The 12 houses of the kundli; needs a reliable birth time",
+        ],
+      ],
+    },
+    {
+      type: "p",
+      text: "The Western sun sign and the Vedic Moon sign answer different questions. The sun sign follows the tropical zodiac; Chandra Rashi follows the sidereal zodiac and tracks the Moon, not the Sun. Ayanamsa (today roughly twenty-four degrees) shifts the tropical and sidereal frames, so even a Vedic Surya rashi often sits one sign behind a tropical sun sign — and your Moon can be in any of the twelve rashis on a given birthday.",
+    },
+    {
+      type: "p",
+      text: "Lagna is a third layer. It turns about every two hours, so house cusps and Lagna itself change quickly. Career, body and “how life shows up outwardly” are often read from Lagna; mood, matching and many transit shortcuts stay with the Moon. You need both for a full kundli — but when someone in India says “batao meri rashi”, they almost always want Chandra Rashi.",
+    },
+    {
+      type: "p",
+      text: "Naam rashi (from the first letter of a name) is a fourth, separate idea. It only matches the birth Moon when the name was truly chosen from the janm nakshatra’s akshar. Modern names chosen for preference often diverge — another reason birth details beat guesswork.",
+    },
+
+    { type: "h2", text: "How birth date, time and place find your moon sign" },
+    {
+      type: "p",
+      text: "Astronomically, the engine needs three inputs: the calendar date of birth, the clock time at that place, and the geographic coordinates (so the software can convert local civil time to a precise instant). From that instant it places the Moon in the sidereal zodiac and reads off the rashi, nakshatra and pada.",
+    },
+    {
+      type: "ul",
+      items: [
+        "Date alone is sometimes enough: if the Moon stayed inside one rashi for the whole local day, morning and night births share the same Chandra Rashi.",
+        "On a day the Moon changes sign, morning and evening births can differ — that is when birth time matters most for the rashi itself.",
+        "Nakshatra flips faster than rashi (often within a day), and Lagna flips every couple of hours — both need a trustworthy time for a full chart.",
+        "Place matters because time zones and historical offsets differ; use the birth city, not where you live now.",
+      ],
+    },
+    {
+      type: "p",
+      text: "If you want the practical checklist — documents to check, how to test a missing time with a midnight-to-midnight range, and why newspaper signs disagree — use the Hindi/Hinglish walkthrough [rashi kaise pata kare](/blog/rashi-kaise-pata-kare). To see your own result without doing the arithmetic by hand, open the free [Vedic moon sign calculator](/moon-sign); for Lagna, dasha and the full planetary table, generate a [free janam kundli](/kundli).",
+    },
+
+    { type: "h2", text: "Why kundli matching starts from the Moon" },
+    {
+      type: "p",
+      text: "Ashtakoot gun milan scores thirty-six gun across eight koots. Every one of those koots is derived from the bride’s and groom’s Chandra Rashi and birth nakshatra — not from their sun signs. Varna, Vashya, Tara, Yoni, Graha Maitri, Gana, Bhakoot and Nadi all sit on that lunar pair.",
+    },
+    {
+      type: "p",
+      text: "That is why a wrong moon sign quietly breaks the whole score: Bhakoot and Nadi in particular can flip from full points to zero if either person’s Chandra Rashi or nakshatra is misstated. Families that only know a naam akshar or a Western sun sign are not matching the same data a classical milan expects.",
+    },
+    {
+      type: "p",
+      text: "Gun milan is also not the whole marriage picture. Manglik checks and the seventh-house story need the wider chart, and many families still ask a purohit to weigh dasha timing before locking a date. For the score itself, though, the Moon is the doorway — try a free [kundli matching](/matching) run once both moon signs and nakshatras are confirmed, and read [kundli milan online free](/blog/kundli-milan-online-free) or [kitne gun milne chahiye](/blog/kitne-gun-milne-chahiye) for how the thirty-six gun are usually read.",
+    },
+
+    { type: "h2", text: "Why Vimshottari dasha also begins with the Moon" },
+    {
+      type: "p",
+      text: "Vimshottari is the 120-year dasha scheme most North Indian charts use. Your opening mahadasha is fixed by the Moon’s birth nakshatra, not by the sun sign and not by Lagna. The portion of that nakshatra the Moon had already crossed at birth becomes the “balance” of the first mahadasha; after that balance ends, the fixed planetary order continues.",
+    },
+    {
+      type: "p",
+      text: "So Chandra Rashi and nakshatra do two jobs at once in timing work: the rashi frames many transit (gochar) shortcuts from the Moon, and the nakshatra sets which dasha clock you are born inside. If the moon sign or nakshatra is wrong, both the matching score and the dasha timeline shift. The arithmetic — balance, antardasha lengths and a full worked example — is in [Vimshottari mahadasha](/blog/vimshottari-mahadasha); your [free kundli](/kundli) prints the timeline once the birth data is set.",
+    },
+
+    { type: "h2", text: "A calm way to use your moon sign" },
+    {
+      type: "ul",
+      items: [
+        "Confirm Chandra Rashi and nakshatra from birth details before you trust a rashifal column or a milan printout.",
+        "Read Indian monthlies and yearbooks from the Moon; keep Western sun-sign columns as a separate, tropical language.",
+        "Use Lagna when you care about houses, career patterning and body significations — after the birth time is reliable.",
+        "Treat gun milan and dasha as structured traditional tools, not as fear triggers or sales funnels for remedies.",
+      ],
+    },
+    {
+      type: "p",
+      text: "If a question about your chart is still open — career timing, a rishta score, a dasha window — ask it against the calculated chart with the [AI astrologer](/ai-astrologer) in Hindi or English. The model interprets engine output; it does not invent planetary positions.",
+    },
+
+    { type: "h2", text: "Disclaimer" },
+    {
+      type: "p",
+      text: "Chandra Rashi is an astronomical placement: with correct birth data it is determinate. Interpretations of matching scores, dashas and transits are traditional guidance for reflection, not certainty, and not medical, legal, financial or psychological advice. Astrojanta does not sell gemstones, pujas or paid remedies.",
+    },
+  ],
+  faqs: [
+    {
+      q: "What is Chandra Rashi in Vedic astrology?",
+      a: "Chandra Rashi is the sidereal sign the Moon occupied at your birth. In India it is the usual meaning of “rashi” for rashifal, gun milan and Sade Sati.",
+    },
+    {
+      q: "Is the Vedic moon sign the same as the Western sun sign?",
+      a: "No. The Western sun sign uses the tropical zodiac and the Sun; Chandra Rashi uses the sidereal zodiac and the Moon. They often disagree, and that is expected.",
+    },
+    {
+      q: "How is Chandra Rashi different from Lagna?",
+      a: "Chandra Rashi is the Moon’s birth sign; Lagna is the sign rising at birth and sets the twelve houses. Matching and many transit shortcuts use the Moon; house-based reading needs Lagna and a good birth time.",
+    },
+    {
+      q: "How do I find my Vedic moon sign from birth details?",
+      a: "Enter birth date, time and place in the free [Vedic moon sign calculator](/moon-sign). For a detailed checklist when time is missing, follow [rashi kaise pata kare](/blog/rashi-kaise-pata-kare).",
+    },
+    {
+      q: "Why does kundli matching need Chandra Rashi?",
+      a: "Ashtakoot’s thirty-six gun are computed from both people’s Moon signs and nakshatras. A wrong moon sign can change Bhakoot, Nadi and the total score.",
+    },
+    {
+      q: "Why does dasha depend on the Moon?",
+      a: "In Vimshottari, the first mahadasha and its remaining balance come from the Moon’s birth nakshatra. That lunar starting point sets the whole 120-year sequence you are born into.",
+    },
+  ],
+};
+
 export const POSTS: Post[] = [
+  vedicMoonSignChandraRashi,
   january2027Rashifal,
   april2027ShaadiMuhurat,
   makarSankranti2027,
