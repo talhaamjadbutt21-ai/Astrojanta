@@ -26,6 +26,11 @@ const TOOLS: { path: string; name: string; text: string }[] = [
     text: "Vedic Chandra rashi, birth nakshatra and pada, plus a Vedic vs Western sign comparison. No sign-up.",
   },
   {
+    path: "/sade-sati",
+    name: "Sade Sati (Shani) calculator",
+    text: "Checks whether Saturn is transiting the 12th, 1st or 2nd sign from the natal Moon, names the phase, and lists engine-computed Saturn sign-transit periods. No sign-up.",
+  },
+  {
     path: "/ai-astrologer",
     name: "AI astrologer chat",
     text: "Answers questions about your calculated chart in Hindi, Hinglish or English. Needs a free account.",

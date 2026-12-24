@@ -126,6 +126,7 @@ describe("auth", () => {
     expect(body.features.matching.limit).toBe(3);
     expect(body.features.manglik.limit).toBe(3);
     expect(body.features.moon_sign.limit).toBe(3);
+    expect(body.features.sade_sati.limit).toBe(3);
     expect(body.features.chat.limit).toBe(0);
   });
 

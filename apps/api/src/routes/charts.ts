@@ -15,7 +15,14 @@ export async function chartRoutes(app: FastifyInstance, { db, env }: AppContext)
     try {
       const chart = computeChart(birth);
       const quota = await consumeFeature(db, env, request, reply, feature);
-      return { chart, transits: computeTransits(chart.planets.find((p) => p.name === "Moon")!.signIndex), quota };
+      const moonSignIndex = chart.planets.find((p) => p.name === "Moon")!.signIndex;
+      return {
+        chart,
+        transits: computeTransits(moonSignIndex, new Date(), {
+          includeSadeSatiPeriods: feature === "sade_sati",
+        }),
+        quota,
+      };
     } catch (err) {
       if (err instanceof InvalidTimezoneError) {
         throw new AppError("VALIDATION", "Unknown time zone for birthplace", { "place.timezone": [err.message] });

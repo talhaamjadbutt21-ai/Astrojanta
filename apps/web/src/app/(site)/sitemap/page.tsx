@@ -32,6 +32,11 @@ const TOOLS = [
     text: "Mars from the Lagna and the Moon, with cancellations.",
   },
   { href: "/moon-sign", label: "Moon sign & Nakshatra finder", text: "Your Vedic Rashi, birth star and pada." },
+  {
+    href: "/sade-sati",
+    label: "Sade Sati calculator",
+    text: "Shani transit vs natal Moon — phase and Saturn sign periods.",
+  },
   { href: "/ai-astrologer", label: "AI astrologer", text: "Ask about your own chart in Hindi, Hinglish or English." },
 ];
 

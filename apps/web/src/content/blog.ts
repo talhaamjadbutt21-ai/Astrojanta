@@ -1952,7 +1952,7 @@ const shaniSadeSati2026: Post = {
     },
     {
       type: "p",
-      text: 'Not sure of your Moon sign? Many people in India know their "naam rashi" from the first letter of their name, but that is not always the same as the Chandra rashi in your birth chart. Find your real Moon sign and nakshatra in seconds with the free [Moon sign finder](/moon-sign), or generate your full [free kundli](/kundli), which also shows your current Sade Sati status.',
+      text: 'Not sure of your Moon sign? Many people in India know their "naam rashi" from the first letter of their name, but that is not always the same as the Chandra rashi in your birth chart. Find your real Moon sign and nakshatra in seconds with the free [Moon sign finder](/moon-sign), check whether Sade Sati is running with the free [Sade Sati calculator](/sade-sati), or generate your full [free kundli](/kundli), which also shows your current Sade Sati status.',
     },
 
     { type: "h2", text: "Shani transit 2026 dates in IST (Shani vakri and margi)" },
@@ -5613,7 +5613,7 @@ const sadeSati2027: Post = {
     { type: "h2", text: "Apni Sade Sati kaise check karein" },
     {
       type: "p",
-      text: "Sabse pehle [Moon sign calculator](/moon-sign) se apni Chandra rashi aur nakshatra dekhein. Phir apni [free kundli](/kundli) banayein — usmein Sade Sati ka status, Lagna aur chal rahi dasha dikhti hai. Sade Sati ka asar bahut had tak aapki Mahadasha par depend karta hai; isko samajhne ke liye hamari [Vimshottari Mahadasha guide](/blog/vimshottari-mahadasha) padhein. Koi sawaal ho to [AI astrologer](/ai-astrologer) se Hindi ya English mein poochein, jaise 'Meri Sade Sati kab khatam hogi?'.",
+      text: "Sabse pehle free [Sade Sati calculator](/sade-sati) se check karein — woh aapki Chandra rashi nikal kar batata hai ki Sade Sati chal rahi hai ya nahi, kaunsa phase hai, aur Shani ki relevant rashi periods. Chandra rashi alag se dekhni ho to [Moon sign calculator](/moon-sign) use karein. Phir apni [free kundli](/kundli) banayein — usmein Lagna aur chal rahi dasha dikhti hai. Sade Sati ka asar bahut had tak aapki Mahadasha par depend karta hai; isko samajhne ke liye hamari [Vimshottari Mahadasha guide](/blog/vimshottari-mahadasha) padhein. Koi sawaal ho to [AI astrologer](/ai-astrologer) se Hindi ya English mein poochein, jaise 'Meri Sade Sati kab khatam hogi?'.",
     },
   ],
   faqs: [
