@@ -1,4 +1,4 @@
-import { birthDetailsSchema } from "@astrojanta/shared";
+import { birthDetailsSchema, SIGNS } from "@astrojanta/shared";
 import { describe, expect, it } from "vitest";
 import {
   computeChart,
@@ -163,7 +163,23 @@ describe("transits", () => {
   it("reports Sade Sati phase from Saturn relative to natal Moon", () => {
     const at = new Date("2026-10-06T00:00:00Z");
     const saturnSign = Math.floor(siderealLongitude("Saturn", at) / 30);
-    expect(computeTransits(saturnSign, at).sadeSati).toEqual({ active: true, phase: "peak" });
+    const peak = computeTransits(saturnSign, at, { includeSadeSatiPeriods: true }).sadeSati;
+    expect(peak.active).toBe(true);
+    expect(peak.phase).toBe("peak");
+    expect(peak.periods.some((p) => p.phase === "peak" && p.sign === SIGNS[saturnSign]!)).toBe(true);
     expect(computeTransits((saturnSign + 6) % 12, at).sadeSati.active).toBe(false);
+    expect(computeTransits(saturnSign, at).sadeSati.periods).toEqual([]);
+  });
+
+  it("computes Saturn Meena ingress near the published 2025 date", () => {
+    const at = new Date("2026-06-01T00:00:00Z");
+    // Pisces Moon → peak while Saturn is in Pisces
+    const pisces = SIGNS.indexOf("Pisces");
+    const { periods } = computeTransits(pisces, at, { includeSadeSatiPeriods: true }).sadeSati;
+    const peakWindows = periods.filter((p) => p.phase === "peak" && p.sign === "Pisces" && p.start);
+    expect(peakWindows.length).toBeGreaterThan(0);
+    const start = new Date(peakWindows[0]!.start!);
+    // Blog / Drik: Saturn entered Meena on 29–30 March 2025 IST
+    expect(start.toISOString().slice(0, 10)).toBe("2025-03-29");
   });
 });

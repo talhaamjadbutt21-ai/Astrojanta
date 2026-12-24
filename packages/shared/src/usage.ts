@@ -1,9 +1,9 @@
 import { z } from "zod";
 
-export const PRODUCT_FEATURES = ["kundli", "matching", "manglik", "moon_sign", "chat"] as const;
+export const PRODUCT_FEATURES = ["kundli", "matching", "manglik", "moon_sign", "sade_sati", "chat"] as const;
 export type ProductFeature = (typeof PRODUCT_FEATURES)[number];
 export const productFeatureSchema = z.enum(PRODUCT_FEATURES);
-export const chartFeatureSchema = z.enum(["kundli", "manglik", "moon_sign"]);
+export const chartFeatureSchema = z.enum(["kundli", "manglik", "moon_sign", "sade_sati"]);
 export type ChartFeature = z.infer<typeof chartFeatureSchema>;
 
 /** httpOnly cookie that identifies a signed-out visitor for per-tool daily limits. */

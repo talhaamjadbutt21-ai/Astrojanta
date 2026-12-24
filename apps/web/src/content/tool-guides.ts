@@ -494,3 +494,80 @@ export const moonSignGuide: ToolGuide = {
     { q: "Which ayanamsa is used?", a: "Astrojanta uses the Lahiri (Chitrapaksha) ayanamsa." },
   ],
 };
+
+export const sadeSatiGuide: ToolGuide = {
+  id: "sade-sati",
+  path: "/sade-sati",
+  appName: "Astrojanta Sade Sati Calculator",
+  heading: "Sade Sati (Shani) explained",
+  updated: "2026-12-24",
+  lead: {
+    heading: "Sade Sati kya hai? Free check kaise karein",
+    text: "Sade Sati woh ~7.5 saal ka daur hai jab Shani (Saturn) aapki Chandra rashi se pehle, usi, aur uske baad wali rashi mein gochar karta hai. Janam tithi, samay aur jagah daalkar free check karein — status, phase (rising / peak / setting) aur Shani ki relevant rashi periods, Vedic Lahiri calculation se. Sign-up ki zaroorat nahi.",
+  },
+  sections: [
+    {
+      title: "How Sade Sati is counted",
+      paragraphs: [
+        "Sade Sati is counted only from your natal Moon sign (Chandra rashi), not from your Western sun sign or naam rashi. Saturn takes about 29.5 years to circle the zodiac and spends roughly two and a half years in each sign. When it transits the sign before your Moon (12th), the Moon's own sign (1st), and the sign after (2nd), that stretch is called Sade Sati — about seven and a half years in total.",
+        "Astrojanta uses the same sidereal Lahiri engine as the rest of the site. The calculator finds your Moon sign from birth details, compares it with Saturn's current sidereal position, and lists the engine-computed windows when Saturn occupies those three signs.",
+      ],
+    },
+    {
+      title: "The three phases (chadhti, madhya, utarti)",
+      asH2: true,
+      paragraphs: [],
+      table: {
+        head: ["Phase", "Saturn from Moon", "Common name"],
+        rows: [
+          ["Rising", "12th sign", "Chadhti Sade Sati — the approach"],
+          ["Peak", "1st sign (on the Moon)", "Madhya Sade Sati — often felt most strongly"],
+          ["Setting", "2nd sign", "Utarti Sade Sati — the winding down"],
+        ],
+      },
+      afterTable: [
+        "How a phase feels depends on the whole chart and the running dasha — not on the transit label alone. For year-wise lists see [Shani Sade Sati 2026](/blog/shani-sade-sati-2026) and [Sade Sati 2027](/blog/sade-sati-2027).",
+      ],
+    },
+    {
+      title: "What this calculator shows (and what it does not)",
+      paragraphs: [
+        "You get your Chandra rashi, whether Sade Sati is active now, which phase if it is, Saturn's current sign, and Saturn sign-transit periods for the three Sade Sati signs around today — dates come from our ephemeris, not from guessed calendars. If the engine cannot pin an ingress or egress inside its search span, that date is left blank rather than invented.",
+        "This page does not sell gemstones, pujas or paid remedies. For a fuller picture — Lagna, houses and Vimshottari dasha — use the [free Janam Kundli](/kundli).",
+      ],
+    },
+  ],
+  related: [
+    { href: "/moon-sign", label: "Moon Sign & Nakshatra Calculator", text: "confirm Chandra rashi and birth star." },
+    { href: "/kundli", label: "Free Janam Kundli", text: "full chart with dasha and current transits." },
+    { href: "/manglik", label: "Manglik Dosha Calculator", text: "Mars check often paired with marriage questions." },
+    { href: "/ai-astrologer", label: "AI Astrologer", text: "ask about Sade Sati in Hindi or English." },
+  ],
+  guides: {
+    heading: "Sade Sati aur Shani se jude guides",
+    intro: "Status mil gaya? Ab saal-wise lists aur context padhein:",
+    slugs: ["shani-sade-sati-2026", "sade-sati-2027", "rashifal-2027", "rashi-kaise-pata-kare", "vimshottari-mahadasha"],
+  },
+  faqs: [
+    {
+      q: "How do I know if my Sade Sati is running?",
+      a: "Enter your birth date, time and place. If Saturn is currently in the 12th, 1st or 2nd sign from your natal Moon, Sade Sati is active and the calculator names the phase.",
+    },
+    {
+      q: "Is Sade Sati from naam rashi or Moon sign?",
+      a: "From the natal Moon sign (Chandra rashi) in the birth chart — not from the naam rashi taken from the first letter of a name.",
+    },
+    {
+      q: "Do I need exact birth time?",
+      a: "Usually the date is enough for the Moon sign. If the Moon changed sign on your birth day, the time decides the rashi and therefore the Sade Sati result.",
+    },
+    {
+      q: "Where do the Saturn transit dates come from?",
+      a: "From Astrojanta's own calculation engine (sidereal zodiac, Lahiri ayanamsa). Dates are omitted when the engine cannot resolve an ingress or egress in the search window — we do not invent them.",
+    },
+    {
+      q: "Which ayanamsa is used?",
+      a: "Astrojanta uses the Lahiri (Chitrapaksha) ayanamsa.",
+    },
+  ],
+};

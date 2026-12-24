@@ -25,6 +25,7 @@ Define the client application: pages, UI behavior, and how it talks to the backe
 | `/matching` | Public | Ashtakoot Guna Milan |
 | `/manglik` | Public | Manglik dosha calculator |
 | `/moon-sign` | Public | Moon sign and nakshatra |
+| `/sade-sati` | Public | Sade Sati status from natal Moon and Saturn transit |
 | `/pricing` | Public | Free vs Pro; request payment link by email |
 | `/privacy` | Public | Privacy Policy (DPDP) |
 | `/terms` | Public | Terms of Use |

@@ -130,8 +130,103 @@ export function computeChart(birth: BirthDetails, options: ChartOptions = {}): C
   };
 }
 
+const DAY_MS = 86_400_000;
+/** Sample step for Saturn sign windows — fine enough to catch ingresses; refined by binary search. */
+const SATURN_SAMPLE_MS = 3 * DAY_MS;
+/** Look ± this span around `at` for Sade Sati sign windows (covers one full ~7.5y cycle with margin). */
+const SADE_SATI_SEARCH_MS = 10 * 365.25 * DAY_MS;
+
+function saturnSignAt(date: Date): number {
+  return signIndexOf(siderealLongitude("Saturn", date));
+}
+
+/** First instant in (before, after] when Saturn's sidereal sign differs from `before`. */
+function refineSaturnSignBoundary(before: Date, after: Date): Date {
+  let lo = before.getTime();
+  let hi = after.getTime();
+  const signBefore = saturnSignAt(before);
+  while (hi - lo > 60_000) {
+    const mid = new Date((lo + hi) / 2);
+    if (saturnSignAt(mid) === signBefore) lo = mid.getTime();
+    else hi = mid.getTime();
+  }
+  return new Date(hi);
+}
+
+/**
+ * Contiguous windows when Saturn occupies `signIndex` between `from` and `to`.
+ * `start` / `end` are omitted when the window is clipped by the search span (not a real ingress/egress).
+ */
+function saturnWindowsInSign(
+  signIndex: number,
+  from: Date,
+  to: Date,
+): { start?: Date; end?: Date }[] {
+  const windows: { start?: Date; end?: Date }[] = [];
+  let t = from.getTime();
+  const endMs = to.getTime();
+  let prevSign = saturnSignAt(from);
+  let open: { start?: Date } | null = prevSign === signIndex ? { start: undefined } : null;
+
+  while (t < endMs) {
+    const nextMs = Math.min(t + SATURN_SAMPLE_MS, endMs);
+    const nextDate = new Date(nextMs);
+    const nextSign = saturnSignAt(nextDate);
+    if (nextSign !== prevSign) {
+      const boundary = refineSaturnSignBoundary(new Date(t), nextDate);
+      if (prevSign === signIndex && open) {
+        windows.push({ start: open.start, end: boundary });
+        open = null;
+      }
+      if (nextSign === signIndex) open = { start: boundary };
+      prevSign = nextSign;
+    }
+    t = nextMs;
+  }
+
+  if (open && prevSign === signIndex) {
+    windows.push({ start: open.start, end: undefined });
+  }
+  return windows;
+}
+
+function sadeSatiPeriods(natalMoonSignIndex: number, at: Date) {
+  const risingSign = (natalMoonSignIndex + 11) % 12;
+  const peakSign = natalMoonSignIndex;
+  const settingSign = (natalMoonSignIndex + 1) % 12;
+  const from = new Date(at.getTime() - SADE_SATI_SEARCH_MS);
+  const to = new Date(at.getTime() + SADE_SATI_SEARCH_MS);
+
+  const phases: { phase: "rising" | "peak" | "setting"; signIndex: number }[] = [
+    { phase: "rising", signIndex: risingSign },
+    { phase: "peak", signIndex: peakSign },
+    { phase: "setting", signIndex: settingSign },
+  ];
+
+  return phases.flatMap(({ phase, signIndex }) =>
+    saturnWindowsInSign(signIndex, from, to).map((w) => ({
+      phase,
+      sign: SIGNS[signIndex]!,
+      ...(w.start ? { start: w.start.toISOString() } : {}),
+      ...(w.end ? { end: w.end.toISOString() } : {}),
+    })),
+  );
+}
+
+export type TransitOptions = {
+  /**
+   * When true, fill `sadeSati.periods` by searching Saturn ingresses (±10y).
+   * Off by default so everyday chart calls stay fast; the Sade Sati tool turns it on.
+   */
+  includeSadeSatiPeriods?: boolean;
+};
+
 /** Current planetary transits relative to a natal Moon sign (for Gochar and Sade Sati). */
-export function computeTransits(natalMoonSignIndex: number, at: Date = new Date()): TransitSnapshot {
+export function computeTransits(
+  natalMoonSignIndex: number,
+  at: Date = new Date(),
+  options: TransitOptions = {},
+): TransitSnapshot {
   const planets = positionsAt(at, null);
   const saturn = planets.find((p) => p.name === "Saturn")!;
   const fromMoon = houseFrom(natalMoonSignIndex, saturn.signIndex);
@@ -146,6 +241,10 @@ export function computeTransits(natalMoonSignIndex: number, at: Date = new Date(
       retrograde,
       nakshatra,
     })),
-    sadeSati: { active: phase !== null, phase },
+    sadeSati: {
+      active: phase !== null,
+      phase,
+      periods: options.includeSadeSatiPeriods ? sadeSatiPeriods(natalMoonSignIndex, at) : [],
+    },
   };
 }

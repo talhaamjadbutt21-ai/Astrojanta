@@ -133,8 +133,23 @@ export interface Chart {
   yogas: { name: string; description: string }[];
 }
 
+/** One Saturn occupation of a Sade Sati sign (12th / 1st / 2nd from natal Moon). */
+export interface SadeSatiPeriod {
+  phase: "rising" | "peak" | "setting";
+  sign: Sign;
+  /** ISO instant Saturn entered this sign for this window; omitted if outside the search span. */
+  start?: string;
+  /** ISO instant Saturn left this sign for this window; omitted if still in sign at search end. */
+  end?: string;
+}
+
 export interface TransitSnapshot {
   at: string;
   planets: Pick<PlanetPosition, "name" | "sign" | "degree" | "retrograde" | "nakshatra">[];
-  sadeSati: { active: boolean; phase: "rising" | "peak" | "setting" | null };
+  sadeSati: {
+    active: boolean;
+    phase: "rising" | "peak" | "setting" | null;
+    /** Saturn sign-transit windows for the three Sade Sati signs near `at` (engine-computed). */
+    periods: SadeSatiPeriod[];
+  };
 }

@@ -65,7 +65,9 @@ export const featureUses = pgTable(
     id: uuid("id").primaryKey().defaultRandom(),
     subjectType: text("subject_type", { enum: ["user", "guest"] }).notNull(),
     subjectId: text("subject_id").notNull(),
-    feature: text("feature", { enum: ["kundli", "matching", "manglik", "moon_sign", "chat"] }).notNull(),
+    feature: text("feature", {
+      enum: ["kundli", "matching", "manglik", "moon_sign", "sade_sati", "chat"],
+    }).notNull(),
     createdAt: timestamp("created_at", { withTimezone: true }).notNull().defaultNow(),
   },
   (t) => [index("feature_uses_subject_idx").on(t.subjectId, t.feature, t.createdAt)],

@@ -1,4 +1,4 @@
-export { type ChartOptions, computeChart, computeTransits } from "./chart";
+export { type ChartOptions, computeChart, computeTransits, type TransitOptions } from "./chart";
 export { ENGINE_VERSION } from "./constants";
 export { currentDasha, vimshottari } from "./dasha";
 export { lahiriAyanamsa, siderealAscendant, siderealLongitude } from "./ephemeris";
