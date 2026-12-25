@@ -37,6 +37,11 @@ const TOOLS = [
     label: "Sade Sati calculator",
     text: "Shani transit vs natal Moon — phase and Saturn sign periods.",
   },
+  {
+    href: "/mahadasha",
+    label: "Mahadasha calculator",
+    text: "Vimshottari sequence from natal Moon nakshatra — balance, current maha–antar.",
+  },
   { href: "/ai-astrologer", label: "AI astrologer", text: "Ask about your own chart in Hindi, Hinglish or English." },
 ];
 

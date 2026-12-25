@@ -26,6 +26,7 @@ Define the client application: pages, UI behavior, and how it talks to the backe
 | `/manglik` | Public | Manglik dosha calculator |
 | `/moon-sign` | Public | Moon sign and nakshatra |
 | `/sade-sati` | Public | Sade Sati status from natal Moon and Saturn transit |
+| `/mahadasha` | Public | Vimshottari Mahadasha sequence from natal Moon nakshatra |
 | `/pricing` | Public | Free vs Pro; request payment link by email |
 | `/privacy` | Public | Privacy Policy (DPDP) |
 | `/terms` | Public | Terms of Use |

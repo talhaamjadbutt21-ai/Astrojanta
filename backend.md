@@ -56,7 +56,7 @@ The web app never uses `@supabase/supabase-js`. Register and login are `POST /ap
 | `POST` | `/api/auth/login` | No | Start session |
 | `POST` | `/api/auth/logout` | Yes | End session |
 | `GET` | `/api/auth/me` | Yes | Current user profile |
-| `POST` | `/api/charts` | No | Compute a birth chart (`?feature=kundli\|manglik\|moon_sign\|sade_sati`); spends one daily attempt |
+| `POST` | `/api/charts` | No | Compute a birth chart (`?feature=kundli\|manglik\|moon_sign\|sade_sati\|mahadasha`); spends one daily attempt |
 | `POST` | `/api/matching` | No | Ashtakoot Guna Milan; spends one daily matching attempt |
 | `GET` | `/api/usage` | No | Daily remaining attempts per tool (guest cookie or signed-in user) |
 | `GET` | `/api/pro/config` | No | Manual Pro request email |

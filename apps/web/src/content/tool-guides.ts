@@ -571,3 +571,87 @@ export const sadeSatiGuide: ToolGuide = {
     },
   ],
 };
+
+export const mahadashaGuide: ToolGuide = {
+  id: "mahadasha",
+  path: "/mahadasha",
+  appName: "Astrojanta Mahadasha Calculator",
+  heading: "Vimshottari Mahadasha explained",
+  updated: "2026-12-25",
+  lead: {
+    heading: "Mahadasha kya hai? Free check kaise karein",
+    text: "Mahadasha Vimshottari dasha ka bada daur hai — Chandra ke janma nakshatra se shuru hota hai, aur har graha ke fixed saal milkar 120 saal ka cycle banate hain. Janam tithi, samay aur jagah daalkar free check karein: dasha balance at birth, poori mahadasha sequence, aur chal rahi mahadasha–antardasha. Wahi Lahiri engine jo [free kundli](/kundli) use karti hai. Sign-up ki zaroorat nahi.",
+  },
+  sections: [
+    {
+      title: "How the sequence is calculated",
+      paragraphs: [
+        "Your starting mahadasha is the lord of the Moon's nakshatra at birth. You do not get that planet's full length: whatever fraction of the nakshatra the Moon had already crossed counts as used before birth. What remains is the dasha balance. After that, the nine lords run in a fixed order — Ketu, Venus, Sun, Moon, Mars, Rahu, Jupiter, Saturn, Mercury — for 7, 20, 6, 10, 7, 18, 16, 19 and 17 years.",
+        "Astrojanta uses the same sidereal Lahiri engine as the rest of the site. Dates come from your Moon's exact longitude; if the engine cannot produce a value, that field is left out rather than guessed.",
+      ],
+    },
+    {
+      title: "Mahadasha and antardasha",
+      asH2: true,
+      paragraphs: [],
+      table: {
+        head: ["Level", "What it is", "Typical length"],
+        rows: [
+          ["Mahadasha", "Main planetary period", "6 to 20 years, fixed per graha"],
+          ["Antardasha (bhukti)", "Sub-period inside the mahadasha", "Months to a few years: (maha × antar) ÷ 120"],
+          ["Dasha balance", "Remainder of the birth mahadasha", "A fraction of that lord's full years"],
+        ],
+      },
+      afterTable: [
+        "For the full arithmetic — balance formula, antardasha grid and a worked timeline — see [Vimshottari mahadasha kaise nikalein](/blog/vimshottari-mahadasha).",
+      ],
+    },
+    {
+      title: "What this calculator shows (and what it does not)",
+      paragraphs: [
+        "You get your janma nakshatra, Chandra rashi, the dasha balance at birth, the nine-mahadasha sequence with start and end years, the currently running mahadasha–antardasha when the engine can place today inside the cycle, and the antardasha list inside the current mahadasha.",
+        "This page does not calculate pratyantardasha or other systems such as Yogini, and it does not sell gemstones, pujas or paid remedies. For Lagna, houses and Navamsa together with the same dasha timeline, use the [free Janam Kundli](/kundli).",
+      ],
+    },
+  ],
+  related: [
+    { href: "/kundli", label: "Free Janam Kundli", text: "full chart with the same Vimshottari timeline." },
+    { href: "/moon-sign", label: "Moon Sign & Nakshatra Calculator", text: "confirm Chandra rashi and birth star." },
+    { href: "/sade-sati", label: "Sade Sati Calculator", text: "Shani transit is separate from Shani mahadasha." },
+    { href: "/ai-astrologer", label: "AI Astrologer", text: "ask about your running dasha in Hindi or English." },
+  ],
+  guides: {
+    heading: "Mahadasha aur timing se jude guides",
+    intro: "Sequence mil gayi? Ab padhne aur timing ke guides:",
+    slugs: [
+      "vimshottari-mahadasha",
+      "ai-kundli-reader",
+      "kundli-se-shaadi-ki-umar",
+      "shani-sade-sati-2026",
+      "rashi-kaise-pata-kare",
+    ],
+  },
+  faqs: [
+    {
+      q: "Mahadasha kaise nikalte hain?",
+      a: "From the Moon's nakshatra at birth. That nakshatra's lord starts your sequence; the unused fraction of the nakshatra becomes the dasha balance, then the fixed 120-year order follows.",
+    },
+    {
+      q: "Dasha balance kya hota hai?",
+      a: "The part of the first mahadasha still left at birth. If the Moon had already crossed part of its nakshatra, the same fraction of that lord's years counts as used before you were born.",
+    },
+    {
+      q: "Do I need exact birth time?",
+      a: "Yes for a precise balance. The Moon moves about 13° a day — roughly one nakshatra — so a wrong time near a nakshatra boundary can shift every date that follows.",
+    },
+    {
+      q: "Is Shani mahadasha the same as Sade Sati?",
+      a: "No. Mahadasha is a dasha period from your own Moon nakshatra; Sade Sati is a Saturn transit around your Moon sign. They can overlap, run separately, or neither apply.",
+    },
+    {
+      q: "Which ayanamsa is used?",
+      a: "Astrojanta uses the Lahiri (Chitrapaksha) ayanamsa — the same engine as the free Kundli.",
+    },
+  ],
+};
+

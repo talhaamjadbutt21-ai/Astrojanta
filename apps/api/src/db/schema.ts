@@ -66,7 +66,7 @@ export const featureUses = pgTable(
     subjectType: text("subject_type", { enum: ["user", "guest"] }).notNull(),
     subjectId: text("subject_id").notNull(),
     feature: text("feature", {
-      enum: ["kundli", "matching", "manglik", "moon_sign", "sade_sati", "chat"],
+      enum: ["kundli", "matching", "manglik", "moon_sign", "sade_sati", "mahadasha", "chat"],
     }).notNull(),
     createdAt: timestamp("created_at", { withTimezone: true }).notNull().defaultNow(),
   },

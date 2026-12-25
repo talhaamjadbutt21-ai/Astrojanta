@@ -31,6 +31,11 @@ const TOOLS: { path: string; name: string; text: string }[] = [
     text: "Checks whether Saturn is transiting the 12th, 1st or 2nd sign from the natal Moon, names the phase, and lists engine-computed Saturn sign-transit periods. No sign-up.",
   },
   {
+    path: "/mahadasha",
+    name: "Mahadasha (Vimshottari) calculator",
+    text: "Vimshottari sequence from the natal Moon nakshatra: dasha balance at birth, nine mahadashas, and the currently running mahadasha–antardasha. No sign-up.",
+  },
+  {
     path: "/ai-astrologer",
     name: "AI astrologer chat",
     text: "Answers questions about your calculated chart in Hindi, Hinglish or English. Needs a free account.",
