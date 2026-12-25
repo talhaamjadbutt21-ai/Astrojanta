@@ -3320,7 +3320,7 @@ const vimshottariMahadasha: Post = {
     { type: "h2", text: "Astrojanta ki kundli mein dasha kya dikhata hai (Honest note on our tool)" },
     {
       type: "p",
-      text: "When you generate a chart on the [free kundli page](/kundli), Astrojanta computes Vimshottari dasha from your Moon's exact longitude. It shows your current dasha as Mahadasha–Antardasha with the date the running antardasha ends, a timeline of all nine mahadashas with their start and end years (the first one starts before your birth, reflecting the balance), and the list of antardashas inside your current mahadasha with their start months. It uses the standard years in the table above, with antardashas split by the (maha × antar) ÷ 120 formula and a year counted as 365.2425 days.",
+      text: "When you use the free [Mahadasha calculator](/mahadasha) or generate a chart on the [free kundli page](/kundli), Astrojanta computes Vimshottari dasha from your Moon's exact longitude. It shows your current dasha as Mahadasha–Antardasha with the date the running antardasha ends, a timeline of all nine mahadashas with their start and end years (the first one starts before your birth, reflecting the balance), and the list of antardashas inside your current mahadasha with their start months. It uses the standard years in the table above, with antardashas split by the (maha × antar) ÷ 120 formula and a year counted as 365.2425 days.",
     },
     {
       type: "p",

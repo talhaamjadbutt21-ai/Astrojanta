@@ -12,6 +12,7 @@ const PUBLIC_PATHS: Record<string, string> = {
   "/manglik": "2026-12-08",
   "/moon-sign": "2026-12-08",
   "/sade-sati": "2026-12-24",
+  "/mahadasha": "2026-12-25",
   "/pricing": "2026-12-08",
   "/blog": "2026-12-08",
   "/sitemap": "2026-12-08",
