@@ -21,6 +21,11 @@ export const metadata: Metadata = {
 
 const TOOLS = [
   {
+    href: "/tools",
+    label: "Tools hub",
+    text: "All free Vedic calculators in one place.",
+  },
+  {
     href: "/kundli",
     label: "Free Janam Kundli",
     text: "Lagna, Rashi, Nakshatra, Navamsa, dasha, Manglik and Sade Sati.",

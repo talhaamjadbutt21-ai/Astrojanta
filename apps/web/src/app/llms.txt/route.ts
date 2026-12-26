@@ -6,6 +6,11 @@ export const dynamic = "force-static";
 /** Live tools, in the order a reader meets them on the site. Keep this list to pages that exist. */
 const TOOLS: { path: string; name: string; text: string }[] = [
   {
+    path: "/tools",
+    name: "Tools hub",
+    text: "Index of every free Astrojanta calculator: Kundli, matching, Manglik, Moon sign, Sade Sati, Mahadasha and the AI astrologer.",
+  },
+  {
     path: "/kundli",
     name: "Free Janam Kundli",
     text: "Birth chart from date, time and place: Lagna, Rashi, Nakshatra, planetary table, Navamsa (D9), Vimshottari dasha, Manglik and Sade Sati. No sign-up.",
