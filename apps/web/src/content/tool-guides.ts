@@ -282,6 +282,10 @@ export const matchingGuide: ToolGuide = {
       q: "Does Kundli matching check Manglik dosha?",
       a: "Guna Milan itself does not include Manglik dosha. Use the free Manglik calculator for both partners alongside the matching score.",
     },
+    {
+      q: "Patrika Milan ya Janampatri Milan kya hota hai?",
+      a: "Patrika Milan aur Janampatri Milan, Kundli Milan ke hi doosre naam hain. Teeno ka matlab ek hi hai: ladke aur ladki ki janam patrika (kundli) milaakar Ashtakoot ke 36 gun dekhna. Is page par aap dono ki janam tithi, samay aur jagah daalkar free Patrika Milan kar sakte hain; result mein har koot ka score aur Nadi aur Bhakoot dosha ke flags dikhte hain.",
+    },
   ],
 };
 
