@@ -9520,6 +9520,454 @@ const makarSankranti2027: Post = {
   ],
 };
 
+const february2027Rashifal: Post = {
+  slug: "february-2027-rashifal",
+  title: "February 2027 Rashifal: Mesh se Meen, 12 Rashi",
+  h1: "February 2027 Rashifal – Mesh se Meen Tak 12 Rashiyon Ka Masik Rashifal",
+  description:
+    "February 2027 rashifal, Mesh se Meen: 9 Feb se Budh vakri, 13 Feb Surya Kumbh mein. Har rashi ka career, paisa, rishte, sehat aur saral upay.",
+  keyword: "february 2027 rashifal",
+  published: "2026-12-30",
+  updated: "2026-12-30",
+  shortAnswer: {
+    heading: "Seedha jawab: February 2027 kaisa rahega?",
+    text: "February 2027 rashifal ka sabse saaf gochar Budh vakri hai: 9 February, 11:05 PM IST se Budh Kumbh mein vakri hota hai, aur 3 March, 6:01 PM IST par margi. 24 February, 4:33 AM par vakri Budh wapas Makar aata hai. 13 February, 10:12 AM par Surya Kumbh mein jaata hai — Kumbha Sankranti. Uchch Guru Kark mein vakri, Mangal Simha mein vakri. Messages, documents aur travel do baar padhein; naya kaam rukta nahi. Apni Chandra rashi chunein — yeh rashifal Chandra rashi (Vedic moon sign) se hai, sun sign se nahi. Tarikh Drik Panchang (New Delhi, IST) se hain.",
+  },
+  intro: "Yeh February 2027 ka masik rashifal hai — Mesh se Meen tak har Chandra rashi ke liye career, paisa, rishte, sehat aur ek saral upay. Mahine ke teen tez gochar yahan khole gaye hain: 9 February se Budh vakri, 13 February ko Surya Kumbh mein, aur 24 February ko Budh ka Makar lautna plus Shukra ka Makar pravesh. Slow grah mahine bhar apni jagah rehte hain. Pichhle mahine ka padhaav [January 2027 rashifal](/blog/january-2027-rashifal) mein hai, yearbook [Rashifal 2027](/blog/rashifal-2027) mein, aur saal ka overview [saal 2027 kaisa rahega](/blog/saal-2027-kaisa-rahega) mein. Pehle gochar, phir apni rashi. Vedic (sidereal, Lahiri), IST, New Delhi.",
+  body: [
+    {
+      type: "h2",
+      text: "February 2027 ke grah gochar",
+    },
+    {
+      type: "p",
+      text: "Neeche timings Drik Panchang (New Delhi, IST) se hain — round nahi kiye gaye. Slow grah masik mood banate hain; Budh, Surya aur Shukra is mahine ghar badalte hain, isliye table mein hain aur har rashi section mein bhi.",
+    },
+    {
+      type: "table",
+      head: ["Gochar", "Tarikh aur samay (IST, New Delhi)", "Rashi / note"],
+      rows: [
+        ["Mahine ki shuruaat", "Mon 1 Feb 2027", "Surya Makar, Budh Kumbh, Shukra Dhanu, Mangal Simha (vakri), Guru Kark (vakri, uchch), Shani Meen, Rahu Makar, Ketu Kark"],
+        ["Budh vakri", "Tue 9 Feb, 11:05 PM", "Budh Kumbh mein vakri; margi 3 Mar, 6:01 PM"],
+        ["Budh asta (combust)", "Fri 12 Feb, 7:03 PM to Sat 27 Feb, 5:52 AM", "Budh Surya ke paas, dikhta nahi"],
+        ["Surya Kumbh mein", "Sat 13 Feb, 10:12 AM", "Makar se Kumbh (Kumbha Sankranti)"],
+        ["Budh Makar mein (vakri)", "Wed 24 Feb, 4:33 AM", "Vakri Budh Kumbh se wapas Makar"],
+        ["Shukra Makar mein", "Wed 24 Feb, 3:19 PM", "Dhanu se Makar"],
+        ["Mangal: koi sign change nahi", "Poora February", "Simha mein vakri (vakri 10 Jan, 6:28 PM se 1 Apr, 7:36 PM tak); Kark mein 9 Mar, 11:53 PM"],
+        ["Guru: koi sign change nahi", "Poora February", "Kark mein vakri aur uchch"],
+        ["Shani: koi sign change nahi", "Poora February", "Meen mein, margi"],
+        ["Rahu / Ketu: koi sign change nahi", "Poora 2027", "Rahu Makar, Ketu Kark"],
+        ["Shukra vakri", "2027 mein nahi", "Drik: Venus has no retrograde motion in 2027"],
+      ],
+    },
+    {
+      type: "h3",
+      text: "9 February: Budh vakri Kumbh mein",
+    },
+    {
+      type: "p",
+      text: "9 February 2027, 11:05 PM IST par Budh Kumbh mein vakri hota hai. Email, contract, ticket aur meeting notes do baar padhein. Naya kaam rukta nahi — haste haan aur bina backup ke file bhejna taal dein. Budh 3 March 2027, 6:01 PM IST par margi hota hai. 12 February, 7:03 PM se 27 February, 5:52 AM tak Budh asta hai — Surya ke paas, dikhta nahi; likhit note zyada kaam aata hai. Har rashi ke liye Budh vakri us ghar se padha jaata hai jahan Budh February mein baithta hai.",
+    },
+    {
+      type: "h3",
+      text: "13 February: Surya Kumbh mein, Kumbha Sankranti",
+    },
+    {
+      type: "p",
+      text: "13 February 2027, 10:12 AM IST par Surya Makar se Kumbh mein jaata hai. Isi din Kumbha Sankranti aur Ratha Saptami hain. Har Chandra rashi ke liye Surya ka ghar ek bhaav aage badhta hai: 1–12 February Makar Surya, 13–28 February Kumbh Surya. Sankranti snan-daan ka parv hai; office aur ghar ke kaam usual tareeke se chal sakte hain.",
+    },
+    {
+      type: "h3",
+      text: "24 February: Budh wapas Makar, Shukra Makar mein",
+    },
+    {
+      type: "p",
+      text: "24 February 2027, 4:33 AM IST par vakri Budh Kumbh se wapas Makar aata hai, aur 3:19 PM par Shukra Dhanu se Makar mein jaata hai. Shukra 2027 mein vakri nahi hota. Is din ke baad Budh aur Shukra dono ke ghar shift hote hain. Document sign karna ho to pehle draft, phir final — Budh abhi vakri hai. Mangal Simha mein vakri, Guru Kark mein vakri-uchch, Shani Meen mein margi, Rahu Makar aur Ketu Kark — yeh slow picture mahine bhar wahi rehti hai.",
+    },
+    {
+      type: "p",
+      text: "February 2027 mein Sade Sati (Shani Meen mein): Kumbh aakhri charan, Meen beech ka charan, Mesh pehla charan. Simha par Ashtama Shani, Dhanu par Kantak Shani. Phase-wise detail [Sade Sati 2027](/blog/sade-sati-2027) mein hai.",
+    },
+    {
+      type: "h2",
+      text: "Pehle apni sahi rashi jaanein",
+    },
+    {
+      type: "p",
+      text: "Yeh rashifal Chandra rashi se padha jaata hai — janam ke samay Chandrama jis rashi mein tha. Western sun sign aur naam-rashi aksar alag hoti hai. Chandra rashi, sun sign aur Lagna ka farak [Vedic moon sign – Chandra rashi](/blog/vedic-moon-sign-chandra-rashi) mein hai.",
+    },
+    {
+      type: "p",
+      text: "Apni Chandra rashi aur nakshatra free [Chandra rashi calculator](/moon-sign) se ek minute mein dekh lein. DOB se step-by-step tarika [rashi kaise pata kare](/blog/rashi-kaise-pata-kare) mein hai. Poori chart chahiye to [free Kundli](/kundli) banayein.",
+    },
+    {
+      type: "h2",
+      text: "Mesh se Meen: 12 rashi ka February 2027 rashifal",
+    },
+    {
+      type: "p",
+      text: "Har section slow grahon ke ghar (Chandra rashi se) par tikta hai. Surya 13 February, Budh 24 February, Shukra 24 February ko shift hote hain. Budh vakri us rashi ke Budh-ghar se padha gaya hai: baatcheet, paperwork, travel aur devices. Yeh weather hai, destiny nahi — dasha timing badal sakti hai.",
+    },
+    {
+      type: "p",
+      text: "Seedha jump: [Mesh](#mesh-rashifal-february-2027) · [Vrishabh](#vrishabh-rashifal-february-2027) · [Mithun](#mithun-rashifal-february-2027) · [Kark](#kark-rashifal-february-2027) · [Simha](#simha-rashifal-february-2027) · [Kanya](#kanya-rashifal-february-2027) · [Tula](#tula-rashifal-february-2027) · [Vrishchik](#vrishchik-rashifal-february-2027) · [Dhanu](#dhanu-rashifal-february-2027) · [Makar](#makar-rashifal-february-2027) · [Kumbh](#kumbh-rashifal-february-2027) · [Meen](#meen-rashifal-february-2027)",
+    },
+    {
+      type: "h3",
+      text: "Mesh rashifal February 2027 (Aries horoscope February 2027)",
+      id: "mesh-rashifal-february-2027",
+    },
+    {
+      type: "p",
+      text: "Shani 12th (Sade Sati pehla charan), Mangal 5th vakri, Guru 4th vakri uchch, Rahu 10th, Ketu 4th. Surya 13 February tak 10th, phir 11th; Budh 11th vakri, 24 February se 10th; Shukra 9th, phir 10th. Budh vakri network messages aur career paperwork se juda hai. Kharche, ghar-maa aur 10th ka kaam saath chalte hain.",
+    },
+    {
+      type: "ul",
+      items: [
+        "Career / naukri: Rahu 10th public kaam. Budh vakri mein offer letter do baar padhein; Mangal vakri 5th mein result der se aa sakta hai.",
+        "Paisa: Shani 12th kharche (travel, parent care) dikhata hai. Bada loan February mein na kholein; chhote bills pehle clear karein.",
+        "Rishte / parivaar: Guru 4th ghar aur maa ko narmi deta hai. Bachchon ya romance (5th) mein sun kar jawab dein; jaldi faisla mat thopen.",
+        "Sehat: neend aur thakaan pehle charan mein common hain. Raat ka screen kam, subah ki halki walk zyada kaam aati hai.",
+        "Saral upay: hafte mein ek chupchaap madad, aur 9 February ke baad har important message send se pehle ek baar out-loud padhein.",
+      ],
+    },
+    {
+      type: "p",
+      text: "[Mesh ka poora rashifal 2027](/blog/rashifal-2027#mesh-rashifal-2027)",
+    },
+    {
+      type: "h3",
+      text: "Vrishabh rashifal February 2027 (Taurus horoscope February 2027)",
+      id: "vrishabh-rashifal-february-2027",
+    },
+    {
+      type: "p",
+      text: "Shani 11th (labh), Mangal 4th vakri, Guru 3rd vakri uchch, Rahu 9th, Ketu 3rd. Surya 13 February tak 9th, phir 10th; Budh 10th vakri, 24 February se 9th; Shukra 8th, phir 9th. Budh vakri career mail aur travel papers se juda hai. Income, ghar-vehicle aur himmat is mahine saath hain.",
+    },
+    {
+      type: "ul",
+      items: [
+        "Career / naukri: Shani 11th seniors aur gains. Proposal document karein. Budh vakri 10th mein reporting double-check.",
+        "Paisa: 11th se income ke yog classical support dete hain; ghar-vehicle kharche (Mangal 4th vakri) pehle budget mein. Nayi EMI bina buffer ke mat jodein.",
+        "Rishte / parivaar: Guru 3rd courage deta hai. Ghar ki baat (4th) mein tone naram rakhein; repair ka faisla ek raat soch kar lein.",
+        "Sehat: chest, sleep aur overeating se bachein. Thand mein garam pani aur fixed meal time kaafi hai.",
+        "Saral upay: weekly money list, aur 9 February ke baad office attachment ek extra baar khol kar check karein.",
+      ],
+    },
+    {
+      type: "p",
+      text: "[Vrishabh ka poora rashifal 2027](/blog/rashifal-2027#vrishabh-rashifal-2027)",
+    },
+    {
+      type: "h3",
+      text: "Mithun rashifal February 2027 (Gemini horoscope February 2027)",
+      id: "mithun-rashifal-february-2027",
+    },
+    {
+      type: "p",
+      text: "Shani 10th, Mangal 3rd vakri, Guru 2nd vakri uchch, Rahu 8th, Ketu 2nd. Surya 13 February tak 8th, phir 9th; Budh 9th vakri, 24 February se 8th; Shukra 7th, phir 8th. Budh vakri travel aur shared paperwork se juda hai. Kaam ka bojh, family speech aur 8th ka shared money saath padhein.",
+    },
+    {
+      type: "ul",
+      items: [
+        "Career / naukri: Shani 10th deadline pehle set karein. Mangal vakri 3rd emails double-check. Surya 13 February ke baad 9th training.",
+        "Paisa: Guru 2nd savings ko sahara deta hai. Rahu 8th speculative schemes se door. Budh 24 February ke baad tax papers dheere padhein.",
+        "Rishte / parivaar: Ketu 2nd bolchaal rukhi — naram shabd. Shukra 7th partner se baat; jaldi nateeja nahi.",
+        "Sehat: driving aur sudden strain se savdhaani. Chhote symptoms ignore mat karein; neend ka time fix rakhein.",
+        "Saral upay: important message out-loud padhein, weekly savings chalu rakhein, travel ticket 9 February ke baad do baar match karein.",
+      ],
+    },
+    {
+      type: "p",
+      text: "[Mithun ka poora rashifal 2027](/blog/rashifal-2027#mithun-rashifal-2027)",
+    },
+    {
+      type: "h3",
+      text: "Kark rashifal February 2027 (Cancer horoscope February 2027)",
+      id: "kark-rashifal-february-2027",
+    },
+    {
+      type: "p",
+      text: "Shani 9th, Mangal 2nd vakri, Guru Lagna par vakri uchch, Rahu 7th, Ketu 1st. Surya 13 February tak 7th, phir 8th; Budh 8th vakri, 24 February se 7th; Shukra 6th, phir 7th. Budh vakri shared documents aur partnership talks se juda hai. Uchch Guru Lagna, Ketu Lagna, 7th partnership.",
+    },
+    {
+      type: "ul",
+      items: [
+        "Career / naukri: Uchch Guru Lagna mentoring roles ko sahara deta hai. Budh vakri mein CV do baar padhein. Surya 13 February ke baad 8th research.",
+        "Paisa: Mangal vakri 2nd mein shopping impulse se bachein. Shukra 24 February ke baad 7th — partner ke saath budget baith kar likhein.",
+        "Rishte / parivaar: Rahu 7th facts aur milan maangta hai. Jaldbazi wali haan avoid karein.",
+        "Sehat: sleep time fix, thodi quiet morning. Mangal 2nd vakri — khaan-paan mein jaldi mat karein.",
+        "Saral upay: partner ya client se likhit expectation, aur 9 February ke baad joint form submit se pehle ek din rakh lein.",
+      ],
+    },
+    {
+      type: "p",
+      text: "[Kark ka poora rashifal 2027](/blog/rashifal-2027#kark-rashifal-2027)",
+    },
+    {
+      type: "h3",
+      text: "Simha rashifal February 2027 (Leo horoscope February 2027)",
+      id: "simha-rashifal-february-2027",
+    },
+    {
+      type: "p",
+      text: "Shani 8th (Ashtama), Mangal Lagna vakri, Guru 12th vakri uchch, Rahu 6th, Ketu 12th. Surya 13 February tak 6th, phir 7th; Budh 7th vakri, 24 February se 6th; Shukra 5th, phir 6th. Budh vakri partner mail aur daily work se juda hai. Ashtama dheeraj, Lagna gussa, 12th kharche.",
+    },
+    {
+      type: "ul",
+      items: [
+        "Career / naukri: Rahu 6th consistent effort. Mangal vakri Lagna par feedback personal mat lein. Budh vakri mein contract do baar padhein.",
+        "Paisa: Shani 8th insurance, tax aur emergency fund check. Guru 12th travel kharch plan karke rakhein; subscription leaks ki ek list bana lein.",
+        "Rishte / parivaar: Shukra 5th romance/bachche, 24 February ke baad 6th daily care. Partner se tone naram; alone time chahiye to pehle bata dein.",
+        "Sehat: sleep, chronic issues aur driving par nazar. Recovery day rakhein; gussa walk se nikaalein.",
+        "Saral upay: emergency folder (documents plus small fund), Tuesday short walk, aur 9 February ke baad client mail next-morning reply.",
+      ],
+    },
+    {
+      type: "p",
+      text: "[Simha ka poora rashifal 2027](/blog/rashifal-2027#singh-rashifal-2027)",
+    },
+    {
+      type: "h3",
+      text: "Kanya rashifal February 2027 (Virgo horoscope February 2027)",
+      id: "kanya-rashifal-february-2027",
+    },
+    {
+      type: "p",
+      text: "Shani 7th, Mangal 12th vakri, Guru 11th vakri uchch, Rahu 5th, Ketu 11th. Surya 13 February tak 5th, phir 6th; Budh 6th vakri, 24 February se 5th; Shukra 4th, phir 5th. Budh vakri daily work aur padhai messages se juda hai. Guru 11th gains, Shani partnership, 12th kharche.",
+    },
+    {
+      type: "ul",
+      items: [
+        "Career / naukri: Guru 11th helpful people dikhata hai — networking plan likhein. Shani 7th contracts padhein. Budh vakri mein roster aur student mail double-check.",
+        "Paisa: Ketu 11th income irregular — buffer rakhein. Rahu 5th speculative bets se door. 12th hidden kharche list karein.",
+        "Rishte / parivaar: partner se baat dheeraj se. Romance/children (5th) mein clarity, drama nahi. Hidden resentment nikal kar shaant baat karein.",
+        "Sehat: sleep, digestion aur overthinking. Raat ko kaam band karne ka fixed time; screen fatigue kam karein.",
+        "Saral upay: partnership email next-day reply, aur mahine ka ek measurable goal likh kar saamne rakhein.",
+      ],
+    },
+    {
+      type: "p",
+      text: "[Kanya ka poora rashifal 2027](/blog/rashifal-2027#kanya-rashifal-2027)",
+    },
+    {
+      type: "h3",
+      text: "Tula rashifal February 2027 (Libra horoscope February 2027)",
+      id: "tula-rashifal-february-2027",
+    },
+    {
+      type: "p",
+      text: "Shani 6th, Mangal 11th vakri, Guru 10th vakri uchch, Rahu 4th, Ketu 10th. Surya 13 February tak 4th, phir 5th; Budh 5th vakri, 24 February se 4th; Shukra 3rd, phir 4th. Budh vakri padhai aur ghar paperwork se juda hai. Guru 10th career, 6th competition, 4th ghar.",
+    },
+    {
+      type: "ul",
+      items: [
+        "Career / naukri: Guru 10th visibility; portfolio update. Shani 6th backlog clear karein. Budh vakri mein papers do baar padhein.",
+        "Paisa: Mangal vakri 11th friend-circle spending control. Rahu 4th property haste deal avoid — Mangal vakri ka daur abhi chal raha hai.",
+        "Rishte / parivaar: ghar aur mother (4th) sensitive — listening pehle. Shukra 24 February ke baad 4th ghar ki comfort baat.",
+        "Sehat: routine, gut health aur desk posture. Daily short stretch; overtime ke baad rest guilt-free lein.",
+        "Saral upay: bill repayment mini-plan, ghar ka ek corner declutter, aur 9 February ke baad property paper bina doosri nazar ke sign na karein.",
+      ],
+    },
+    {
+      type: "p",
+      text: "[Tula ka poora rashifal 2027](/blog/rashifal-2027#tula-rashifal-2027)",
+    },
+    {
+      type: "h3",
+      text: "Vrishchik rashifal February 2027 (Scorpio horoscope February 2027)",
+      id: "vrishchik-rashifal-february-2027",
+    },
+    {
+      type: "p",
+      text: "Shani 5th, Mangal 10th vakri, Guru 9th vakri uchch, Rahu 3rd, Ketu 9th. Surya 13 February tak 3rd, phir 4th; Budh 4th vakri, 24 February se 3rd; Shukra 2nd, phir 3rd. Budh vakri ghar messages aur short travel se juda hai. Guru 9th bhagya, Mangal 10th career, 5th bachche-romance.",
+    },
+    {
+      type: "ul",
+      items: [
+        "Career / naukri: Mangal vakri 10th tone soft; document karein. Guru 9th mentors. Budh vakri mein team chat double-check.",
+        "Paisa: Rahu 3rd side hustle possible, par contracts padhein. Shukra 2nd family spending; 24 February ke baad short trip ka kharch pehle likhein.",
+        "Rishte / parivaar: Shani 5th consistency maangta hai, grand gestures se zyada. Ketu 9th par guru/pita se ek call kaafi hai.",
+        "Sehat: hydration aur sleep non-negotiable. Kaam ka pressure body par mat lein.",
+        "Saral upay: ek mentor call schedule karein, aur 9 February ke baad har career email extra baar padh kar bhejein.",
+      ],
+    },
+    {
+      type: "p",
+      text: "[Vrishchik ka poora rashifal 2027](/blog/rashifal-2027#vrishchik-rashifal-2027)",
+    },
+    {
+      type: "h3",
+      text: "Dhanu rashifal February 2027 (Sagittarius horoscope February 2027)",
+      id: "dhanu-rashifal-february-2027",
+    },
+    {
+      type: "p",
+      text: "Shani 4th (Kantak), Mangal 9th vakri, Guru 8th vakri uchch, Rahu 2nd, Ketu 8th. Surya 13 February tak 2nd, phir 3rd; Budh 3rd vakri, 24 February se 2nd; Shukra Lagna, phir 2nd. Budh vakri travel aur family speech se juda hai. Ghar-mann, 8th shared money, 2nd bol-chaal.",
+    },
+    {
+      type: "ul",
+      items: [
+        "Career / naukri: Guru 8th paperwork pehle. Mangal vakri 9th travel double-check. Surya 13 February ke baad 3rd communication.",
+        "Paisa: Rahu 2nd naye sources dikhata hai, par budget likhein. Ketu 8th insurance papers review. Budh 24 February ke baad family money talks likhit rakhein.",
+        "Rishte / parivaar: Shani 4th ghar aur mother par dheeraj. Bol-chaal (2nd) mein naram shabd; Shukra 24 February ke baad 2nd family speech.",
+        "Sehat: chest, stress eating aur sleep. Ghar ka routine stabilize karna hi upay hai.",
+        "Saral upay: ek pending ghar repair khatam karein, weekly family meal bina phones, travel booking 9 February ke baad do logon se confirm.",
+      ],
+    },
+    {
+      type: "p",
+      text: "[Dhanu ka poora rashifal 2027](/blog/rashifal-2027#dhanu-rashifal-2027)",
+    },
+    {
+      type: "h3",
+      text: "Makar rashifal February 2027 (Capricorn horoscope February 2027)",
+      id: "makar-rashifal-february-2027",
+    },
+    {
+      type: "p",
+      text: "Shani 3rd, Mangal 8th vakri, Guru 7th vakri uchch, Rahu Lagna, Ketu 7th. Surya 13 February tak Lagna, phir 2nd; Budh 2nd vakri, 24 February se Lagna; Shukra 12th, phir Lagna. Budh vakri family speech aur personal messages se juda hai. Guru 7th partnership, 3rd mehnat, Rahu Lagna.",
+    },
+    {
+      type: "ul",
+      items: [
+        "Career / naukri: Shani 3rd baar-baar koshish. Rahu Lagna realistic milestones, hype nahi. Budh vakri 2nd, phir Lagna: CV aur salary mail do baar padhein.",
+        "Paisa: Mangal vakri 8th joint money aur sudden expense — contingency fund rakhein. Guru 7th partner talks, par papers dheere.",
+        "Rishte / parivaar: Ketu 7th present rehna. Guru 7th shaadi ki baat ko narmi — support, guarantee nahi. Date [February 2027 shaadi muhurat](/blog/february-2027-shaadi-muhurat) se.",
+        "Sehat: screen fatigue; night cutoff time. Mangal 8th vakri sudden strain ignore mat karein.",
+        "Saral upay: daily short walk plus ek honest check-in bina phone ke. Partnership draft 9 February ke baad ek raat rakh kar padhein.",
+      ],
+    },
+    {
+      type: "p",
+      text: "[Makar ka poora rashifal 2027](/blog/rashifal-2027#makar-rashifal-2027)",
+    },
+    {
+      type: "h3",
+      text: "Kumbh rashifal February 2027 (Aquarius horoscope February 2027)",
+      id: "kumbh-rashifal-february-2027",
+    },
+    {
+      type: "p",
+      text: "Shani 2nd (Sade Sati aakhri), Mangal 7th vakri, Guru 6th vakri uchch, Rahu 12th, Ketu 6th. Surya 13 February tak 12th, phir Lagna; Budh Lagna vakri, 24 February se 12th; Shukra 11th, phir 12th. Budh vakri personal messages aur travel papers se juda hai. 2nd savings, 7th Mangal, 12th kharche.",
+    },
+    {
+      type: "ul",
+      items: [
+        "Career / naukri: Guru 6th process cleanup. Surya 13 February ke baad Lagna visibility. Budh vakri Lagna, phir 12th: bio, password aur travel mail double-check.",
+        "Paisa: Shani 2nd family budget discipline. Rahu 12th subscription leaks check. Shukra 24 February ke baad 12th quiet spending list.",
+        "Rishte / parivaar: Mangal vakri 7th arguments — cool-off rule. Family speech naram; Surya Lagna ke baad tone aur dheemi rakhein.",
+        "Sehat: sleep, eyes aur overwork. Sade Sati ke aakhri charan mein rest guilt-free lein.",
+        "Saral upay: written monthly budget, Saturday small service, aur garam partner message draft mein rakh kar subah bhejein.",
+      ],
+    },
+    {
+      type: "p",
+      text: "[Kumbh ka poora rashifal 2027](/blog/rashifal-2027#kumbh-rashifal-2027)",
+    },
+    {
+      type: "h3",
+      text: "Meen rashifal February 2027 (Pisces horoscope February 2027)",
+      id: "meen-rashifal-february-2027",
+    },
+    {
+      type: "p",
+      text: "Shani Lagna (Sade Sati beech), Mangal 6th vakri, Guru 5th vakri uchch, Rahu 11th, Ketu 5th. Surya 13 February tak 11th, phir 12th; Budh 12th vakri, 24 February se 11th; Shukra 10th, phir 11th. Budh vakri travel papers aur network messages se juda hai. Shani zimmedari, Guru 5th padhai, 11th gains.",
+    },
+    {
+      type: "ul",
+      items: [
+        "Career / naukri: Shani Lagna consistency. Rahu 11th contacts follow up. Budh vakri mein application form do baar padhein.",
+        "Paisa: gains possible, par lifestyle inflate mat karein. Emergency fund pehle. Shukra 24 February ke baad 11th outing budget.",
+        "Rishte / parivaar: Ketu 5th clarity maangta hai. Guru 5th warmth, realistic expectations ke saath. Ghar walon se help maangna theek hai.",
+        "Sehat: fatigue aur joints — slow start. Mangal 6th vakri chores mein strain avoid; rest plan karein.",
+        "Saral upay: fixed sleep plus 20-minute creative slot. 9 February ke baad group announcement draft mein rakh kar bhejein.",
+      ],
+    },
+    {
+      type: "p",
+      text: "[Meen ka poora rashifal 2027](/blog/rashifal-2027#meen-rashifal-2027)",
+    },
+    {
+      type: "h2",
+      text: "February 2027 ke vrat aur tyohaar",
+    },
+    {
+      type: "p",
+      text: "Short list, Drik Panchang (New Delhi). Yeh calendar note hai — kisi rashi ke liye must nahi.",
+    },
+    {
+      type: "table",
+      head: ["Tarikh", "Parv / vrat"],
+      rows: [
+        ["2 Feb 2027 (Tue)", "Shattila Ekadashi (Magha Krishna) — ends 11:10 AM 2 Feb"],
+        ["6 Feb 2027 (Sat)", "Mauni Amavasya / Magha Amavasya — tithi 5 Feb 7:05 PM to 6 Feb 9:25 PM; Surya Grahan (annular) — not visible New Delhi; sutak not applicable"],
+        ["7 Feb 2027 (Sun)", "Magha Navratri begins (Gupt Navratri)"],
+        ["11 Feb 2027 (Thu)", "Vasant Panchami / Saraswati Puja — puja muhurat 7:03 AM to 12:36 PM"],
+        ["13 Feb 2027 (Sat)", "Kumbha Sankranti, Ratha Saptami — Sun enters Kumbha 10:12 AM"],
+        ["17 Feb 2027 (Wed)", "Jaya Ekadashi (Magha Shukla) — begins 8:19 PM 16 Feb, ends 5:31 PM 17 Feb"],
+        ["20 Feb 2027 (Sat)", "Magha Purnima — tithi 20 Feb 7:59 AM to 21 Feb 4:52 AM"],
+        ["21 Feb 2027 (Sun)", "Chandra Grahan (penumbral) — 2:43 AM to 6:42 AM; not visible to the naked eye; sutak N/A"],
+        ["24 Feb 2027 (Wed)", "Dwijapriya Sankashti Chaturthi"],
+      ],
+    },
+    {
+      type: "p",
+      text: "6 February ka Surya Grahan annular hai aur New Delhi se nahi dikhta, isliye sutak lagu nahi hota. 21 February ka Chandra Grahan penumbral hai: 2:43 AM se 6:42 AM IST, nangi aankh se farak nahi dikhta, sutak nahi. Detail [Grahan 2027](/blog/grahan-2027) mein hai. Vrat aastha ka vishay hai; rashifal kisi vrat ko zaroori nahi banata.",
+    },
+    {
+      type: "h2",
+      text: "February 2027 mein shaadi?",
+    },
+    {
+      type: "p",
+      text: "February 2027 mein shaadi ki 13 shubh tarikh hain. Poori list [February 2027 shaadi muhurat](/blog/february-2027-shaadi-muhurat) mein hai — yahan muhurat time nahi dohraya gaya. 11 February Vasant Panchami bhi hai. 6 February ka annular Surya Grahan New Delhi se nahi dikhta; 21 February ka Chandra Grahan penumbral hai, nangi aankh se nahi dikhta, sutak nahi. Visibility aur sutak [Grahan 2027](/blog/grahan-2027) mein hain. Date se pehle kundli milan useful rehti hai.",
+    },
+    {
+      type: "h2",
+      text: "February ke baad: March 2027 aur poora saal",
+    },
+    {
+      type: "p",
+      text: "Budh 3 March 2027, 6:01 PM IST par margi hota hai. Mangal 9 March 2027, 11:53 PM IST par Kark mein jaata hai. Maha Shivratri 6 March 2027 ko aati hai — February vrat list se bahar. Varshik padhaav [Rashifal 2027](/blog/rashifal-2027), saal ka overview [saal 2027 kaisa rahega](/blog/saal-2027-kaisa-rahega), pichhla mahina [January 2027 rashifal](/blog/january-2027-rashifal).",
+    },
+    {
+      type: "h2",
+      text: "Apna personal February kaise dekhein",
+    },
+    {
+      type: "p",
+      text: "Masik Chandra-rashi rashifal shuruaat hai. Aapka personal February Lagna aur chal rahi Vimshottari dasha se tay hota hai. Astrojanta par [free Kundli](/kundli) banayein — usmein dikhega ki February ke gochar aapke kis bhaav se guzar rahe hain. Dasha ka hisaab [mahadasha kaise nikalein](/blog/vimshottari-mahadasha) mein hai. Phir [AI astrologer](/ai-astrologer) se Hindi ya English mein poochein: “February mein job change theek hai?” ya “Budh vakri mein contract sign karoon?”.",
+    },
+  ],
+  faqs: [
+    {
+      q: "February 2027 mein Budh vakri kab se kab tak hai?",
+      a: "9 February 2027, 11:05 PM IST se 3 March 2027, 6:01 PM IST tak (Drik Panchang, New Delhi). Budh pehle Kumbh mein vakri hota hai, phir 24 February, 4:33 AM IST par wapas Makar aata hai. Is daur mein messages, documents aur travel plans do baar check karein; naya kaam rukta nahi, bas haste signature se bachein.",
+    },
+    {
+      q: "February 2027 mein Surya kab Kumbh mein jayega?",
+      a: "13 February 2027, 10:12 AM IST par (Drik Panchang, New Delhi). Isi din Kumbha Sankranti padti hai. Surya Makar se Kumbh mein jaata hai; har Chandra rashi ke liye Surya ka ghar ek bhaav aage badhta hai.",
+    },
+    {
+      q: "February 2027 rashifal kis rashi ke liye achha rahega?",
+      a: "Classical gochar se February mein Vrishabh (Shani 11th), Kanya (Guru 11th), Tula (Guru 10th) aur Makar (Guru 7th) ko zyada sahara dikhta hai. Yeh support hai, guarantee nahi. Aapki dasha is list ko badal sakti hai — isliye yeh weather hai, pakka phal nahi.",
+    },
+    {
+      q: "February 2027 rashifal Chandra rashi se dekhna chahiye ya sun sign se?",
+      a: "Chandra rashi se. Vedic masik rashifal janam ke Moon sign se padha jaata hai, Western sun sign se nahi. Apni rashi [Chandra rashi calculator](/moon-sign) se confirm kar lein.",
+    },
+    {
+      q: "February 2027 mein Sade Sati kin rashiyon par hai?",
+      a: "Shani Meen mein hai, isliye Kumbh (aakhri charan), Meen (beech ka charan) aur Mesh (pehla charan) par Sade Sati hai. Simha par Ashtama Shani aur Dhanu par Kantak Shani bhi chal raha hai. Detail [Sade Sati 2027](/blog/sade-sati-2027) mein hai.",
+    },
+    {
+      q: "February 2027 mein shaadi ki shubh tarikh kaunsi hain?",
+      a: "February 2027 mein 13 shubh tarikh hain. Poori list, time aur nakshatra [February 2027 shaadi muhurat](/blog/february-2027-shaadi-muhurat) mein hain — is rashifal page par muhurat table copy nahi ki gayi. Clock time apne shehar aur purohit se milwa lein.",
+    },
+  ],
+};
+
 const january2027Rashifal: Post = {
   slug: "january-2027-rashifal",
   title: "January 2027 Rashifal: Mesh se Meen, 12 Rashi",
@@ -10407,6 +10855,7 @@ const vedicMoonSignChandraRashi: Post = {
 export const POSTS: Post[] = [
   vedicMoonSignChandraRashi,
   january2027Rashifal,
+  february2027Rashifal,
   april2027ShaadiMuhurat,
   makarSankranti2027,
   march2027ShaadiMuhurat,
