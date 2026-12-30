@@ -8703,6 +8703,10 @@ const february2027ShaadiMuhurat: Post = {
       type: "p",
       text: "February 2027 is saal ka sabse khula mahina hai: terah tarikh — 2, 3, 9, 10, 11, 14, 15, 21, 22, 25, 26, 27 aur 28 February — jin par Drik Panchang aur GaneshaSpeaks ek jaisi baat kehte hain, aur in mein se chhah ProKerala ki chhoti list mein bhi aati hain. Koi Kharmas nahi, koi band daur nahi. Windows ki lambai mein hi asli chunaav hai: 25 February sabse khula, 14 February sabse tang. Aur chunki tarikh ki kami nahi hai, is mahine ki asli race hall aur purohit ki hai — khaas kar 11 February ke aas-paas. Kram wahi rehta hai: [kundli milan](/matching) pehle, do-teen tarikh ki shortlist baad mein, aur advance purohit ki haan ke baad.",
     },
+    {
+      type: "p",
+      text: "Is mahine apni rashi ka haal padhein: [February 2027 Rashifal](/blog/february-2027-rashifal)",
+    },
   ],
   faqs: [
     {
