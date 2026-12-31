@@ -5066,6 +5066,16 @@ const saal2027KaisaRahega: Post = {
       text: "Do baatein dhyan rakhein. Pehli, Western (tropical) horoscope mein yeh dates alag dikhti hain, kyunki woh zodiac Vedic se lagbhag 24° aage chalta hai — isliye magazine wala sun sign rashifal yahan se match nahi karega. Doosri, kuch panchang Rahu–Ketu ka true node lete hain, jisme Makar–Kark mein badlav 25 November 2026 ko hua; mean node se yeh 5 December 2026 hai. Dono mein 2027 ki poori tasveer ek jaisi hi rehti hai. Detailed timings ke liye hamara [Rashifal 2027](/blog/rashifal-2027) dekhein.",
     },
 
+    { type: "h2", text: "2027 kiska saal hai? Samvat 2084 ka Raja aur Mantri" },
+    {
+      type: "p",
+      text: "Hindu nav varsh, yani Vikram Samvat 2084, Chaitra Shukla Pratipada, Budhvar 7 April 2027 se shuru hoga. Pratipada tithi 7 April subah 5:20 AM se 8 April subah 4:28 AM IST tak rahegi. Is saal Raja bhi Budh hain aur Mantri bhi Budh, kyunki varsh Budhvar ko shuru ho raha hai aur Mesh Sankranti (14 April 2027) bhi Budhvar ko hai. Senadhipati Mangal, Dhanadhipati Shukra, Dhanyadhipati Guru, Sasyadhipati Shani, Meghadhipati Mangal aur Rasadhipati Surya hain. Drik Panchang ke anusaar North mein varsh Raudra samvatsara se shuru hota hai (South mein Plavanga, Shaka 1949). Budh buddhi, baatcheet aur vyapar ke grah hain, isliye yeh saal soch-samajhkar faisle lene aur samvaad se masle sulajhane ka maana jaata hai.",
+    },
+    {
+      type: "p",
+      text: "Source: [Drik Panchang, Nutan Varsh Prarambha 2027 (New Delhi)](https://www.drikpanchang.com/festivals/samvat-newyear/new-hindu-samvata-year-begins.html)",
+    },
+
     { type: "h2", text: "Sade Sati aur Shani Dhaiya 2027 mein kiske upar?" },
     {
       type: "p",
@@ -5440,6 +5450,10 @@ const saal2027KaisaRahega: Post = {
     {
       q: "Rashifal sun sign se padhein ya Moon sign se?",
       a: "Vedic jyotish mein bhavishya Chandra rashi (Moon sign) se padha jaata hai. Western sun sign aksar alag hoti hai, isliye pehle free kundli se apni sahi rashi dekh lein.",
+    },
+    {
+      q: "2027 kiska saal hai?",
+      a: "Vikram Samvat 2084 Budhvar, 7 April 2027 ko shuru hoga. Is saal Raja aur Mantri dono Budh hain; Senadhipati Mangal aur Dhanadhipati Shukra hain.",
     },
   ],
 };
