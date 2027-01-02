@@ -2,6 +2,7 @@ import type { Metadata } from "next";
 import Link from "next/link";
 import { DataTable } from "@/components/data-table";
 import { JsonLd } from "@/components/json-ld";
+import { ToolsHubLink } from "@/components/tools-hub-link";
 import { ButtonLink } from "@/components/ui/button";
 import { UpdatedOn } from "@/components/updated-on";
 import { absoluteUrl, FOUNDER, pageOpenGraph, SITE_NAME } from "@/lib/site";
@@ -314,7 +315,7 @@ export default function AiAstrologerPage() {
             <Link href="/moon-sign" className={a}>
               Moon sign and Nakshatra finder
             </Link>{" "}
-            that gives your Vedic Rashi, birth star and pada.
+            that gives your Vedic Rashi, birth star and pada. <ToolsHubLink className={a} />.
           </p>
         </section>
 
