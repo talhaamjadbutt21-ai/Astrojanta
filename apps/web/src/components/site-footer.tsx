@@ -5,6 +5,7 @@ import { Logo } from "./logo";
 import { ProductHuntBadge } from "./product-hunt-badge";
 
 const TOOLS = [
+  { href: "/tools", label: "All free tools" },
   { href: "/kundli", label: "Free Janam Kundli" },
   { href: "/matching", label: "Kundli matching" },
   { href: "/manglik", label: "Manglik calculator" },

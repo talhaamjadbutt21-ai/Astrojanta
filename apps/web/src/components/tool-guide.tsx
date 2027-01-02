@@ -5,6 +5,7 @@ import { absoluteUrl, FOUNDER, SITE_NAME } from "@/lib/site";
 import { BlogText } from "./blog-text";
 import { DataTable } from "./data-table";
 import { JsonLd } from "./json-ld";
+import { ToolsHubLink } from "./tools-hub-link";
 import { formatLongDate } from "./updated-on";
 
 /** Renders the long-form guide, FAQ and matching JSON-LD for a tool page. */
@@ -111,6 +112,9 @@ export function ToolGuideSection({ guide }: { guide: ToolGuide }) {
               — {r.text}
             </li>
           ))}
+          <li>
+            <ToolsHubLink /> — saare free Vedic calculators ek jagah.
+          </li>
         </ul>
       </div>
       <div className="mt-12">
